@@ -1,3 +1,7 @@
+### 2026-11-28 18:20 ART
+- Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
+- Threads revisado / OK (nada pendiente; t06 sale 20:00)
+
 ### 2026-11-28 17:20 ART
 - Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
 - Threads revisado / OK (nada pendiente; t06 sale 20:00)
@@ -113,8 +117,4 @@
 ### 2026-11-26 16:20 ART
 - Instagram revisado / OK (4-jueves es desde 19:00, aún no vence)
 - Threads revisado / OK (t3-02-acierto-mito es 20:30, aún no vence)
-
-### 2026-11-26 15:20 ART
-- Instagram revisado / OK (v06-rachas publicado; 4-jueves es desde 19:00, aún no vence)
-- Threads revisado / OK (t3-01-feriado publicado; el próximo, 20:30, aún no vence)
 

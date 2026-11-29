@@ -1,3 +1,7 @@
+### 2026-11-29 09:21 ART
+- Instagram revisado / OK (todo lo vencido está publicado; 29/11 aún no corresponde: reel 12:30, carrusel 19:00)
+- Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
+
 ### 2026-11-28 23:21 ART
 - Instagram revisado / OK (todo publicado; lo de 29/11 aún no corresponde)
 - Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
@@ -113,8 +117,4 @@
 ### 2026-11-26 22:20 ART
 - Instagram revisado / OK (nada pendiente; 5-viernes y v07-muestra son de mañana)
 - Threads revisado / OK (nada pendiente; t03 y t3-03 son de mañana)
-
-### 2026-11-26 21:25 ART
-- Instagram revisado / OK (5-viernes y v07-muestra son de mañana)
-- Threads faltaba (t3-02-acierto-mito, 20:30) y se disparó: publicado OK
 

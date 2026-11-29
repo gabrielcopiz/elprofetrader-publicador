@@ -1,3 +1,7 @@
+### 2026-11-28 21:21 ART
+- Instagram revisado / OK (todo publicado)
+- Threads revisado / OK (nada pendiente)
+
 ### 2026-11-28 20:25 ART
 - Instagram revisado / OK (todo publicado)
 - Threads faltaba t06-ochenta-y-nueve-minutos (20:00) y se disparó 1 vez; quedó publicado / OK
@@ -112,9 +116,5 @@
 
 ### 2026-11-26 19:23 ART
 - Instagram faltaba (4-jueves, desde 19:00) y se disparó: publicado OK (DgOKnjBF6bC)
-- Threads revisado / OK (t3-02-acierto-mito es 20:30, aún no vence)
-
-### 2026-11-26 18:20 ART
-- Instagram revisado / OK (4-jueves es desde 19:00, aún no vence)
 - Threads revisado / OK (t3-02-acierto-mito es 20:30, aún no vence)
 

@@ -1,0 +1,23 @@
+¿Cuánta plata es tu stop? Hacé esta cuenta antes de tu primer trade.
+
+El precio del S&P 500 se mueve de a 0,25 puntos. Eso es un tick.
+→ En el ES (el contrato grande), cada tick vale 12,50 dólares
+→ En el MES (el micro), cada tick vale 1,25 dólares
+
+Un ejemplo de mi diario, el 20/11: stop de 5,5 puntos = 22 ticks.
+→ En ES: 275 dólares por contrato
+→ En MES: 27,50 dólares por contrato
+
+Mismo gráfico, la décima parte del riesgo.
+
+La cuenta: ticks hasta el stop × valor del tick × contratos = tu stop en plata.
+
+Guardá el video: así tenés la cuenta a mano antes de entrar.
+
+Y si querés más cuentas como esta, seguí a @elprofetrader.
+
+¿Sabés cuánto es tu stop en plata? Contame en los comentarios.
+
+Mi diario, no una recomendación.
+
+#trading #futuros #sp500 #gestionderiesgo #tradingdesdecero #stoploss #tradingargentina

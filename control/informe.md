@@ -1,3 +1,7 @@
+### 2026-11-29 20:20 ART
+- Instagram revisado / OK (nada pendiente; lo de mañana sale desde las 12:30 y 19:00)
+- Threads revisado / OK (t08-siete-dias publicado; mañana t09 sale 09:00)
+
 ### 2026-11-29 19:21 ART
 - Instagram revisado / OK (carrusel s4-29-domingo ya publicado; nada pendiente)
 - Threads revisado / OK (nada vencido pendiente; t08-siete-dias sale 20:00)
@@ -111,10 +115,6 @@
 - Threads: revisado, OK (t3-04 es 20:30, todavía no corresponde)
 
 ### 2026-11-27 16:20 ART
-- Instagram revisado / OK (5-viernes vence 19:00)
-- Threads revisado / OK (t3-04 vence 20:30)
-
-### 2026-11-27 15:22 ART
 - Instagram revisado / OK (5-viernes vence 19:00)
 - Threads revisado / OK (t3-04 vence 20:30)
 

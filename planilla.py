@@ -118,8 +118,12 @@ def main():
     pid = f"planilla-{viernes.isoformat()}"
     agenda_p = os.path.join(AQUI, "agenda.json")
     agenda = json.load(open(agenda_p, encoding="utf-8"))
-    if (not os.environ.get("PRUEBA") and viernes < datetime.date(2026, 12, 4)) or any(a["fecha"] == viernes.isoformat() for a in agenda):
-        print("Ese viernes ya tiene publicación (o es antes del 4/12): no hay planilla"); return
+    # 30/11: solo cuenta un CARRUSEL ese viernes. Antes contaba cualquier pieza, y como los viernes 4, 11 y 18/12
+    # tienen reel a las 12:30, la planilla nunca se iba a armar.
+    prueba = bool(os.environ.get("PRUEBA"))
+    ya = [a["id"] for a in agenda if a["fecha"] == viernes.isoformat() and a.get("tipo", "carrusel") == "carrusel"]
+    if not prueba and (viernes < datetime.date(2026, 12, 4) or ya):
+        print("Ese viernes ya tiene carrusel (o es antes del 4/12): no hay planilla", ya); return
     try:
         d = bajar()
     except Exception as e:
@@ -133,6 +137,10 @@ def main():
     agenda.sort(key=lambda a: a["fecha"])
     open(agenda_p, "w", encoding="utf-8").write("[\n" + ",\n".join("  " + json.dumps(a, ensure_ascii=False) for a in agenda) + "\n]\n")
     print("Planilla armada:", pid, "nota", c["nota"], "de 4")
+    # Lo mismo que muestran las láminas (nada privado), para revisarlo en el registro de la corrida.
+    print("Trades de la semana:", len(c["trades"]), "| resultado", f"{c['total_r']:+.2f}R")
+    for a, b, r in c["filas"]: print(f"  {a}: {b} -> {r}")
+    for q, okp, _ in c["preg"]: print(f"  {'SI' if okp else 'NO'} {q}")
 
 if __name__ == "__main__":
     main()

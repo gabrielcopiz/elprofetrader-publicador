@@ -170,6 +170,15 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-05",
+  "carpeta": "reels",
+  "id": "v03-despues-de-un-stop",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1540755600953104",
+  "voz": true
+ },
+ {
   "fecha": "2026-12-06",
   "carpeta": "semana4",
   "id": "s4-06-domingo",

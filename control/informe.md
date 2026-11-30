@@ -1,3 +1,7 @@
+### 2026-11-30 13:25 ART
+- Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y las dos corridas de GitHub Actions terminaron en FALLO. ATENCIÓN: SIGUE FALTANDO h02-16dias (el carrusel s2-1-lunes sale desde las 19:00)
+- Threads: faltaba t3-07-dia-de-la-fed -> se disparó 1 vez y quedó publicado / OK
+
 ### 2026-11-30 12:22 ART
 - Instagram revisado / OK (nada vencido pendiente; reel h02-16dias desde 12:30 y carrusel s2-1-lunes desde 19:00)
 - Threads revisado / OK (nada vencido pendiente; t3-07 sale a las 13:00)
@@ -113,8 +117,4 @@
 ### 2026-11-28 12:20 ART
 - Instagram revisado / OK (lo de ayer publicado; lo de hoy aún no vence: reel 12:30, carrusel 19:00)
 - Threads revisado / OK (lo de ayer y t05 publicados; t3-05 sale 13:00 y t06 20:00, aún no vencen)
-
-### 2026-11-28 11:25 ART
-- Instagram revisado / OK (nada pendiente)
-- Threads faltaba t05-cual-futuro y se disparó / OK (publicado tras 1 disparo)
 

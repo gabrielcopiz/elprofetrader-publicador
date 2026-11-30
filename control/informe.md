@@ -1,3 +1,7 @@
+### 2026-11-30 18:30 ART
+- Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y ambas corridas FALLARON. ATENCIÓN: SIGUE FALTANDO h02-16dias. El log de Actions dice "Contenedor 18106547432109450 con estado ERROR": Instagram rechaza el contenedor del reel (revisar el video/portada/audio_id del reel, no es un problema de horario). El carrusel s2-1-lunes sale desde las 19:00
+- Threads revisado / OK (t10-seis-de-noviembre sale a las 20:30)
+
 ### 2026-11-30 17:35 ART
 - Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces (las corridas de las 17:21 y anteriores terminaron en FALLO en el paso "Publicar lo que corresponda según la hora"). ATENCIÓN: SIGUE FALTANDO h02-16dias (hay que revisar el log de GitHub Actions). El carrusel s2-1-lunes sale desde las 19:00
 - Threads revisado / OK (t10-seis-de-noviembre sale a las 20:30)
@@ -111,10 +115,6 @@
 - Threads revisado / OK (nada pendiente; t06 sale 20:00)
 
 ### 2026-11-28 17:20 ART
-- Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
-- Threads revisado / OK (nada pendiente; t06 sale 20:00)
-
-### 2026-11-28 16:20 ART
 - Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
 - Threads revisado / OK (nada pendiente; t06 sale 20:00)
 

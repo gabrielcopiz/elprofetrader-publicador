@@ -1,3 +1,7 @@
+### 2026-11-30 20:28 ART
+- Instagram revisado / OK (nada faltante). Pausa vigente hasta 20:30 ART (límite de la app, código 4); no se tocó disparador.txt
+- Threads: disparado para t10-seis-de-noviembre a las 20:30 (la corrida lo espera y lo publica a su hora exacta; a las 20:27 todavía no figuraba en publicado.json, normal). No se repitió el disparo para no pisar la corrida en espera. ATENCIÓN: verificar en la próxima corrida que t10 haya salido.
+
 ### 2026-11-30 19:23 ART
 - Instagram revisado / OK (nada faltante)
 - Threads revisado / OK (nada faltante)
@@ -113,8 +117,4 @@
 ### 2026-11-28 20:25 ART
 - Instagram revisado / OK (todo publicado)
 - Threads faltaba t06-ochenta-y-nueve-minutos (20:00) y se disparó 1 vez; quedó publicado / OK
-
-### 2026-11-28 19:20 ART
-- Instagram revisado / OK (todo publicado, incl. s4-28-sabado y v09-contratos)
-- Threads revisado / OK (nada pendiente; t06 sale 20:00)
 

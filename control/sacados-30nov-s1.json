@@ -1,0 +1,14 @@
+{
+ "fecha_sacado": "2026-11-30",
+ "motivo": "El fundador: 'no se calcula así' (valor del contrato). No sale hasta resolver el dato.",
+ "sacados": [
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "reels",
+   "id": "s1-un-contrato-360000",
+   "tipo": "reel",
+   "portada": true,
+   "audio_id": "964480006713500"
+  }
+ ]
+}

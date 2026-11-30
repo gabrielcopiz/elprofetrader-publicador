@@ -1,0 +1,9 @@
+Mi gráfico no se mide en minutos. Cada barra se cierra cuando se negocia una cantidad fija de contratos: 477 en el micro, 610 en el grande.
+
+Cuando el mercado se mueve mucho, aparecen muchas barras. Cuando no se mueve, casi ninguna. El gráfico va al ritmo del mercado, no del reloj.
+
+Te muestro cómo está armada mi pantalla, parte por parte, con un esquema de ejemplo.
+
+¿Tu gráfico es de minutos o de contratos? Contame.
+
+#futuros #tradingdefuturos #trading #aprenderatradear #tradingargentina

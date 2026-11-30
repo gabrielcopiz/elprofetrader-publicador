@@ -1,0 +1,13 @@
+Tres órdenes. Si las confundís, entrás donde no querías.
+
+1. A mercado: entra ya, al mejor precio que haya. Con poco volumen, ese precio puede ser peor.
+2. Límite: solo a tu precio o mejor. Si el precio no llega, no entrás.
+3. Stop: espera. Se activa cuando el precio llega a tu nivel, y recién ahí sale la orden.
+
+Definiciones: CME Group, curso sobre tipos de órdenes de futuros.
+
+Guardalo: antes de apretar, sabé cuál usás.
+
+Educativo, no es una recomendación.
+
+#futuros #tradingdesdecero #ordenes #stoploss #daytrading #tradingargentina

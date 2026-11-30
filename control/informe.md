@@ -1,3 +1,7 @@
+### 2026-11-30 19:00 ART (corrección, a pedido del dueño)
+- Instagram: el reel h02-16dias ya se publicó (https://www.instagram.com/reel/DgYan6IE2jF/). Causa: el video original no tenía pista de audio y venía a 60 fps; se agregó audio, se re-exportó a 30 fps yuv420p y se cambió el audio_id a uno que ya había funcionado. OK
+- Threads: OK
+
 ### 2026-11-30 18:30 ART
 - Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y ambas corridas FALLARON. ATENCIÓN: SIGUE FALTANDO h02-16dias. El log de Actions dice "Contenedor 18106547432109450 con estado ERROR": Instagram rechaza el contenedor del reel (revisar el video/portada/audio_id del reel, no es un problema de horario). El carrusel s2-1-lunes sale desde las 19:00
 - Threads revisado / OK (t10-seis-de-noviembre sale a las 20:30)

@@ -1,3 +1,7 @@
+### 2026-11-30 16:32 ART
+- Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y sigue sin publicarse. ATENCIÓN: SIGUE FALTANDO h02-16dias (varias horas de disparos fallidos; revisar el log de GitHub Actions). El carrusel s2-1-lunes sale desde las 19:00
+- Threads revisado / OK
+
 ### 2026-11-30 15:45 ART
 - Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y sigue sin publicarse. ATENCIÓN: SIGUE FALTANDO h02-16dias (ya van 4 disparos fallidos en total hoy; hay que revisar el log de GitHub Actions). El carrusel s2-1-lunes sale desde las 19:00
 - Threads revisado / OK (t10-seis-de-noviembre sale a las 20:30)
@@ -113,8 +117,4 @@
 ### 2026-11-28 15:20 ART
 - Instagram revisado / OK (nada pendiente; carrusel de hoy sale 19:00)
 - Threads revisado / OK (nada pendiente; t06 sale 20:00)
-
-### 2026-11-28 14:20 ART
-- Instagram revisado / OK (nada pendiente)
-- Threads revisado / OK (nada pendiente)
 

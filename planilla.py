@@ -129,6 +129,11 @@ def main():
     except Exception as e:
         print("No pude leer el diario, no hay planilla esta semana:", e); return
     c = calcular(d, viernes)
+    anotados = [f for f in c["fechas"] if (d.get("days", {}).get(f) or {}).get("skip")]
+    if not c["trades"] and not anotados:
+        # 30/11: si no hay NADA cargado en toda la semana (ni trades ni motivos), no se publica "no operé" sin dato.
+        print("El diario no tiene nada anotado esa semana (ni trades ni motivos):", "solo prueba, se arma igual" if prueba else "no se arma la planilla")
+        if not prueba: return
     carpeta = os.path.join(AQUI, "publicaciones", "planillas"); os.makedirs(carpeta, exist_ok=True)
     sl = laminas(c)
     asyncio.run(render(sl, os.path.join(carpeta, pid), os.environ.get("CHROME")))

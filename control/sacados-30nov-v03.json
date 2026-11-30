@@ -1,0 +1,15 @@
+{
+ "fecha_sacado": "2026-11-30",
+ "motivo": "Video 03 mal editado: el recorte de su voz deja 'Me sacó el stop 4 minutos', sin sentido. Pedido del fundador: no puede salir. Se rehace con una frase regrabada.",
+ "sacados": [
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "reels",
+   "id": "v03-despues-de-un-stop",
+   "tipo": "reel",
+   "portada": true,
+   "audio_id": "1540755600953104",
+   "voz": true
+  }
+ ]
+}

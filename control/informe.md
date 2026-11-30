@@ -1,3 +1,7 @@
+### 2026-11-29 23:20 ART
+- Instagram revisado / OK (s4-28-sabado, v09-contratos, s4-29-domingo y v08-stop publicados; nada pendiente)
+- Threads revisado / OK (los 6 posteos de ayer y hoy publicados; nada pendiente)
+
 ### 2026-11-29 22:21 ART
 - Instagram revisado: OK (nada faltante)
 - Threads revisado: OK (nada faltante)
@@ -113,8 +117,3 @@
 ### 2026-11-27 22:20 ART
 - Instagram: revisado, OK (todo lo de hoy y ayer publicado; lo del 28/11 todavía no corresponde)
 - Threads: revisado, OK (todo lo de hoy y ayer publicado; lo del 28/11 todavía no corresponde)
-
-### 2026-11-27 21:21 ART
-- Instagram: revisado, OK (5-viernes y v07-muestra publicados; lo del 28/11 todavía no corresponde)
-- Threads: revisado, OK (t3-04 y op-2026-11-27 publicados; lo del 28/11 todavía no corresponde)
-

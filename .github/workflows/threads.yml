@@ -4,8 +4,7 @@ on:
     # Cada 30 minutos de 8:13 a 23:43 ART (GitHub se atrasa: corre seguido y el script decide por la hora real).
     - cron: "13,43 11-23 * * *"
     - cron: "13,43 0-2 * * *"
-    # Lunes 10:21 ART: renovar la llave (dura 60 días)
-    - cron: "21 13 * * 1"
+    # La llave (dura 60 días) se renueva sola en CUALQUIER corrida si pasaron 6 días (30/11: GitHub se salteó el lunes 10:21).
   push:
     branches: [main]
     paths: [threads/posteos.json, threads/disparador.txt]
@@ -13,6 +12,9 @@ on:
     inputs:
       prueba_operativa:
         description: "Solo prueba: muestra el texto de operativa de ese día (AAAA-MM-DD), no publica"
+        required: false
+      renovar:
+        description: "Escribí si para renovar la llave ahora (no publica nada)"
         required: false
 permissions:
   contents: write
@@ -22,13 +24,14 @@ concurrency:
 jobs:
   threads:
     runs-on: ubuntu-latest
+    timeout-minutes: 90   # la corrida puede esperar hasta 65 min al próximo posteo para publicarlo a su hora
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Renovar la llave (lunes)
-        if: ${{ github.event.schedule == '21 13 * * 1' }}
+      - name: Renovar la llave ahora (pedido a mano)
+        if: ${{ inputs.renovar == 'si' }}
         env:
           THREADS_CLAVE: ${{ secrets.THREADS_CLAVE }}
         run: python publicar_threads.py --renovar
@@ -38,12 +41,12 @@ jobs:
           DIARIO_KEY: ${{ secrets.DIARIO_KEY }}
         run: python diario_threads.py --prueba ${{ inputs.prueba_operativa }}
       - name: Agendar la operativa del día (desde las 19 ART, con los trades reales)
-        if: ${{ inputs.prueba_operativa == '' }}
+        if: ${{ inputs.prueba_operativa == '' && inputs.renovar != 'si' }}
         env:
           DIARIO_KEY: ${{ secrets.DIARIO_KEY }}
         run: python diario_threads.py
-      - name: Publicar el posteo que toque
-        if: ${{ inputs.prueba_operativa == '' }}
+      - name: Publicar el posteo que toque (renueva la llave si hace falta y espera al próximo si sale en menos de 65 min)
+        if: ${{ inputs.prueba_operativa == '' && inputs.renovar != 'si' }}
         env:
           THREADS_CLAVE: ${{ secrets.THREADS_CLAVE }}
         run: python publicar_threads.py --auto
@@ -52,5 +55,5 @@ jobs:
         run: |
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
-          git add threads/publicado.json threads/llave.enc threads/posteos.json
+          git add threads/publicado.json threads/llave.enc threads/posteos.json threads/llave_estado.json 2>/dev/null || git add threads/publicado.json threads/llave.enc threads/posteos.json
           git diff --cached --quiet || (git commit -m "Threads: registro" && git pull --rebase -q && git push)

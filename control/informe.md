@@ -1,3 +1,7 @@
+### 2026-11-30 09:26 ART
+- Instagram revisado / OK (nada vencido pendiente; reels desde 12:30 y carruseles desde 19:00)
+- Threads faltaba t09-fondeo-examen (09:00) y se disparó una vez; quedó publicado. Lo demás de hoy sale a su hora
+
 ### 2026-11-29 23:20 ART
 - Instagram revisado / OK (s4-28-sabado, v09-contratos, s4-29-domingo y v08-stop publicados; nada pendiente)
 - Threads revisado / OK (los 6 posteos de ayer y hoy publicados; nada pendiente)
@@ -114,6 +118,3 @@
 - Instagram: revisado, OK (todo lo de hoy y ayer publicado)
 - Threads: revisado, OK (todo lo de hoy y ayer publicado)
 
-### 2026-11-27 22:20 ART
-- Instagram: revisado, OK (todo lo de hoy y ayer publicado; lo del 28/11 todavía no corresponde)
-- Threads: revisado, OK (todo lo de hoy y ayer publicado; lo del 28/11 todavía no corresponde)

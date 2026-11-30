@@ -215,16 +215,40 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-08",
+  "carpeta": "reels",
+  "id": "s1-un-contrato-360000",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "964480006713500"
+ },
+ {
   "fecha": "2026-12-09",
   "carpeta": "semana3",
   "id": "s3-3-miercoles",
   "laminas": 7
  },
  {
+  "fecha": "2026-12-09",
+  "carpeta": "reels",
+  "id": "s2-reserva-federal-16-y-1630",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "833018958171774"
+ },
+ {
   "fecha": "2026-12-10",
   "carpeta": "semana3",
   "id": "s3-4-jueves",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-11",
+  "carpeta": "reels",
+  "id": "s3-perdida-maxima-que-te-sigue",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1154971944635968"
  },
  {
   "fecha": "2026-12-12",
@@ -237,6 +261,14 @@
   "carpeta": "semana4",
   "id": "s4-13-domingo",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-13",
+  "carpeta": "reels",
+  "id": "s4-sumar-en-contra",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "826408910354463"
  },
  {
   "fecha": "2026-12-14",
@@ -263,6 +295,14 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-18",
+  "carpeta": "reels",
+  "id": "s6-fondeo-o-plata-propia",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1804932633795858"
+ },
+ {
   "fecha": "2026-12-19",
   "carpeta": "semana4",
   "id": "s4-19-sabado",
@@ -281,6 +321,14 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-21",
+  "carpeta": "reels",
+  "id": "s7-el-miedo-son-tres",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "2697378737086947"
+ },
+ {
   "fecha": "2026-12-22",
   "carpeta": "semana5",
   "id": "s5-22-martes",
@@ -297,6 +345,14 @@
   "carpeta": "semana5",
   "id": "s5-24-jueves",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-24",
+  "carpeta": "reels",
+  "id": "s9-sp500-son-500",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1130170101763535"
  },
  {
   "fecha": "2026-12-26",

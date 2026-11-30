@@ -1,0 +1,15 @@
+Un solo contrato del S&P 500 vale 360.000 dólares.
+
+La cuenta (precio de ejemplo: 7.200 puntos):
+→ ES, el grande: 7.200 × 50 dólares por punto = 360.000
+→ MES, el micro: 7.200 × 5 dólares por punto = 36.000
+
+No ponés esa plata: dejás una garantía. Según CME, suele ser del 3 al 12 % del valor del contrato.
+
+Por eso un movimiento chico es mucha plata: 10 puntos con 1 contrato son 500 dólares en el ES y 50 en el micro.
+
+Guardalo y hacé esta cuenta antes de operar.
+
+Educativo, no es una recomendación.
+
+#futuros #sp500 #microfuturos #tradingdesdecero #gestionderiesgo #daytrading #tradingargentina

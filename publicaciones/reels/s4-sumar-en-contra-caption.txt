@@ -1,0 +1,17 @@
+Sumar en contra: arriesgás 15 puntos, no 10.
+
+Sumar contratos cuando el trade va en contra tiene un nombre amable: "buscar mejor precio". La cuenta dice otra cosa.
+
+Ejemplo: entrás con 1 contrato y el stop a 10 puntos. El precio va 5 en contra y sumás otro, con el mismo stop.
+
+Si toca el stop: 10 + 5 = 15 puntos. Un 50 % más de lo que habías aceptado perder antes de entrar.
+
+Y lo decidiste adentro del trade.
+
+Ejemplo didáctico: no es un trade real.
+
+Mandáselo al que suma en contra.
+
+Educativo, no es una recomendación.
+
+#futuros #gestionderiesgo #psicotrading #stoploss #daytrading #tradingargentina

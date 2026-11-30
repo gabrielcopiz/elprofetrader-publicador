@@ -606,6 +606,732 @@
       ],
       "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
       "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
+    },
+    {
+      "id": "t5-01-inflacion-antes-de-abrir",
+      "fecha": "2026-12-10",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Hoy a las 10:30 de Argentina sale la inflación de Estados Unidos de noviembre (el índice de precios al consumidor).\n\nUn detalle para el que arranca: a esa hora la bolsa de Nueva York todavía no abrió (abre a las 11:30), pero el futuro del S&P 500 ya está operando. Por eso el gráfico se puede mover fuerte antes de la apertura.\n\nNo es una señal: es el calendario.\n\n¿Vos operás la apertura o esperás un rato? Respondé APERTURA o ESPERO."
+      ],
+      "fuente": "Fecha y hora: calendario de la Oficina de Estadísticas Laborales de Estados Unidos (bls.gov), inflación de noviembre el jueves 10/12/2026 a las 8:30 de Nueva York = 10:30 de Argentina; verificada en dos páginas del organismo (control/plan-diciembre.md, punto 5). Apertura 11:30: carruseles/semana4.py (s4-12-sabado). Futuro operando casi 24 horas: CME Group (ya publicado en t4-12). Conversión horaria: publicador/threads/calculos-posteos-2026-12-10-al-31.py. Sin datos del fundador. A COMPROBAR el 9/12 que la fecha no haya cambiado en el calendario oficial.",
+      "por_que_trae_gente": "Tipo: explicación simple y oportuna para el que arranca. Sale el día del dato, cuando el que opera lo está buscando. Ángulo nuevo respecto del t4-04 (empleo): el futuro ya opera cuando la bolsa todavía no abrió. Respuesta de una palabra."
+    },
+    {
+      "id": "t5-02-el-piso-sube-sin-cobrar",
+      "fecha": "2026-12-10",
+      "hora": "13:00",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "Hay pérdidas máximas que suben con plata que nunca cobraste.\n\nEjemplo para entenderlo: cuenta de 25.000, pérdida máxima de 1.000, piso en 24.000.\n\nEntrás, el trade llega a +400 sin cerrar y vuelve. Salís en cero.\n\nSi tu prueba calcula la pérdida máxima en el momento, el piso subió igual a 24.400: no ganaste nada y tu margen ahora es 600.\n\nSi la calcula al cierre del día, el piso sigue en 24.000.\n\n¿Sabías esto antes de pagar tu prueba? Sí o no."
+      ],
+      "fuente": "Ejemplo didáctico (25.000, 1.000, piso 24.000; ganancia sin cerrar de +400 → piso 24.400, margen 600; al cierre del día el piso no se mueve): publicador/threads/calculos-posteos-2026-12-10-al-31.py. Cifras base iguales a carruseles/semana2.py (s2-3-miercoles) y t4-14. No son números de su cuenta ni de una firma. Búsquedas: investigacion/2026-11-23/autocompletar.json y autocompletar-2.json. A COMPROBAR: que el cálculo \"en el momento\" tome la ganancia flotante máxima, en el reglamento oficial de al menos dos firmas (sin nombrarlas en el posteo).",
+      "por_que_trae_gente": "Tipo: explicación para el que arranca en fondeo. Sigue al t4-14 (el piso que sube al ganar) con el caso que más sorprende: el piso sube con una ganancia que se devolvió. Búsquedas reales: \"trailing drawdown que es\", \"que es el drawdown en cuentas de fondeo\". Ejemplo que se guarda + respuesta de sí o no."
+    },
+    {
+      "id": "t5-03-mucho-movimiento",
+      "fecha": "2026-12-10",
+      "hora": "20:30",
+      "tema": "Psicotrading",
+      "partes": [
+        "El 23 de noviembre anoté en mi diario: \"Muchísima volatilidad, zonas enormes. Jamás dio entrada\". No operé.\n\nUn día con mucho movimiento no es un día con más oportunidades para vos. Es un día con más movimiento.\n\nTu setup no aparece más seguido porque el gráfico se mueva más. Lo que sí aparece más seguido es la tentación de entrar igual.\n\nLos días de mucho movimiento, ¿operás MÁS o MENOS?"
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): día 23/11/2026, motivo de no operar \"señal\", nota textual \"Muchisima volatilidad zonas enormes Jamas dio entrada\" (solo se agregaron tildes y mayúsculas). Ese día no hay trades cargados. El resto es opinión. \"Suele traer movimiento\" (en esta ficha, no en el posteo) no es un dato medido.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading. Cierra el día de la inflación (que suele traer movimiento) con una frase textual del diario como prueba y una postura discutible. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-04-que-es-esh7",
+      "fecha": "2026-12-11",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "El lunes 14 empieza el pase al contrato de marzo del S&P 500. Para que no te pierdas con los nombres:\n\nESH7 se lee así:\nES: el contrato (MES si es el micro).\nH: el mes de vencimiento. H es marzo.\n7: el año, 2027.\n\nO sea: el S&P 500 de marzo de 2027.\n\nLos meses de vencimiento son cuatro y cada uno tiene su letra: H marzo, M junio, U septiembre, Z diciembre.\n\nAlgunas plataformas lo muestran con números: 03-27.\n\n¿Sabías leerlo? Sí o no."
+      ],
+      "fuente": "Letras de los meses (H marzo, M junio, U septiembre, Z diciembre) y ciclo trimestral del S&P 500: CME Group (especificación del contrato); Z y H ya publicadas en carruseles/semana4.py (s4-05-sabado). Pase el lunes 14/12: regla de CME, \"lunes anterior al tercer viernes del mes de vencimiento\" (cmegroup.com/trading/equity-index/rolldates.html, buscada el 29/11) y control/plan-diciembre.md punto 5. Cuenta del tercer viernes y del lunes: publicador/threads/calculos-posteos-2026-12-10-al-31.py. A COMPROBAR: que su plataforma muestre el contrato como \"03-27\" (mirar una captura de sus grabaciones); si no, se saca esa línea.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca. Prepara la semana del cambio de contrato con algo que el principiante ve en la pantalla y no entiende. Utilidad que se guarda + respuesta de sí o no."
+    },
+    {
+      "id": "t5-05-dia-1",
+      "fecha": "2026-12-11",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "En mi diario hay una frase que escribí dos veces en tres días: \"Todos los días son día 1\".\n\nNo es una frase linda. Es práctica.\n\nEl trade de hoy no sabe que el martes perdiste. Tampoco sabe que ayer ganaste. Si entrás con la semana encima, entrás a cobrarte algo o a cuidar algo. Y ninguna de las dos cosas está en el gráfico.\n\nEl lunes, ¿arrancás en CERO o con la semana ENCIMA?"
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): campo reflexión del 25/11 (\"Todos los dias on dia 1\", así escrito) y del 27/11 (\"todos los dias son dia 1 Ego controlado\"). El resto es opinión.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading para el viernes. Frase textual suya (prueba real, no lema armado) + explicación en palabras del que opera. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-06-grande-o-micro",
+      "fecha": "2026-12-11",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta para los que ya operan futuros del S&P 500: ¿arrancaste con el contrato grande o con el micro?\n\nEs el mismo gráfico. Cambia la plata: en el grande cada punto vale 50 dólares; en el micro, 5.\n\nYo hoy opero los dos y elijo según el riesgo que quiero asumir en ese trade.\n\nRespondé GRANDE o MICRO. Y si pudieras volver a empezar, ¿con cuál arrancarías y por qué?"
+      ],
+      "fuente": "Valor del punto ES 50 y MES 5 dólares: CME Group (carruseles/semana3.py, s3-4-jueves; t4-02). \"Opero los dos y elijo según el riesgo\": dicho por el fundador el 26/11 (youtube/serie-futuros.html, clase 1, \"De dónde sale cada dato\"); el diario tiene trades en ES y en MES. No se recomienda ningún contrato. Búsquedas: investigacion/2026-11-23/autocompletar.json.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta de una palabra con invitación a contar más (respuestas largas que otros leen). Búsquedas reales: \"micro futuros sp500\", \"micro contratos de futuros\"."
+    },
+    {
+      "id": "t5-07-cuantos-contratos",
+      "fecha": "2026-12-12",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de sábado: ¿con cuántos contratos operás?\n\nDecime el número y si es grande o micro. Ejemplo: \"3 micro\".\n\nNo es para ver quién opera más grande. Es para ver cómo opera la mayoría de los que leen esto, que es algo que casi nunca se dice en voz alta.\n\nY si todavía estás en simulador, poné \"simulador\". También cuenta."
+      ],
+      "fuente": "Sin datos del fundador. Eje pedido en control/plan-diciembre.md, punto 4 (semana del 10 al 13/12).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad (eje del plan para el fin de semana: cuántos contratos usa cada uno). Respuesta de un número, con salida para el que no opera todavía."
+    },
+    {
+      "id": "t5-08-nacieron-con-granos",
+      "fecha": "2026-12-12",
+      "hora": "13:00",
+      "tema": "Futuros",
+      "partes": [
+        "Los futuros no nacieron en una pantalla. Nacieron con granos.\n\nEn 1848 se fundó en Chicago una bolsa de granos. El que sembraba quería asegurarse hoy un precio para lo que iba a cosechar después.\n\nEso es un futuro: un contrato con un precio de hoy para una fecha más adelante.\n\nHoy la misma idea se usa con petróleo, oro e índices como el S&P 500. Y como el contrato tiene fecha, vence. El próximo vencimiento del S&P 500 es el viernes 18.\n\n¿Lo sabías? Sí o no."
+      ],
+      "fuente": "Bolsa de granos de Chicago fundada en 1848: youtube/serie-futuros.html (clase 1, bloque 2 y \"De dónde sale cada dato\"; historia publicada por CME Group). Vencimiento del contrato de diciembre el viernes 18/12/2026: control/plan-diciembre.md punto 5 (fuente secundaria) y ya publicado en t05. A COMPROBAR en la página del contrato de CME. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca. Sorpresa (el origen agrícola) que se cuenta en 20 segundos y deja la idea de que el futuro vence. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-09-repasar-sin-el-despues",
+      "fecha": "2026-12-12",
+      "hora": "20:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Si este fin de semana repasás tus trades, cuidado con una trampa: mirar el gráfico de después.\n\nVes adónde fue el precio y empezás a corregir el trade con información que no tenías cuando entraste.\n\nLo que sirve repasar es lo que sí sabías en ese momento: qué decía tu plan, qué anotaste antes de entrar y si hiciste lo que habías decidido.\n\n¿Repasás con el GRÁFICO o con el DIARIO?"
+      ],
+      "fuente": "Opinión, sin datos del fundador. Misma línea de lo publicado sobre la frase de después (\"si lo ponía un poco más lejos\", t10) y de medir el proceso y no el resultado (carruseles/semana1.py, 5-viernes).",
+      "por_que_trae_gente": "Tipo: idea de psicotrading para el fin de semana (día de repaso). Nombra una trampa que el lector reconoce y propone qué mirar. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-10-horas-de-pantalla",
+      "fecha": "2026-12-13",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de domingo: un día de mercado, ¿cuántas horas estás frente a la pantalla?\n\nContá todo. El gráfico abierto mientras no operás también cuenta.\n\nPregunto porque casi nadie lo mide. Y las horas de mirar sin que aparezca nada son justamente las que empujan a entrar por aburrimiento.\n\nDecime el número."
+      ],
+      "fuente": "Sin datos del fundador: sus horas de pantalla no están en el diario, por eso no se dicen. Aburrimiento como motivo de entrada: carruseles/semana4.py (s4-29-domingo), ya publicado en t4-13. \"Casi nadie lo mide\" es opinión (no hay medición).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta de un número en el día más flojo de la semana. Conecta con el motivo de entrada más reconocible (aburrimiento)."
+    },
+    {
+      "id": "t5-11-tres-cosas-antes-de-pagar",
+      "fecha": "2026-12-13",
+      "hora": "13:00",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "Antes de pagar una prueba de fondeo, leé tres cosas en la página oficial, el mismo día que pagás:\n\n1. El objetivo: cuánto tenés que ganar.\n2. La pérdida máxima: cuánto podés perder y cómo se calcula (al cierre del día o en el momento).\n3. Cómo se cobra: qué condiciones hay para sacar la plata.\n\nLas reglas cambian seguido y cada firma pone las suyas. No te quedes con lo que dice un video de hace un año.\n\n¿Cuál de las tres te costó más entender? OBJETIVO, PÉRDIDA o COBRO."
+      ],
+      "fuente": "Las tres cosas y \"cada empresa tiene sus reglas y las cambian seguido\": youtube/serie-futuros.html, clase 5, bloque 6. Sin datos del fundador, sin nombrar firmas y sin hablar de sus cobros. Demanda de fondeo (197 a 209 mil vistas): youtube/guiones-youtube.html (investigación 23/11).",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca en fondeo. Lista corta que se guarda, sin vender ninguna firma (lo que el público castiga). Respuesta de una palabra entre tres."
+    },
+    {
+      "id": "t5-12-semana-de-vencimiento",
+      "fecha": "2026-12-13",
+      "hora": "20:00",
+      "tema": "Futuros",
+      "partes": [
+        "Domingo a la noche. Esta semana los futuros del S&P 500 tienen dos fechas para anotar:\n\nLunes 14: el día que CME marca para pasar del contrato de diciembre (Z) al de marzo (H).\nViernes 18: vence el de diciembre.\n\nNo te cambian el plan. Te cambian qué contrato tenés que tener cargado en la plataforma.\n\nSi en estos días ves el gráfico de diciembre cada vez más quieto, no se rompió nada: la gente ya se fue al de marzo.\n\n¿Te tocó alguna vez operar el contrato viejo sin darte cuenta? Sí o no."
+      ],
+      "fuente": "Lunes 14/12: regla de CME (lunes anterior al tercer viernes; cmegroup.com/trading/equity-index/rolldates.html) aplicada a diciembre 2026 en publicador/threads/calculos-posteos-2026-12-10-al-31.py; control/plan-diciembre.md punto 5 aclara que hay proveedores de datos que cambian el viernes 11. Vencimiento 18/12: plan punto 5 (fuente secundaria) y t05. A COMPROBAR en la página del contrato de CME. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: explicación simple y oportuna para el que arranca. Sale la noche anterior a la semana del vencimiento, con las dos fechas en una lista que se guarda."
+    },
+    {
+      "id": "t5-13-z-o-h",
+      "fecha": "2026-12-14",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Hoy es el día de cambio de contrato en los futuros del S&P 500.\n\nAntes de tu primera orden, mirá qué tenés cargado en el gráfico: ¿la Z (diciembre) o la H (marzo)?\n\nDesde hoy el volumen se va al de marzo. El de diciembre vence el viernes.\n\nRespondé con una letra: Z o H."
+      ],
+      "fuente": "Regla de cambio de CME (lunes anterior al tercer viernes): cmegroup.com/trading/equity-index/rolldates.html; vencimiento 18/12: control/plan-diciembre.md punto 5. \"El volumen se va al de marzo\": definición de la fecha de cambio de CME y carrusel s4-05-sabado. A COMPROBAR el 11/12 en la página de CME. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: pregunta oportuna y corta (los cortos tienen más interacción en Threads, según la regla de posteos.json). Respuesta de una letra, el mismo día del cambio."
+    },
+    {
+      "id": "t5-14-consistencia-cuanto-falta",
+      "fecha": "2026-12-14",
+      "hora": "13:00",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "La regla de consistencia tiene una cuenta que conviene hacer antes de que te toque.\n\nEjemplo: ganaste 1.500 en total y tu mejor día fue de 900. Ese día pesa 60%.\n\nSi tu prueba pide que ningún día pese más del 50%, tenés que llegar a 1.800 en total (900 es la mitad de 1.800). Te faltan 300.\n\nY si en el camino hacés un día más grande que 900, la cuenta se vuelve a hacer con ese día.\n\nCada firma pone su porcentaje. ¿La tuya tiene esta regla? Sí o no."
+      ],
+      "fuente": "Cuenta exacta (900 ÷ 1.500 = 60%; 900 ÷ 0,5 = 1.800; faltan 300): publicador/threads/calculos-posteos-2026-12-10-al-31.py. Ejemplo didáctico, no es su cuenta. Cómo funciona la regla: carruseles/semana4.py (s4-06-domingo) y t3-04 (50% en su evaluación actual, ya publicado). Búsqueda: investigacion/2026-11-23. No se usan los 2.162 y 645 de su evaluación aprobada porque son el tema del video C2 del 19/12.",
+      "por_que_trae_gente": "Tipo: explicación con una cuenta para el que está en fondeo (eje del plan: regla de consistencia). Ángulo nuevo respecto del t3-04, que preguntaba si era justa: acá está cuánto te falta. Búsqueda real \"qué es la consistencia en cuentas de fondeo\"."
+    },
+    {
+      "id": "t5-15-ego-controlado",
+      "fecha": "2026-12-14",
+      "hora": "20:30",
+      "tema": "Psicotrading",
+      "partes": [
+        "La frase de alarma no aparece solo después de perder. También aparece después de ganar.\n\nEl 27 de noviembre venía de tres trades ganados en mis últimos cuatro (el otro salió en cero). Ese día escribí en mi diario: \"Ego controlado\".\n\nDespués de una racha buena aparece otra idea: que hoy podés un poco más. Más contratos, el stop más lejos, una entrada que no es la tuya.\n\nDespués de una racha buena, ¿agrandás el tamaño? Sí o no."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): trades 16/11 (MES corto 7.454 → 7.444,83, ganado), 20/11 (ES corto 7.103,25 → 7.095,75, ganado), 24/11 (MES largo, entrada = salida 7.185, en cero) y 25/11 (MES largo 7.183,50 → 7.203,50, ganado); reflexión del 27/11: \"todos los dias son dia 1 Ego controlado\". Por qué lo escribió no está anotado: no se dice. Los resultados: publicador/threads/calculos-posteos-2026-12-10-al-31.py (sección de diario).",
+      "por_que_trae_gente": "Tipo: idea de psicotrading (eje del plan: la frase de alarma). Ángulo nuevo respecto del t12 (frases antes de perder): la alarma después de ganar. Dato real + respuesta de sí o no."
+    },
+    {
+      "id": "t5-16-tres-ordenes",
+      "fecha": "2026-12-15",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Tres órdenes que conviene distinguir antes de tu primer trade:\n\nA mercado: entra ya, al precio que haya en ese momento.\nLímite: entra solo a tu precio o a uno mejor. Si el precio no llega, no entra.\nStop: queda esperando y se activa cuando el precio toca el nivel que pusiste.\n\nLa límite tiene un costo que pocos cuentan: a veces el precio no llega por poco, se va para tu lado y te quedás afuera.\n\n¿Con cuál entrás vos? MERCADO o LÍMITE."
+      ],
+      "fuente": "Definiciones generales de los tipos de orden (material educativo de CME Group). A COMPROBAR con la página educativa oficial antes de publicar (mismo pendiente del animado S5 del plan). Sin datos del fundador: su orden límite sin llenar del 25/11 no se usa porque es el tema del carrusel del 22/12.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca (eje del plan: órdenes a mercado, límite y stop). Lista que se guarda + elección de una palabra."
+    },
+    {
+      "id": "t5-17-limite-del-dia",
+      "fecha": "2026-12-15",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Tu límite de pérdida del día sirve si lo escribiste antes de abrir.\n\nSi lo decidís cuando ya estás abajo, no es un límite: es una negociación. Y la negocia la peor versión tuya del día, la que acaba de perder.\n\nDos cosas para tener escritas antes de la primera orden:\ncuánto podés perder hoy,\ny qué hacés cuando llegás: cerrar la plataforma, levantarte, apagar.\n\n¿Tenés tu límite del día escrito? Sí o no."
+      ],
+      "fuente": "\"No respetar la pérdida diaria\": lista textual del público (youtube/guiones-youtube.html, investigación 23/11; publicada en t3-03). Levantarse después de perder: t02 (confirmado por el fundador el 23/11). El resto es opinión. Sin datos del fundador: su límite diario en plata no se publica.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading. Toma el primer error de la lista del público (\"no respetar la pérdida diaria\") y lo baja a una acción concreta. Distinto del t4-10, que era el máximo de trades. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-18-por-que-no-doy-senales",
+      "fecha": "2026-12-15",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "No doy señales ni digo dónde entrar. Tiene un motivo.\n\nMi entrada sale de mi plan, de mi stop y del riesgo que decidí para ese trade. Copiada por otro, con otro tamaño y otra cuenta, ya es otro trade.\n\nLo que sí muestro es mi diario: lo que hice, por qué y cómo salió. Con los stops y los días que no entro.\n\n¿Alguna vez seguiste señales de alguien? Contame cómo te fue."
+      ],
+      "fuente": "Regla de la marca, sin señales ni recomendaciones: memoria project_marca_trading_referente (18/11). Elegir el contrato según el riesgo: dicho por el fundador el 26/11 (serie-futuros, clase 1). \"Mi diario, no una recomendación\" y mostrar stops y días sin entrar: operativa diaria y t3-08. No se dice que él haya seguido señales.",
+      "por_que_trae_gente": "Tipo: postura de marca. Marca la diferencia con las cuentas de señales (el público desconfía del que vende) y pide una historia: respuestas largas que otros leen."
+    },
+    {
+      "id": "t5-19-477-y-610",
+      "fecha": "2026-12-16",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Ya conté que opero con barras de contratos: cada barra se cierra cuando se negoció una cantidad fija de contratos, no cuando pasa un minuto.\n\nEl número que uso: 477 contratos por barra en el micro del S&P 500 y 610 en el grande.\n\nNo es un número mágico ni te digo que uses ese. Es el mío, y lo cuento para que sepas qué estás mirando en mis grabaciones.\n\n¿Con qué gráfico operás vos? TIEMPO, TICKS, CONTRATOS u otro."
+      ],
+      "fuente": "477 contratos en el MES y 610 en el ES: dicho por el fundador el 27/11 (memoria feedback_profe_trader_barras_de_contratos; youtube/serie-futuros.html, clase 3, bloque 3). Definición de la barra de contratos: t4-07. No se dice por qué eligió esos números: no está escrito.",
+      "por_que_trae_gente": "Tipo: explicación con dato propio. Completa el t4-07 (que no daba el número) con el diferencial que nombró el fundador. Respuesta de una palabra."
+    },
+    {
+      "id": "t5-20-cuantos-stops-te-entran",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "Antes de una prueba de fondeo, hacé esta división: pérdida máxima ÷ tu stop.\n\nEjemplo: pérdida máxima de 1.000 y stops de 250. Te entran 4, si arrancás de cero.\n\nCon 40% de acierto, en 20 trades la chance de que aparezcan 4 stops seguidos es 72%.\n\nNo es operar mal: es una racha. Le pasa a todos, también a los rentables. Por eso en fondeo, si ya sos rentable, lo que importa es el tiempo: que la cuenta aguante. Somos traders, no apostadores.\n\n¿La hiciste antes de pagar? Sí o no."
+      ],
+      "fuente": "Cuenta exacta (1.000 ÷ 250 = 4; probabilidad de al menos 4 pérdidas seguidas en 20 trades con 60% de pérdida, trades independientes, sin comisiones = 71,9%): publicador/threads/calculos-posteos-2026-12-10-al-31.py. Ejemplo didáctico, no es su cuenta. Encuadre de cuentas quemadas (le pasa a todos, también a los rentables; tiempo solo si sos rentable; traders, no apostadores): pedido del fundador del 25/11 (memoria feedback_profe_trader_trader_no_apostador). 64 mil vistas: competencia/2026-11-22-interaccion.md.",
+      "por_que_trae_gente": "Tipo: explicación con una cuenta para el que arranca en fondeo. Sorpresa (72%) + la idea central de la marca (el fondeo se gana con tiempo). Calca el ángulo que más rinde en la búsqueda \"cómo pasar cuentas de fondeo usando matemáticas\" (64 mil vistas)."
+    },
+    {
+      "id": "t5-21-el-mercado-no-lleva-la-cuenta",
+      "fecha": "2026-12-16",
+      "hora": "20:30",
+      "tema": "Psicotrading",
+      "partes": [
+        "Dos stops seguidos y aparece la idea: \"el próximo tiene que salir\".\n\nLa cuenta dice otra cosa. Si acertás 4 de cada 10, después de dos stops el próximo trade sigue teniendo 40% de chances. El mercado no lleva la cuenta de lo que perdiste.\n\nY tres stops seguidos no son raros: con ese acierto, la chance de que tres trades seguidos sean stop es 21,6%. Más de 1 de cada 5.\n\nDespués de dos stops, ¿cómo tomás el tercero: IGUAL, MÁS CHICO o NO LO TOMO?"
+      ],
+      "fuente": "Cuenta exacta (0,6 × 0,6 × 0,6 = 21,6%), con el supuesto de trades independientes y 40% de acierto, el mismo de t4-11 y t04: publicador/threads/calculos-posteos-2026-12-10-al-31.py. No es un dato del fundador. Trade de revancha: carrusel 2-martes (carruseles/semana1.py) y t02.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con una cuenta. Desarma la creencia del trade de revancha (\"me toca\") con un número simple. Elección entre tres respuestas cortas."
+    },
+    {
+      "id": "t5-22-cinco-momentos",
+      "fecha": "2026-12-17",
+      "hora": "09:00",
+      "tema": "Trading",
+      "partes": [
+        "Un trade tiene cinco momentos, y en cada uno se decide algo distinto:\n\n1. Antes de entrar: qué estás esperando y qué dice tu plan.\n2. La entrada: dónde, con cuántos contratos y dónde va el stop.\n3. Mientras está abierto: qué hacés con el stop.\n4. La salida: dónde y por qué ahí.\n5. Después: anotarlo, con cómo estabas.\n\n¿En cuál te equivocás más? Decime el número."
+      ],
+      "fuente": "Los cinco momentos: estructura de la clase 6 de youtube/serie-futuros.html (bloques 3 a 7). Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca. Lista numerada que se guarda y que se contesta con un número."
+    },
+    {
+      "id": "t5-23-un-gasto-no-un-error",
+      "fecha": "2026-12-17",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Un stop bien puesto no es un error. Es un gasto.\n\nEl 20 de noviembre, después de tres días sin entrar, escribí en mi diario: \"Hay gastos de operativa que son inevitables, el trading son probabilidades, solo opero cuando encuentro la mía\".\n\nEl error es otra cosa: mover el stop sin plan, entrar sin tu setup, agrandar para recuperar. Eso sí se puede evitar.\n\nTu último stop, ¿fue GASTO o ERROR?"
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): reflexión del 20/11, textual: \"Hay gastos de operativa que son inevitables, el trading son probabilidades, solo opero cuando encuentro la mía\"; intención del mismo día: \"Respetar mi plan van 3 dias de operativa sin entradas\" (17, 18 y 19/11 sin entrar, ya publicado en t08). Ese mismo día el video C6 habla de la frase antes de un mal trade: acá el tema es otro.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con frase textual del diario. Separa el stop (inevitable) del error (evitable), que es lo que más se confunde después de perder. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-24-dia-de-la-semana",
+      "fecha": "2026-12-17",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta corta: ¿qué día de la semana operás peor?\n\nHay quien llega al lunes con la semana anterior encima. Y hay quien el viernes quiere cerrar la semana en verde a la fuerza.\n\nRespondé con el día. Y si sabés por qué, contalo."
+      ],
+      "fuente": "Sin datos del fundador. Las dos situaciones ya se publicaron como ideas: t4-05 (viernes) y t5-05 (lunes). Opinión.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta de una palabra que cualquiera puede dar y que invita a contar el motivo."
+    },
+    {
+      "id": "t5-25-vence-hoy",
+      "fecha": "2026-12-18",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Hoy vence el contrato de diciembre del S&P 500 (la Z, en el grande y en el micro).\n\nPara el que arranca: un futuro tiene fecha. Cuando llega, ese contrato deja de operarse y la gente sigue en el siguiente, el de marzo (la H). Pasa cuatro veces por año: marzo, junio, septiembre y diciembre.\n\nSi todavía tenés cargado el de diciembre, hoy es el día de cambiarlo.\n\n¿Ya lo cambiaste? Sí o no."
+      ],
+      "fuente": "Vencimiento el tercer viernes de diciembre, 18/12/2026: control/plan-diciembre.md punto 5 (listado de Databento) y cuenta del tercer viernes en publicador/threads/calculos-posteos-2026-12-10-al-31.py. Ciclo trimestral: especificación del contrato de CME. A COMPROBAR en la página del contrato de CME. No se dice la hora del vencimiento: no está verificada.",
+      "por_que_trae_gente": "Tipo: explicación simple y oportuna (eje del plan: viernes 18, vence el de diciembre). Sale el mismo día. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-26-esperar-o-ejecutar",
+      "fecha": "2026-12-18",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Operar tiene dos trabajos que se entrenan por separado.\n\nUno es esperar: no hacer nada mientras tu entrada no aparece, aunque pasen horas o días.\n\nEl otro es ejecutar: cuando aparece, hacerla tal cual la tenías escrita. Sin achicarla, sin agrandarla, sin dudar.\n\nHay traders que ejecutan bien y no saben esperar. Y al revés.\n\n¿Cuál te cuesta más a vos: ESPERAR o EJECUTAR?"
+      ],
+      "fuente": "Sin datos del fundador en el posteo. La idea de los dos trabajos sale de su reflexión del 17/11 en el diario (\"paciencia para esperar mi setup, impecabilidad al ejecutar\"), que no se cita para no hablar de él en todos los posteos (corrección del 26/11).",
+      "por_que_trae_gente": "Tipo: idea de psicotrading. Dos palabras en las que el lector se ubica enseguida. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-27-dias-sin-entrar-semana",
+      "fecha": "2026-12-18",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "Cierre de semana con una sola pregunta: ¿cuántos días de esta semana te sentaste a operar y no entraste porque no apareció tu entrada?\n\nDecime el número. 0 también vale.\n\nNo entrar cuando no aparece lo tuyo no es un día perdido. Es el plan funcionando."
+      ],
+      "fuente": "Sin datos del fundador. Criterio de contar los días sin entrada como parte del plan: t08 y la planilla del viernes (publicador/planilla.py; memoria project_marca_trading_referente, 20/11).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad de los viernes. Respuesta de un número, sin mostrar plata. Variante nueva del t4-06 (que pedía trades y stops respetados)."
+    },
+    {
+      "id": "t5-28-que-explico",
+      "fecha": "2026-12-19",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de sábado, para armar lo que viene: ¿qué te gustaría que explique en simple?\n\nRespondé con una palabra. Por ejemplo: TICK, STOP, ÓRDENES, CONTRATOS, FONDEO, DIARIO.\n\nLas leo todas."
+      ],
+      "fuente": "Sin datos del fundador. OJO: \"lo que más se repita va primero\" es un compromiso. Si se publica, anotarlo en control/compromisos.md y cumplirlo en enero.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta de una palabra y, además, investigación gratis para el plan de enero (lo que el público pide con sus palabras)."
+    },
+    {
+      "id": "t5-29-corte-de-luz",
+      "fecha": "2026-12-19",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "El 22 de octubre no operé por algo que no estaba en ningún plan: se cortó la luz.\n\nLo anoté igual: \"Se cortó la luz y cuando volvió no vi nada claro\". Y no entré.\n\nHay días que no controlás. Lo que sí controlás es no salir a buscar después lo que te perdiste.\n\n¿Te quedaste alguna vez sin luz o sin internet con un trade abierto? Contame qué pasó."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): día 22/10/2026, intención \"Sin Luz\", motivo de no operar \"ausente\", nota textual \"Se corto la luz y cuando volvio no vi nada claro\" (se agregaron tildes). Ese día no hay trades. La última frase es opinión.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con un hecho cotidiano que humaniza (le pasa a cualquiera en Argentina). Pide una historia: respuestas largas."
+    },
+    {
+      "id": "t5-30-pasarla-en-un-dia",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "¿En cuántos días querés pasar tu prueba de fondeo?\n\nSi la respuesta es \"en uno\", fijate lo que implica: para llegar al objetivo en un día tenés que arriesgar en un día lo que normalmente se reparte en muchos. Y la pérdida máxima está muy cerca.\n\nQuerer pasarla en un día es apostar. Somos traders, no apostadores.\n\nDecime el número de días que te ponés como meta. O \"ninguno\", si no te ponés meta."
+      ],
+      "fuente": "\"Querer pasarla en un día es apostar\" y \"somos traders, no apostadores\": pedido del fundador del 25/11 (memoria feedback_profe_trader_trader_no_apostador; publicado en t04). Pérdida máxima cerca: misma memoria. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: postura con pregunta de un número. Marca la diferencia de la marca con el apostador, en el lenguaje del que quiere pasar rápido."
+    },
+    {
+      "id": "t5-31-por-que-no-entre",
+      "fecha": "2026-12-20",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Mi diario no tiene solo trades. También tiene los días que no entré, con el motivo.\n\nDel 21 de octubre al 27 de noviembre anoté 12 días sin operar. En 9, el motivo fue que no apareció mi entrada. Los otros 3 los anoté como \"ausente\": un corte de luz y dos feriados.\n\nSepararlo sirve. Muchos \"no apareció\" quiere decir que el plan te cuidó. Muchos \"ausente\" es otro problema.\n\n¿Anotás los días que no operás? Sí o no."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): 12 días con motivo de no operar entre el 21/10 y el 27/11; motivo \"señal\" en 9 (26/10, 28/10, 30/10, 5/11, 17/11, 18/11, 19/11, 23/11, 27/11) y \"ausente\" en 3 (22/10 corte de luz; 9/11 y 11/11 feriados). Conteo: publicador/threads/calculos-posteos-2026-12-10-al-31.py (sección de diario). Coincide con los 7 días sin setup del 21/10 al 20/11 publicados en t08. El 11/11 dice además \"abrí y había muy poco volumen\": por eso el posteo dice \"lo anoté como ausente\" y no \"no estuve\".",
+      "por_que_trae_gente": "Tipo: técnica de diario con dato propio (eje del plan para el domingo: qué se anota en un diario). Complementa el video C9 del mismo día (lo de antes de entrar) con lo que casi nadie anota. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-32-satisfecho-despues-de-un-stop",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Después de cada trade anoto una palabra: cómo quedé.\n\nRevisé mis 16 trades del 21 de octubre al 25 de noviembre. \"Satisfecho\" aparece 6 veces. En 3 de esas 6, el trade fue un stop. En los tres había anotado \"seguí el plan\".\n\nY después de mi trade ganado más rápido, en un minuto, anoté \"indiferente\".\n\nSi tu ánimo depende solo del resultado, el próximo trade lo operás con ese ánimo.\n\nDespués de tu último stop, ¿cómo quedaste? Una palabra."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): campo \"después\" de los 16 trades del 21/10 al 25/11: Satisfecho 6 (23/10 y 27/10 y el segundo del 29/10 = stops; 12/11 y 24/11 = en cero; 25/11 = ganado), Tranquilo 3, Frustrado 3, Indiferente 2 (primer trade del 29/10 y 20/11), Enojado 1, sin anotar 1. En los tres stops con \"satisfecho\", el campo de ejecución dice \"Seguí el plan\". 20/11: entrada 13:18, salida 13:19 (ya publicado en t13). Conteo: publicador/threads/calculos-posteos-2026-12-10-al-31.py.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con dato propio que sorprende (satisfecho después de un stop). Prueba real de medir el proceso y no la plata. Respuesta de una palabra."
+    },
+    {
+      "id": "t5-33-semana-de-navidad",
+      "fecha": "2026-12-20",
+      "hora": "20:00",
+      "tema": "Trading",
+      "partes": [
+        "Mañana arranca la semana de Navidad, y no es una semana normal: tiene un día corto y un feriado en Estados Unidos. Los horarios te los dejo el miércoles.\n\nMientras tanto, una propuesta: decidí hoy cuántos días vas a operar esta semana. Hoy, con la cabeza fría, no el jueves a la mañana.\n\nDecime el número: 0, 1, 2, 3 o 4."
+      ],
+      "fuente": "Jueves 24/12 cierre anticipado y viernes 25/12 cerrado en la Bolsa de Nueva York: calendario oficial 2026-2028 de la Bolsa de Nueva York (control/plan-diciembre.md punto 5, verificado). 4 días de mercado (21 al 24/12): misma fuente. \"Te los dejo el miércoles\" se cumple con t5-40. No se afirma nada del horario de CME.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad con propuesta concreta (eje del plan: decidir antes qué días se opera). Respuesta de un número."
+    },
+    {
+      "id": "t5-34-que-es-el-volumen",
+      "fecha": "2026-12-21",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Para el que arranca: el volumen es cuántos contratos se negociaron en un rato.\n\nEl precio te dice dónde está el mercado. El volumen te dice cuánta actividad hubo para llegar ahí.\n\nPor eso dos movimientos que en el precio se ven iguales pueden ser muy distintos: uno con mucha gente operando y otro casi sin nadie.\n\n¿Vos mirás el volumen o solo el precio? VOLUMEN o PRECIO."
+      ],
+      "fuente": "Definición general de volumen (contratos negociados). Sin datos del fundador. Su nota del 11/11 (\"muy poco volumen\") no se repite porque ya salió en t3-01 y es la base del carrusel del 29/12.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca (eje del plan: semana de Navidad, poco volumen). Definición en dos líneas + elección de una palabra."
+    },
+    {
+      "id": "t5-35-cerrar-antes-de-tiempo",
+      "fecha": "2026-12-21",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "El miedo de adentro del trade tiene una cuenta.\n\nAcertás 4 de cada 10 y tu plan es ganar el doble de lo que arriesgás: da +0,2 por trade.\n\nAhora, por miedo, la mitad de tus ganadores los cerrás apenas ganás lo mismo que arriesgaste:\n0,2 × 2 + 0,2 × 1 − 0,6 × 1 = 0.\n\nCero. Mismas entradas, mismo acierto, sin comisiones. Con cerrar antes solo la mitad de las veces, todo el trabajo queda en nada.\n\n¿Cerrás los ganadores antes de tiempo? Sí o no."
+      ],
+      "fuente": "Cuenta exacta (esperanza +0,2R contra −0,2R, mismo acierto, sin comisiones): publicador/threads/calculos-posteos-2026-12-10-al-31.py. Supuesto: el acierto no cambia al cerrar antes. No es un dato del fundador. Los tres miedos: t4-01. Ese día sale el animado S7 con la lista completa.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con una cuenta (eje del plan: los tres miedos). Profundiza el miedo 2 del t4-01 (cerrar antes) en vez de repetir la lista. Sorpresa (de positivo a negativo) + respuesta de sí o no."
+    },
+    {
+      "id": "t5-36-se-puede-vivir-del-fondeo",
+      "fecha": "2026-12-21",
+      "hora": "20:30",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "¿Se puede vivir de las cuentas de fondeo? Antes de esa pregunta hay otra: cuántas pruebas se aprueban.\n\nUna de las firmas de futuros más conocidas publicó sus números de 2025: de todas las pruebas que se empezaron, se aprobó el 16,8%. Más o menos 1 de cada 6.\n\nNo lo digo para desanimarte. Es un examen difícil, con reglas, y se aprueba con tiempo, no en un día.\n\n¿Estás en una prueba ahora? ¿En qué etapa?"
+      ],
+      "fuente": "16,8% de las pruebas iniciadas de enero a diciembre de 2025 completadas: estadísticas oficiales de 2025 de Topstep (topstep.com), leídas el 29/11 solo en el extracto del buscador. A COMPROBAR abriendo la página oficial antes de publicar; si no coincide, no sale. No se nombra la firma en el posteo (regla de no nombrar firmas). No se habla de sus cobros. Búsqueda: investigacion/2026-11-23 (28 sugerencias con \"vivir\", control/plan-diciembre.md punto 3.2).",
+      "por_que_trae_gente": "Tipo: postura con dato oficial (eje del plan: ¿se puede vivir del fondeo?). Entra por una búsqueda con demanda (28 sugerencias con \"vivir\") y usa un número nuevo, distinto del 0,71% ya publicado en t09."
+    },
+    {
+      "id": "t5-37-cuanto-vale-un-contrato",
+      "fecha": "2026-12-22",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Un contrato del S&P 500 representa mucha más plata de la que ponés para operarlo.\n\nLa cuenta: precio × 50 dólares en el grande, precio × 5 en el micro. Con el índice en 7.000 puntos (número de ejemplo), un contrato grande representa 350.000 dólares. Un micro, 35.000.\n\nPor eso un movimiento chico del precio es mucha plata, para los dos lados. Eso es el apalancamiento.\n\n¿Lo sabías antes de tu primer trade? Sí o no."
+      ],
+      "fuente": "Multiplicadores ES 50 y MES 5 dólares por punto: CME Group. 7.000 es un precio de ejemplo y lo dice el posteo (sus entradas del 21/10 al 25/11 en el diario están entre 7.103 y 7.771). Cuenta: publicador/threads/calculos-posteos-2026-12-10-al-31.py. Misma idea que el animado S1 del 8/12, en otro formato y con otro número. Búsquedas: investigacion/2026-11-23/autocompletar.json.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca. Sorpresa (cuánto vale un contrato) sobre búsquedas reales: \"apalancamiento en cuentas de fondeo\", \"micro contratos de futuros\". Respuesta de sí o no."
+    },
+    {
+      "id": "t5-38-la-que-no-tomaste",
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "El primer miedo es el más silencioso: ves tu entrada y no apretás.\n\nNo queda anotado como pérdida en ningún lado. Pero si tu ventaja depende de tomar tus entradas, cada una que dejás pasar por miedo te come una parte.\n\nUna forma de verlo: anotá también las entradas que viste y no tomaste. A fin de mes, contalas.\n\n¿Cuántas dejaste pasar este mes? Decime el número."
+      ],
+      "fuente": "Sin datos del fundador. Miedo 1 (no apretar): t4-01. El ejercicio es una propuesta de la pieza, no un resultado medido.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading (eje del plan: los tres miedos, miedo 1). Ejercicio concreto + respuesta de un número."
+    },
+    {
+      "id": "t5-39-entre-una-cuenta-y-otra",
+      "fecha": "2026-12-22",
+      "hora": "20:30",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "Si hacés fondeo: cuando quemaste una cuenta, ¿cuánto tardaste en comprar otra?\n\nQuemar una cuenta le pasa a todos, también a los rentables: en fondeo la pérdida máxima está cerca y las rachas existen. Por eso, si ya sos rentable, lo que importa es el tiempo: que la cuenta aguante.\n\nLo que dice algo de vos es lo que viene después: comprar otra en el momento, con bronca, para recuperar la anterior, es apostar. Somos traders, no apostadores.\n\nRespondé HORAS, DÍAS o SEMANAS."
+      ],
+      "fuente": "Encuadre completo de cuentas quemadas (le pasa a todos, también a los rentables; pérdida máxima cerca; traders, no apostadores): pedido del fundador del 25/11 (memoria feedback_profe_trader_trader_no_apostador). \"Comprar una evaluación atrás de otra para recuperar\": t4-15. No se cuentan sus cuentas (corrección del 26/11) ni se nombra firma.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad con postura. Usa la palabra del público (\"quemé la cuenta\") y pone el foco en lo que se puede corregir. Respuesta de una palabra entre tres. Distinta del t00 (cuántas quemaste)."
+    },
+    {
+      "id": "t5-40-horarios-24-y-25",
+      "fecha": "2026-12-23",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Horarios de esta semana, en hora de Argentina:\n\nJueves 24: la bolsa de Nueva York cierra a las 15:00 (13:00 de allá).\nViernes 25: cerrada por Navidad.\n\nPara los futuros del S&P 500, el horario de esos días lo publica CME en su página de feriados: miralo ahí antes de sentarte el jueves.\n\n¿Sabías que el 24 cerraba temprano? Sí o no."
+      ],
+      "fuente": "Cierre anticipado del 24/12 a las 13:00 de Nueva York = 15:00 de Argentina y feriado del 25/12: calendario oficial de la Bolsa de Nueva York 2026-2028 (control/plan-diciembre.md punto 5, verificado). Conversión: publicador/threads/calculos-posteos-2026-12-10-al-31.py. Que CME tiene horario de feriado esos días: página de feriados de CME (plan punto 5). NO se afirma la hora de cierre de los futuros del 24/12 ni la reapertura: no están verificadas. A COMPROBAR el 22/12 en la página de feriados de CME; si para entonces está publicada, se puede sumar la hora.",
+      "por_que_trae_gente": "Tipo: explicación oportuna (eje del plan: miércoles 23, horarios). Cumple lo anunciado en t5-33. Manda a la fuente oficial para lo que no está verificado."
+    },
+    {
+      "id": "t5-41-el-stop-que-sale-peor",
+      "fecha": "2026-12-23",
+      "hora": "13:00",
+      "tema": "Futuros",
+      "partes": [
+        "Tu stop dice 10 puntos. A veces salís en 10,5.\n\nPara el que arranca: la orden stop más común, cuando el precio toca tu nivel, se convierte en una orden a mercado. Y a mercado entra al precio que haya en ese momento.\n\nSi el precio viene rápido, ese precio puede ser un poco peor que el que pusiste. Se llama deslizamiento.\n\nPor eso, cuando calculás tu riesgo, contá con que a veces sale un poco más.\n\n¿Te pasó que el stop te saliera peor de lo que habías puesto? Sí o no."
+      ],
+      "fuente": "Funcionamiento general de la orden stop a mercado y del deslizamiento: material educativo de CME Group sobre tipos de orden. A COMPROBAR con la página oficial antes de publicar. 10 y 10,5 puntos son un ejemplo, no un trade suyo. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: explicación simple para el que arranca. Responde una sorpresa frecuente del primer mes (\"el stop me salió más caro\"). Respuesta de sí o no."
+    },
+    {
+      "id": "t5-42-mejor-decision-del-ano",
+      "fecha": "2026-12-23",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "Antes de las fiestas, una pregunta para cerrar el año:\n\n¿Cuál fue la mejor decisión que tomaste este año operando? Una que no tenga que ver con la plata.\n\nPuede ser algo que empezaste a hacer o algo que dejaste. Contala en una línea. Las leo todas."
+      ],
+      "fuente": "Sin datos del fundador. Contestar todas las respuestas: regla de posteos.json (Buffer y Mosseri).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad de fin de año. Pide una historia corta, en positivo, que otros leen y comparan."
+    },
+    {
+      "id": "t5-43-dia-corto",
+      "fecha": "2026-12-24",
+      "hora": "09:00",
+      "tema": "Trading",
+      "partes": [
+        "Hoy es día corto: la bolsa de Nueva York cierra a las 15 de Argentina.\n\nEl último día corto fue el 27 de noviembre, el viernes después de Acción de Gracias. Mi intención del día en el diario: \"Día corto, no cagarla\". No operé.\n\nUn día corto no tiene más oportunidades por ser corto. Tiene menos horas para el mismo plan.\n\n¿Hoy operás? SÍ o NO."
+      ],
+      "fuente": "Cierre a las 13:00 de Nueva York = 15:00 de Argentina: calendario oficial de la Bolsa de Nueva York (plan punto 5). Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): 27/11, intención textual \"Dia corto no cagarla\", motivo de no operar \"señal\"; ese día no hay trades cargados. ATENCIÓN: la nota del 27/11 dice \"dio entrada [nombre del setup], esperé con la orden pero no llegó\", y la operativa publicada ese día (op-2026-11-27) dice \"no apareció mi setup\". El posteo solo dice \"No operé\", que es cierto en los dos casos; avisar al fundador de la diferencia. No se dice la hora de su nota (14:30) porque no coincide con un horario verificado.",
+      "por_que_trae_gente": "Tipo: idea oportuna con frase textual (eje del plan: jueves 24, horarios). Sale el mismo día, con su forma de hablar. Respuesta de una palabra."
+    },
+    {
+      "id": "t5-44-la-parrilla",
+      "fecha": "2026-12-24",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "El 20 de noviembre salí a prender la parrilla. Volví y la entrada en largo ya había aparecido. No la tomé.\n\nDespués, en esa misma zona, apareció la entrada en corto. Esa sí la tomé.\n\nHoy y mañana va a haber mesa larga y gente en casa. Si te levantás y la entrada se fue, se fue. Hay cosas más importantes que un trade.\n\n¿Alguna vez perseguiste una entrada que se te había ido? Sí o no."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): trade del 20/11, campo de lo que se dijo: \"salí a prender la parrilla, volví y había dado todo el parámetro de un [setup] en largo, no lo tomé y en esa misma zona dio todo el parámetro para un [setup] en corto ... me dio el target\". No se nombra el setup (regla del 25/11). El trade en corto ya se publicó (t13, +1,36R): acá no se repite el resultado ni la grabación.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con una escena muy argentina (la parrilla) el día de Nochebuena. Humaniza sin contar su historia ni sus cuentas. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-45-el-grafico-cerrado",
+      "fecha": "2026-12-24",
+      "hora": "17:30",
+      "tema": "Trading",
+      "partes": [
+        "Esta noche, una sola cosa: el gráfico, cerrado.\n\nMañana la bolsa de Nueva York no abre. No hay nada para mirar ni nada para recuperar.\n\n\"Abrir el gráfico por la noche\" estaba en la lista de errores que un trader dejó en los comentarios de un video. Hoy es una buena noche para no hacerlo.\n\nFeliz Navidad.\n\n¿Mirás el gráfico en el celular fuera de horario? SÍ o NO."
+      ],
+      "fuente": "Bolsa de Nueva York cerrada el 25/12: calendario oficial (plan punto 5). \"Abrir el gráfico por la noche\": lista textual de un comentario (youtube/guiones-youtube.html, investigación 23/11; publicada en t3-03). No se afirma nada del horario de CME. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad con saludo. Se adelanta a las 17:30 porque a las 20:30 de Nochebuena la gente está en la cena (criterio, no medición). Respuesta de una palabra."
+    },
+    {
+      "id": "t5-46-hoy-no-abre",
+      "fecha": "2026-12-25",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Hoy la bolsa de Nueva York está cerrada por Navidad.\n\nSi igual abriste la plataforma: hoy no hay apertura, no hay dato y no hay nada que recuperar.\n\nUn día sin mercado sirve para otra cosa: mirar tu año sin el gráfico al lado.\n\n¿Hoy abriste la plataforma aunque sea un rato? SÍ o NO."
+      ],
+      "fuente": "Bolsa de Nueva York cerrada el 25/12/2026: calendario oficial (plan punto 5). No se afirma que los futuros de CME estén cerrados: no está verificado en la fuente oficial (A COMPROBAR; si se verifica, se puede decir). Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: pregunta corta del día de Navidad, con humor suave. Respuesta de una palabra."
+    },
+    {
+      "id": "t5-47-el-error-que-repetiste",
+      "fecha": "2026-12-25",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Ejercicio para hoy, que no hay mercado: tres líneas sobre tu año.\n\n1. Algo que hiciste bien y vas a seguir haciendo.\n2. Un error que repetiste aunque sabías que era un error.\n3. Algo que vas a dejar de hacer.\n\nSin plata en ninguna de las tres.\n\nContestame solo la 2, en una o dos palabras. Ejemplo: \"mover el stop\"."
+      ],
+      "fuente": "Sin datos del fundador. El ejercicio es una propuesta de la pieza.",
+      "por_que_trae_gente": "Tipo: ejercicio de psicotrading para un día sin mercado. Se guarda y se contesta en dos palabras."
+    },
+    {
+      "id": "t5-48-cuanto-tiempo-le-das",
+      "fecha": "2026-12-25",
+      "hora": "20:00",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta para los que están empezando: ¿cuánto tiempo le vas a dar al trading antes de decidir si es para vos?\n\nNo hay respuesta correcta. Pero si no lo decidís antes, lo decide tu peor mes.\n\nRespondé con un número y MESES o AÑOS. Ejemplo: \"2 años\"."
+      ],
+      "fuente": "Sin datos del fundador. Un trader rentable también tiene meses en rojo: t4-11 (cálculo de threads/calculos-posteos-2026-12-03-al-09.py).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad para el que empieza (persona Andrea, cambio de vida). Respuesta corta. Conecta con los meses en rojo del t4-11 sin repetir la cuenta."
+    },
+    {
+      "id": "t5-49-estres-del-1-al-5",
+      "fecha": "2026-12-26",
+      "hora": "10:30",
+      "tema": "Psicotrading",
+      "partes": [
+        "Pregunta fácil de sábado: del 1 al 5, ¿cuánto estrés tenés hoy?\n\n1 es tranquilo. 5 es que cualquier cosa te saca.\n\nEs una de las cuatro preguntas que me hago antes de abrir la plataforma. Después de una semana de fiestas, conviene hacérsela antes de volver el lunes.\n\nDecime el número."
+      ],
+      "fuente": "Las cuatro preguntas antes de abrir (sueño, energía, estrés, cabeza): carruseles/semana4.py (s4-15-martes) y t3-06; el diario tiene el estrés anotado del 1 al 5. Lunes 28/12, día de mercado en Nueva York: calendario oficial (no figura como feriado). Ese día sale el video C10 sobre el sueño.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad (eje del plan: chequeo antes de abrir). Distinta del t3-06, que preguntaba las horas de sueño. Respuesta de un número."
+    },
+    {
+      "id": "t5-50-que-plataforma",
+      "fecha": "2026-12-26",
+      "hora": "13:00",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de sábado: ¿qué plataforma usás para operar futuros?\n\nRespondé solo el nombre. Pregunto para saber con qué opera la gente que me lee, no para recomendar ninguna.\n\nY si todavía no elegiste, poné \"ninguna\"."
+      ],
+      "fuente": "Sin datos del fundador. No se nombra la plataforma que él usa (la idea 2 del plan necesita su sí). Búsquedas con nombres de plataformas: investigacion/2026-11-23 (25 sugerencias, plan punto 6).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta de una palabra y dato útil para la idea 2 del plan (videos sobre la plataforma), sin nombrar la de él."
+    },
+    {
+      "id": "t5-51-volver-despues-de-las-fiestas",
+      "fecha": "2026-12-26",
+      "hora": "20:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Volver después de unos días sin operar tiene una trampa: querer recuperar el tiempo.\n\nVenís de días sin mirar, sentís que te perdiste cosas y el primer día entrás a lo primero que se parece a tu entrada.\n\nEl mercado no te guardó nada. Tu entrada aparece cuando aparece, como cualquier otra semana.\n\nEl lunes, ¿tu primer trade va con tu tamaño de siempre o más chico? SIEMPRE o MÁS CHICO."
+      ],
+      "fuente": "Opinión, sin datos del fundador. No es una recomendación de tamaño: es una pregunta. Motivo \"recuperar\": carruseles/semana4.py (s4-29-domingo).",
+      "por_que_trae_gente": "Tipo: idea de psicotrading oportuna (vuelta después de Navidad). Nombra una trampa en la que el lector se reconoce. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-52-cuantos-trades-este-ano",
+      "fecha": "2026-12-27",
+      "hora": "10:30",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de domingo: ¿cuántos trades hiciste en 2026, más o menos?\n\nNo importa si fueron 30 o 3.000. Importa que lo sepas, porque con ese número se mide casi todo lo demás: tu acierto, tu promedio, tus rachas.\n\nDecime el número. Y si no tenés idea, poné \"no sé\": ese también es un dato."
+      ],
+      "fuente": "Sin datos del fundador (su diario arranca el 21/10/2026: no hay cifra del año completo y no se dice).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad de fin de año. Respuesta de un número, con salida para el que no lleva la cuenta."
+    },
+    {
+      "id": "t5-53-salidas-a-mano",
+      "fecha": "2026-12-27",
+      "hora": "13:00",
+      "tema": "Trading",
+      "partes": [
+        "Un trade puede terminar de tres maneras: en el stop, en el objetivo o porque lo cerraste vos.\n\nLas dos primeras las decidiste antes de entrar. La tercera la decidiste adentro, que es cuando peor se decide.\n\nNo siempre está mal cerrar a mano. Pero si no las contás, no sabés cuánto te cuestan.\n\nEjercicio de domingo: ¿cuántas veces saliste a mano este mes? Decime el número."
+      ],
+      "fuente": "\"Adentro del trade se decide peor\": carrusel 4-jueves (carruseles/semana1.py) y t4-17. Sin datos del fundador. Opinión.",
+      "por_que_trae_gente": "Tipo: técnica de diario para el que arranca. Ejercicio concreto + respuesta de un número."
+    },
+    {
+      "id": "t5-54-cuatro-dias",
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "tema": "Trading",
+      "partes": [
+        "Mañana vuelve la bolsa de Nueva York. Quedan cuatro días de mercado en el año: de lunes 28 a jueves 31. El viernes 1 de enero, cerrada.\n\nCuatro días no cambian tu año. Lo que sí puede cambiarlo es querer que cambie en cuatro días.\n\n¿Tenés escrito qué vas a hacer esos cuatro días? Sí o no."
+      ],
+      "fuente": "28 al 31/12 días de mercado y 1/1/2027 cerrado: calendario oficial de la Bolsa de Nueva York (plan punto 5; 1/1 verificado; el 28, 29, 30 y 31 no figuran como feriado ni cierre anticipado). No se afirma el horario de los futuros de CME del domingo 27 ni del 31/12: no están verificados.",
+      "por_que_trae_gente": "Tipo: aviso oportuno + postura. Prepara la última semana del año. Respuesta de sí o no."
+    },
+    {
+      "id": "t5-55-el-31-no-es-una-fecha-limite",
+      "fecha": "2026-12-28",
+      "hora": "09:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Si venís abajo en el año, el 31 de diciembre se siente como una fecha límite. No lo es.\n\nEn enero el mercado sigue ahí, con las mismas reglas y el mismo gráfico.\n\nLo que termina el 31 es el año del calendario. Y el calendario no es tu estrategia.\n\nEl trade que entrás para \"cerrar el año en verde\" tiene un motivo que no está en tu plan.\n\n¿Este año lo medís por la PLATA o por cómo OPERASTE?"
+      ],
+      "fuente": "Opinión, sin datos del fundador. Misma idea que el carrusel del 28/12, en otro formato. Proceso sobre resultado: carruseles/semana1.py (5-viernes).",
+      "por_que_trae_gente": "Tipo: idea de psicotrading (eje del plan: no arreglar el año en un trade). Ángulo nuevo respecto del t4-05 (la semana): la fecha límite falsa. Respuesta de una palabra entre dos."
+    },
+    {
+      "id": "t5-56-lo-mas-dificil",
+      "fecha": "2026-12-28",
+      "hora": "13:00",
+      "tema": "Trading",
+      "partes": [
+        "Si tuvieras que elegir una sola, ¿qué fue lo más difícil de este año operando?\n\nESPERAR: que aparezca tu entrada.\nPERDER: aceptar el stop.\nCORTAR: parar cuando llegaste al límite.\nANOTAR: hacerlo todos los días.\n\nRespondé con una palabra. Y si es otra, escribila."
+      ],
+      "fuente": "Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad de fin de año. Cuatro opciones de una palabra: respuesta barata y que se compara con las de otros."
+    },
+    {
+      "id": "t5-57-modo-aprendiz",
+      "fecha": "2026-12-28",
+      "hora": "20:30",
+      "tema": "Psicotrading",
+      "partes": [
+        "Una frase de mi diario para cerrar el año, del 10 de noviembre: \"Siempre en modo aprendiz, nunca más que el mercado\".\n\nLa escribí un día que perdí un trade.\n\nNo es humildad de póster. El día que te creés más que el mercado es el día que dejás el stop de lado porque \"sabés\" que vuelve.\n\n¿Qué aprendiste este año que en enero no sabías? Contámelo en una línea."
+      ],
+      "fuente": "Diario de Futuros leído por la API el 29/11/2026 (publicador/planilla.py, bajar()): reflexión del 10/11, textual: \"Siempre en modo aprendiz, nunca mas que el mercado fluir con el y aprender las lecciones\" (se cita solo la primera parte). Trade del 10/11: MES largo 7.532,50 → 7.518,75, perdido. No se dice a qué hora la escribió ni por qué. El resto es opinión.",
+      "por_que_trae_gente": "Tipo: idea de psicotrading con frase textual. Cierre de año humano, sin contar su historia. Pide una línea: respuestas que otros leen."
+    },
+    {
+      "id": "t5-58-horarios-31-y-1",
+      "fecha": "2026-12-29",
+      "hora": "09:00",
+      "tema": "Futuros",
+      "partes": [
+        "Fin de año, para anotar:\n\nJueves 31: la bolsa de Nueva York opera.\nViernes 1 de enero: cerrada.\n\nPara los futuros del S&P 500, el horario de esos dos días lo publica CME en su página de feriados. Chequealo ahí antes del jueves, no en un posteo.\n\n¿Ya lo tenés anotado? Sí o no."
+      ],
+      "fuente": "1/1/2027 cerrado: calendario oficial de la Bolsa de Nueva York (plan punto 5, verificado). 31/12: no figura como feriado ni como cierre anticipado en ese calendario. NO se afirma el horario de CME del 31/12 ni del 1/1: sin verificar. A COMPROBAR hacia el 17/12 en la página de feriados de CME; si está publicado, se suma la hora.",
+      "por_que_trae_gente": "Tipo: aviso oportuno (eje del plan: horarios del 31 y del 1). Manda a la fuente oficial para lo que no está verificado."
+    },
+    {
+      "id": "t5-59-dias-sin-entrar-del-ano",
+      "fecha": "2026-12-29",
+      "hora": "13:00",
+      "tema": "Trading",
+      "partes": [
+        "Balance del año sin hablar de plata. Un solo número:\n\n¿Cuántas veces este año llegaste a tu límite de pérdida del día y cortaste ahí?\n\nEse número dice algo que el saldo no dice: cuántas veces le hiciste caso a lo que habías escrito antes de abrir, justo cuando más costaba.\n\nDecime el número. Si no lo anotaste, poné \"no sé\", y anotalo desde enero."
+      ],
+      "fuente": "Sin datos del fundador (su número está en t5-31 y en t08; no se repite). Mismo eje que el video C12 del 30/12, con una sola pregunta.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad (eje del plan: balance en números que no son plata). Respuesta de un número."
+    },
+    {
+      "id": "t5-60-por-que-se-quemo",
+      "fecha": "2026-12-29",
+      "hora": "20:30",
+      "tema": "Cuentas de fondeo",
+      "partes": [
+        "Si en enero vas a comprar una prueba de fondeo, antes contestá esto: ¿por qué se quemó la anterior?\n\nSi fue una racha con tu plan bien hecho, le pasa a todos, también a los rentables. Si ya sos rentable, lo que necesitás es tiempo: una cuenta que aguante.\n\nSi fue revancha, stop movido o tamaño de más, la próxima prueba no lo arregla. Lo arreglás vos antes de pagarla.\n\nSomos traders, no apostadores.\n\n¿Sabés por qué se quemó la tuya? Sí o no."
+      ],
+      "fuente": "Encuadre de cuentas quemadas: pedido del fundador del 25/11 (memoria feedback_profe_trader_trader_no_apostador). Revancha y stop movido: lista de errores del público (t3-03) y t02. No se cuentan sus cuentas ni se nombra firma.",
+      "por_que_trae_gente": "Tipo: postura para el que está en fondeo, antes de las compras de enero. Usa el encuadre de la marca completo y separa racha de error."
+    },
+    {
+      "id": "t5-61-el-stop-del-ano",
+      "fecha": "2026-12-30",
+      "hora": "09:00",
+      "tema": "Trading",
+      "partes": [
+        "Otro número para el balance del año, sin plata:\n\n¿En cuántos de tus trades sabías, antes de apretar, cuánta plata era tu stop? En plata, no en puntos.\n\nNo hace falta exacto. \"Casi todos\", \"la mitad\" o \"no sé\" también sirven.\n\nSi es \"no sé\", ya tenés el primer objetivo de 2027: escribirlo antes de cada trade."
+      ],
+      "fuente": "Sin datos del fundador. Su número NO se da: ver FALTA DATO en la ficha (el diario dice \"moví el stop\" en 1 de 16 trades, pero las notas muestran stops movidos a favor en otros trades marcados \"seguí el plan\"). Criterio: planilla del viernes (publicador/planilla.py).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad (eje del plan: balance en números). Respuesta corta. Acompaña el video C12 del mismo día sin repetir sus tres preguntas."
+    },
+    {
+      "id": "t5-62-cinco-datos-2027",
+      "fecha": "2026-12-30",
+      "hora": "13:00",
+      "tema": "Futuros",
+      "partes": [
+        "Cinco datos para tener a mano en 2027 si operás el S&P 500 desde Argentina:\n\n1. El precio se mueve de a 0,25 puntos (un tick).\n2. Cada punto vale 50 dólares en el grande y 5 en el micro.\n3. La bolsa de Nueva York abre a las 11:30. Desde el 15 de marzo, a las 10:30.\n4. Los contratos vencen en marzo, junio, septiembre y diciembre.\n5. El futuro opera casi 24 horas, de domingo a viernes.\n\nGuardalo. ¿Cuál no sabías? Decime el número."
+      ],
+      "fuente": "Tick 0,25 y valores ES 50 / MES 5: CME Group (t3-05, t4-02). Apertura 11:30 y cambio a 10:30 con el horario de verano de Estados Unidos: carruseles/semana4.py (s4-12-sabado) y t14. Fecha: el horario de verano de Estados Unidos empieza el segundo domingo de marzo (ley federal, Energy Policy Act de 2005) = domingo 14/3/2027, así que el lunes 15/3 la apertura es 10:30 de Argentina; cuenta en publicador/threads/calculos-posteos-2026-12-10-al-31.py. A COMPROBAR la fecha en una fuente oficial de Estados Unidos. Vencimientos trimestrales y horario casi 24 h: CME (t4-12, t5-04).",
+      "por_que_trae_gente": "Tipo: utilidad para guardar. Junta en una lista lo publicado en el mes. Respuesta de un número."
+    },
+    {
+      "id": "t5-63-intencion-para-manana",
+      "fecha": "2026-12-30",
+      "hora": "20:30",
+      "tema": "Trading",
+      "partes": [
+        "Mañana es el último día de mercado del año.\n\nTe propongo algo que hago antes de abrir: escribir la intención del día en una frase corta.\n\nEscribí acá la tuya para mañana. Cinco palabras o menos."
+      ],
+      "fuente": "Escribir la intención del día antes de abrir: diario (campo intención) y t4-13. 31/12, día de mercado en Nueva York: calendario oficial (no figura como feriado).",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad. Respuesta muy corta y personal, que otros leen."
+    },
+    {
+      "id": "t5-64-ultimo-dia",
+      "fecha": "2026-12-31",
+      "hora": "09:00",
+      "tema": "Trading",
+      "partes": [
+        "Último día de mercado del año en Nueva York. Mañana, cerrado.\n\nSi operás hoy, operá el plan de cualquier jueves. No hay premio por el último trade del año ni castigo por no hacerlo.\n\nSi no aparece tu entrada, el año termina igual.\n\n¿Hoy operás? SÍ o NO."
+      ],
+      "fuente": "1/1/2027 cerrado: calendario oficial de la Bolsa de Nueva York (plan punto 5). No se afirma el horario de CME del 31/12. Sin datos del fundador.",
+      "por_que_trae_gente": "Tipo: postura corta oportuna. Respuesta de una palabra el último día de mercado."
+    },
+    {
+      "id": "t5-65-busco-y-no-hago",
+      "fecha": "2026-12-31",
+      "hora": "13:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Para 2027, una hoja con dos columnas. Antes de abrir la plataforma, todos los días.\n\nBUSCO: lo que tiene que aparecer para que entres.\nNO HAGO: lo que ya sabés que te cuesta plata. Mover el stop sin plan, sumar en contra, entrar para recuperar.\n\nLa segunda columna es la que más se olvida. Y es la que más plata cuida.\n\n¿Qué ponés primero en tu NO HAGO? Una o dos palabras."
+      ],
+      "fuente": "Hoja \"busco / no hago\": youtube/serie-futuros.html, clase 4, bloque 4. Errores de la segunda columna: t4-17 (sumar en contra), t02 (revancha), t11 (mover el stop). Opinión. Complementa el carrusel del 31/12 (las cuatro preguntas de la planilla).",
+      "por_que_trae_gente": "Tipo: herramienta para guardar (eje del plan: objetivos de 2027 que dependen de uno). Respuesta de una o dos palabras."
+    },
+    {
+      "id": "t5-66-tu-objetivo-2027",
+      "fecha": "2026-12-31",
+      "hora": "17:30",
+      "tema": "Trading",
+      "partes": [
+        "El 25 de noviembre publiqué mi primer posteo acá. Gracias por leer.\n\nPregunta para cerrar el año: tu objetivo de trading para 2027, en una palabra.\n\nQue dependa de vos y no del mercado. \"Ganar\" no vale: eso también lo decide el mercado. \"Paciencia\", \"stop\" o \"anotar\", sí.\n\nFeliz año."
+      ],
+      "fuente": "Primer posteo en Threads el 25/11/2026: publicador/threads/publicado.json (t00-presentacion, 25/11 10:25). Sin otros datos del fundador.",
+      "por_que_trae_gente": "Tipo: pregunta a la comunidad de cierre de año. Respuesta de una palabra. Se adelanta a las 17:30 porque a las 20:30 del 31 la gente está en la cena (criterio, no medición)."
     }
   ]
 }

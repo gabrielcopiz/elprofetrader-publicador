@@ -1,3 +1,7 @@
+### 2026-11-30 19:23 ART
+- Instagram revisado / OK (nada faltante)
+- Threads revisado / OK (nada faltante)
+
 ### 2026-11-30 19:00 ART (corrección, a pedido del dueño)
 - Instagram: el reel h02-16dias ya se publicó (https://www.instagram.com/reel/DgYan6IE2jF/). Causa: el video original no tenía pista de audio y venía a 60 fps; se agregó audio, se re-exportó a 30 fps yuv420p y se cambió el audio_id a uno que ya había funcionado. OK
 - Threads: OK
@@ -112,13 +116,5 @@
 
 ### 2026-11-28 19:20 ART
 - Instagram revisado / OK (todo publicado, incl. s4-28-sabado y v09-contratos)
-- Threads revisado / OK (nada pendiente; t06 sale 20:00)
-
-### 2026-11-28 18:20 ART
-- Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
-- Threads revisado / OK (nada pendiente; t06 sale 20:00)
-
-### 2026-11-28 17:20 ART
-- Instagram revisado / OK (nada pendiente; carrusel s4-28-sabado sale 19:00)
 - Threads revisado / OK (nada pendiente; t06 sale 20:00)
 

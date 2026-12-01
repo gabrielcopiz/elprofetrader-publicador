@@ -1332,6 +1332,17 @@
       ],
       "fuente": "Primer posteo en Threads el 25/11/2026: publicador/threads/publicado.json (t00-presentacion, 25/11 10:25). Sin otros datos del fundador.",
       "por_que_trae_gente": "Tipo: pregunta a la comunidad de cierre de año. Respuesta de una palabra. Se adelanta a las 17:30 porque a las 20:30 del 31 la gente está en la cena (criterio, no medición)."
+    },
+    {
+      "id": "op-2026-12-01",
+      "fecha": "2026-12-01",
+      "hora": "19:00",
+      "tema": "Trading",
+      "partes": [
+        "Mi operativa de hoy, 1/12. Con el resultado que sea.\n\nS&P 500 (ES) en corto.\nResultado: -1,0R · -USD 304 netos de comisión.\nAntes de entrar: neutral.\nSeguí el plan: sí.\n\nMi diario, no una recomendación.\n\n¿Vos cómo cerraste el día?"
+      ],
+      "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
+      "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
     }
   ]
 }

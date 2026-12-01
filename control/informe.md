@@ -1,3 +1,6 @@
+### 01/12 19:02 ART (robot de Instagram)
+- Instagram en PAUSA por límite de pedidos (código 4) hasta las 01/12 20:02 ART. Nadie (robot, vigía ni control) le consulta nada hasta esa hora. Pieza: s2-2-martes.
+
 ### 2026-12-01 18:21 ART
 - Instagram revisado / OK (nada vencido: s2-2-martes sale desde las 19:00; v01-primer-trade, t03-trade-01dic y t03b-trade-01dic publicados; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (nada vencido; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)

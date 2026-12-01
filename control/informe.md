@@ -1,3 +1,7 @@
+### 2026-12-01 10:21 ART
+- Instagram revisado / OK (nada vencido: v01-primer-trade sale desde las 12:30 y s2-2-martes desde las 19:00; sin pausa vigente ni piezas frenadas)
+- Threads revisado / OK (t11-plan-o-miedo publicado; el próximo, t3-08-solo-ganancias, sale a las 13:00, fuera de los 65 min)
+
 ### 2026-12-01 09:21 ART
 - Instagram revisado / OK (nada vencido: v01-primer-trade sale desde las 12:30 y s2-2-martes desde las 19:00; s2-1-lunes y h02-16dias ya publicados; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (t11-plan-o-miedo confirmado publicado; el próximo, t3-08-solo-ganancias, sale a las 13:00, fuera de los 65 min)
@@ -113,8 +117,4 @@
 ### 2026-11-29 11:21 ART
 - Instagram revisado / OK (todo lo vencido está publicado; 29/11 reel 12:30 y carrusel 19:00 aún no corresponden)
 - Threads revisado / OK (nada pendiente; t3-06 sale 29/11 13:00)
-
-### 2026-11-29 10:20 ART
-- Instagram revisado / OK (todo lo vencido está publicado; 29/11 reel 12:30 y carrusel 19:00 aún no corresponden)
-- Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
 

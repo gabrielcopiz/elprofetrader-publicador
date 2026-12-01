@@ -1,3 +1,7 @@
+### 2026-11-30 22:22 ART
+- Instagram revisado / OK (s2-1-lunes y h02-16dias publicados; sin pausa vigente ni piezas frenadas). Lo siguiente es de mañana 1/12
+- Threads revisado / OK (t09, t3-07 y t10 publicados; el próximo, t11-plan-o-miedo, sale 1/12 09:00, fuera de los 65 min)
+
 ### 2026-11-30 21:21 ART
 - Instagram revisado / OK (nada faltante; la pausa hasta 20:30 ART ya venció, sin fallas frenadas). Lo siguiente es de mañana 1/12
 - Threads revisado / OK (t10-seis-de-noviembre ya figura publicado; el próximo, t11-plan-o-miedo, sale 1/12 09:00, fuera de los 65 min)
@@ -113,8 +117,4 @@
 ### 2026-11-28 22:20 ART
 - Instagram revisado / OK (todo publicado)
 - Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
-
-### 2026-11-28 21:21 ART
-- Instagram revisado / OK (todo publicado)
-- Threads revisado / OK (nada pendiente)
 

@@ -133,15 +133,6 @@
   "laminas": 7
  },
  {
-  "fecha": "2026-12-02",
-  "carpeta": "reels",
-  "id": "v02-semana-real",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1197857668796525",
-  "voz": true
- },
- {
   "fecha": "2026-12-03",
   "carpeta": "semana2",
   "id": "s2-4-jueves",
@@ -170,43 +161,16 @@
   "laminas": 7
  },
  {
-  "fecha": "2026-12-05",
-  "carpeta": "reels",
-  "id": "v03-despues-de-un-stop",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1540755600953104",
-  "voz": true
- },
- {
   "fecha": "2026-12-06",
   "carpeta": "semana4",
   "id": "s4-06-domingo",
   "laminas": 7
  },
  {
-  "fecha": "2026-12-06",
-  "carpeta": "reels",
-  "id": "v04-dias-sin-operar",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "851994093765293",
-  "voz": true
- },
- {
   "fecha": "2026-12-07",
   "carpeta": "semana4",
   "id": "s4-07-lunes",
   "laminas": 7
- },
- {
-  "fecha": "2026-12-07",
-  "carpeta": "reels",
-  "id": "v05-dos-trades-en-cero",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "757194759044283",
-  "voz": true
  },
  {
   "fecha": "2026-12-08",
@@ -233,6 +197,15 @@
   "carpeta": "semana3",
   "id": "s3-4-jueves",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-10",
+  "carpeta": "reels",
+  "id": "v03-despues-de-un-stop",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1540755600953104",
+  "voz": true
  },
  {
   "fecha": "2026-12-11",
@@ -289,6 +262,15 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-16",
+  "carpeta": "reels",
+  "id": "v02-semana-real",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1197857668796525",
+  "voz": true
+ },
+ {
   "fecha": "2026-12-17",
   "carpeta": "semana4",
   "id": "s4-17-jueves",
@@ -335,6 +317,15 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-22",
+  "carpeta": "reels",
+  "id": "v04-dias-sin-operar",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "851994093765293",
+  "voz": true
+ },
+ {
   "fecha": "2026-12-23",
   "carpeta": "semana5",
   "id": "s5-23-miercoles",
@@ -371,6 +362,15 @@
   "carpeta": "semana5",
   "id": "s5-28-lunes",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-28",
+  "carpeta": "reels",
+  "id": "v05-dos-trades-en-cero",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "757194759044283",
+  "voz": true
  },
  {
   "fecha": "2026-12-29",

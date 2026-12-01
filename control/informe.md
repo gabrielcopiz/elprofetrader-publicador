@@ -1,3 +1,7 @@
+### 2026-12-01 08:22 ART
+- Instagram revisado / OK (nada vencido: s2-2-martes y v01-primer-trade salen desde las 19:00 y 12:30; pausa vencida, sin piezas frenadas)
+- Threads: disparado para t11-plan-o-miedo a las 09:00 (la corrida lo espera y lo publica a su hora exacta; no se pudo esperar y reverificar en esta corrida). ATENCIÓN: verificar en la próxima corrida que t11 haya salido.
+
 ### 2026-11-30 23:21 ART
 - Instagram revisado / OK (nada faltante; sin pausa vigente ni piezas frenadas). Lo siguiente es de mañana 1/12
 - Threads revisado / OK (nada faltante; el próximo, t11-plan-o-miedo, sale 1/12 09:00, fuera de los 65 min)
@@ -112,9 +116,5 @@
 
 ### 2026-11-29 09:21 ART
 - Instagram revisado / OK (todo lo vencido está publicado; 29/11 aún no corresponde: reel 12:30, carrusel 19:00)
-- Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
-
-### 2026-11-28 23:21 ART
-- Instagram revisado / OK (todo publicado; lo de 29/11 aún no corresponde)
 - Threads revisado / OK (nada pendiente; t07 sale 29/11 10:30)
 

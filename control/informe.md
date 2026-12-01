@@ -1,3 +1,7 @@
+### 2026-12-01 15:21 ART
+- Instagram revisado / OK (nada vencido: s2-2-martes sale desde las 19:00; v01-primer-trade y t03-trade-01dic publicados; pausa vencida, sin piezas frenadas)
+- Threads revisado / OK (t3-08-solo-ganancias publicado; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)
+
 ### 2026-12-01 14:21 ART
 - Instagram revisado / OK (v01-primer-trade publicado; s2-2-martes sale desde las 19:00; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (t3-08-solo-ganancias publicado; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)
@@ -112,9 +116,5 @@
 
 ### 2026-11-29 16:21 ART
 - Instagram revisado / OK (nada vencido pendiente; carrusel s4-29-domingo sale a las 19:00)
-- Threads revisado / OK (nada vencido pendiente; t08-siete-dias sale 20:00)
-
-### 2026-11-29 15:20 ART
-- Instagram revisado / OK (reel v08-stop publicado; carrusel s4-29-domingo sale a las 19:00)
 - Threads revisado / OK (nada vencido pendiente; t08-siete-dias sale 20:00)
 

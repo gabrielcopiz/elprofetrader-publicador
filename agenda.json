@@ -158,6 +158,13 @@
  },
  {
   "fecha": "2026-12-02",
+  "carpeta": "reels",
+  "id": "t04-trade-02dic",
+  "tipo": "reel",
+  "portada": true
+ },
+ {
+  "fecha": "2026-12-02",
   "carpeta": "semana2",
   "id": "s2-3-miercoles",
   "laminas": 7

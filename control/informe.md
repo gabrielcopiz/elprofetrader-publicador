@@ -1,3 +1,7 @@
+### 2026-12-02 09:20 ART
+- Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t13-semana-evaluacion-hilo ya figura publicado; el próximo, t3-09-plata-o-r, sale a las 13:00, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-02 08:20 ART
 - Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t13-semana-evaluacion-hilo a las 09:00 (faltaba a 40 min; disparo a las 08:2x; se verifica en la próxima corrida)
@@ -112,8 +116,4 @@
 ### 2026-11-30 13:25 ART
 - Instagram: faltaba el reel h02-16dias (vencido desde 12:30) -> se disparó 2 veces y las dos corridas de GitHub Actions terminaron en FALLO. ATENCIÓN: SIGUE FALTANDO h02-16dias (el carrusel s2-1-lunes sale desde las 19:00)
 - Threads: faltaba t3-07-dia-de-la-fed -> se disparó 1 vez y quedó publicado / OK
-
-### 2026-11-30 12:22 ART
-- Instagram revisado / OK (nada vencido pendiente; reel h02-16dias desde 12:30 y carrusel s2-1-lunes desde 19:00)
-- Threads revisado / OK (nada vencido pendiente; t3-07 sale a las 13:00)
 

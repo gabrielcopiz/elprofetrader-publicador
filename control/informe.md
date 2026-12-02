@@ -1,3 +1,7 @@
+### 2026-12-02 16:20 ART
+- Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels pendientes; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-02 15:20 ART
 - Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels pendientes; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-11-30 19:23 ART
 - Instagram revisado / OK (nada faltante)
 - Threads revisado / OK (nada faltante)
-
-### 2026-11-30 19:00 ART (corrección, a pedido del dueño)
-- Instagram: el reel h02-16dias ya se publicó (https://www.instagram.com/reel/DgYan6IE2jF/). Causa: el video original no tenía pista de audio y venía a 60 fps; se agregó audio, se re-exportó a 30 fps yuv420p y se cambió el audio_id a uno que ya había funcionado. OK
-- Threads: OK
 

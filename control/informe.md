@@ -1,3 +1,7 @@
+### 2026-12-01 22:20 ART
+- Instagram revisado / OK (todo lo de hoy y ayer está en publicado.json; pausa vencida a las 20:02 ART; sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t12-la-palabra-igual publicado; el próximo, t13-semana-evaluacion-hilo, sale mañana a las 09:00; no se disparó)
+
 ### 2026-12-01 21:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer está en publicado.json; la pausa venció a las 20:02 ART; sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t12-la-palabra-igual publicado; el próximo, t13, sale mañana a las 09:00; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-11-30 10:20 ART
 - Instagram revisado / OK (nada vencido pendiente)
 - Threads revisado / OK (nada vencido pendiente)
-
-### 2026-11-30 09:26 ART
-- Instagram revisado / OK (nada vencido pendiente; reels desde 12:30 y carruseles desde 19:00)
-- Threads faltaba t09-fondeo-examen (09:00) y se disparó una vez; quedó publicado. Lo demás de hoy sale a su hora
 

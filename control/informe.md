@@ -1,3 +1,7 @@
+### 2026-12-02 20:20 ART
+- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t14-a-que-hora a las 20:30 (salía en 10 min); confirmado: ya figura en threads/publicado.json (1 disparo)
+
 ### 2026-12-02 19:21 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json, incluido s2-3-miercoles; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, a 69 min, fuera de la ventana de 65; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-11-30 23:21 ART
 - Instagram revisado / OK (nada faltante; sin pausa vigente ni piezas frenadas). Lo siguiente es de mañana 1/12
 - Threads revisado / OK (nada faltante; el próximo, t11-plan-o-miedo, sale 1/12 09:00, fuera de los 65 min)
-
-### 2026-11-30 22:22 ART
-- Instagram revisado / OK (s2-1-lunes y h02-16dias publicados; sin pausa vigente ni piezas frenadas). Lo siguiente es de mañana 1/12
-- Threads revisado / OK (t09, t3-07 y t10 publicados; el próximo, t11-plan-o-miedo, sale 1/12 09:00, fuera de los 65 min)
 

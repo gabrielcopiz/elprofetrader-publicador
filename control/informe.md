@@ -1,3 +1,7 @@
+### 2026-12-02 17:20 ART
+- Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels pendientes; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-02 16:20 ART
 - Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels pendientes; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-11-30 20:28 ART
 - Instagram revisado / OK (nada faltante). Pausa vigente hasta 20:30 ART (límite de la app, código 4); no se tocó disparador.txt
 - Threads: disparado para t10-seis-de-noviembre a las 20:30 (la corrida lo espera y lo publica a su hora exacta; a las 20:27 todavía no figuraba en publicado.json, normal). No se repitió el disparo para no pisar la corrida en espera. ATENCIÓN: verificar en la próxima corrida que t10 haya salido.
-
-### 2026-11-30 19:23 ART
-- Instagram revisado / OK (nada faltante)
-- Threads revisado / OK (nada faltante)
 

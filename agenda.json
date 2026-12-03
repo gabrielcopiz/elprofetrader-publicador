@@ -218,6 +218,14 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-07",
+  "carpeta": "reels",
+  "id": "p4-pov-ganaste-3-seguidas",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1052392961586122"
+ },
+ {
   "fecha": "2026-12-08",
   "carpeta": "semana3",
   "id": "s3-2-martes",

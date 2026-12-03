@@ -1,3 +1,7 @@
+### 2026-12-03 17:20 ART
+- Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-03 16:20 ART
 - Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-01 20:25 ART
 - Instagram revisado / OK (todo lo de hoy y ayer está en publicado.json; la pausa por límite de pedidos venció a las 20:02 ART; sin piezas frenadas; no se disparó)
 - Threads disparado para t12-la-palabra-igual a las 20:30 (disparo a las 20:22; a las 20:25 todavía no figuraba publicado porque la corrida espera la hora exacta; no se repitió el disparo)
-
-### 2026-12-01 19:21 ART
-- Instagram revisado / OK (nada vencido: s2-2-martes ya está registrado en publicado.json; hay pausa vigente hasta las 20:02 ART por límite de pedidos (código 4), no se disparó; sin piezas frenadas)
-- Threads revisado / OK (nada vencido; el próximo, t12-la-palabra-igual, sale a las 20:30, a 69 min, fuera de los 65 min; no se disparó)
 

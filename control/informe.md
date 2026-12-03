@@ -1,3 +1,7 @@
+### 2026-12-03 16:20 ART
+- Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-03 15:20 ART
 - Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
@@ -113,7 +117,4 @@
 ### 2026-12-01 19:21 ART
 - Instagram revisado / OK (nada vencido: s2-2-martes ya está registrado en publicado.json; hay pausa vigente hasta las 20:02 ART por límite de pedidos (código 4), no se disparó; sin piezas frenadas)
 - Threads revisado / OK (nada vencido; el próximo, t12-la-palabra-igual, sale a las 20:30, a 69 min, fuera de los 65 min; no se disparó)
-
-### 01/12 19:02 ART (robot de Instagram)
-- Instagram en PAUSA por límite de pedidos (código 4) hasta las 01/12 20:02 ART. Nadie (robot, vigía ni control) le consulta nada hasta esa hora. Pieza: s2-2-martes.
 

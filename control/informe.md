@@ -1,3 +1,7 @@
+### 2026-12-03 13:20 ART
+- Instagram revisado / OK: nada vencido sin publicar (el carrusel s2-4-jueves sale desde las 19:00); pausa vencida, sin piezas frenadas
+- Threads revisado / OK: t4-01 y t4-02 publicados; próximo t4-03-fondeo-o-propia a las 20:30 (más de 65 min)
+
 ### 2026-12-03 12:20 ART
 - Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 19:00 y 12:30; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-02-diez-puntos a las 13:00 (el robot espera y publica a su hora exacta; no se reintenta porque todavía no es la hora)
@@ -112,8 +116,4 @@
 ### 2026-12-01 16:21 ART
 - Instagram revisado / OK (nada vencido: s2-2-martes sale desde las 19:00; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (nada vencido; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)
-
-### 2026-12-01 15:21 ART
-- Instagram revisado / OK (nada vencido: s2-2-martes sale desde las 19:00; v01-primer-trade y t03-trade-01dic publicados; pausa vencida, sin piezas frenadas)
-- Threads revisado / OK (t3-08-solo-ganancias publicado; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)
 

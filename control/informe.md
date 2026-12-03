@@ -1,3 +1,7 @@
+### 2026-12-03 10:21 ART
+- Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 19:00 y 12:30; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t4-02-diez-puntos, sale hoy 13:00, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-03 09:20 ART
 - Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 12:30 y 19:00; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-01-tres-miedos ya publicado; el próximo, t4-02-diez-puntos, sale hoy 13:00, fuera de la ventana de 65 min; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-12-01 13:21 ART
 - Instagram revisado / OK (v01-primer-trade publicado; s2-2-martes sale desde las 19:00; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (t3-08-solo-ganancias publicado; el próximo, t12-la-palabra-igual, sale a las 20:30, fuera de los 65 min)
-
-### 2026-12-01 12:21 ART
-- Instagram revisado / OK (nada vencido: v01-primer-trade sale desde las 12:30 y s2-2-martes desde las 19:00; pausa vencida, sin piezas frenadas)
-- Threads disparado para t3-08-solo-ganancias a las 13:00 (faltaban 39 min; la corrida lo espera y lo publica a su hora)
 

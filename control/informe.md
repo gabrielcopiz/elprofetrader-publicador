@@ -1,3 +1,7 @@
+### 2026-12-02 22:20 ART
+- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t4-01-tres-miedos, sale mañana 03/12 a las 09:00, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-02 21:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-01-tres-miedos, sale mañana 03/12 a las 09:00, fuera de la ventana de 65 min; no se disparó)
@@ -112,8 +116,4 @@
 ### 2026-12-01 09:21 ART
 - Instagram revisado / OK (nada vencido: v01-primer-trade sale desde las 12:30 y s2-2-martes desde las 19:00; s2-1-lunes y h02-16dias ya publicados; pausa vencida, sin piezas frenadas)
 - Threads revisado / OK (t11-plan-o-miedo confirmado publicado; el próximo, t3-08-solo-ganancias, sale a las 13:00, fuera de los 65 min)
-
-### 2026-12-01 08:22 ART
-- Instagram revisado / OK (nada vencido: s2-2-martes y v01-primer-trade salen desde las 19:00 y 12:30; pausa vencida, sin piezas frenadas)
-- Threads: disparado para t11-plan-o-miedo a las 09:00 (la corrida lo espera y lo publica a su hora exacta; no se pudo esperar y reverificar en esta corrida). ATENCIÓN: verificar en la próxima corrida que t11 haya salido.
 

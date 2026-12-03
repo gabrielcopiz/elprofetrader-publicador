@@ -1606,6 +1606,17 @@
       ],
       "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
       "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
+    },
+    {
+      "id": "op-2026-12-03",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "tema": "Trading",
+      "partes": [
+        "Hoy, 3/12, no operé.\n\nTambién lo anoto en el diario. No entrar es parte del plan: somos traders, no apostadores.\n\nMi diario, no una recomendación.\n\n¿Vos cómo cerraste el día?"
+      ],
+      "fuente": "El fundador en el chat, 03/12: 'hoy día sin operar'. Mismo texto que arma el robot para un día sin operar (diario_threads.py), sin motivo porque no lo dio.",
+      "por_que_trae_gente": "Prueba diaria y transparente, también los días sin trade + pregunta de cierre."
     }
   ]
 }

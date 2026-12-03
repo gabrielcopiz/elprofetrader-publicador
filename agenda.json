@@ -198,6 +198,14 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-05",
+  "carpeta": "reels",
+  "id": "p1-mismo-trade-dos-traders",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "312678489378949"
+ },
+ {
   "fecha": "2026-12-06",
   "carpeta": "semana4",
   "id": "s4-06-domingo",

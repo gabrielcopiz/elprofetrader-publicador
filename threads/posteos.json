@@ -597,6 +597,258 @@
       "control": "APROBADO por control de calidad 27/11/2026"
     },
     {
+      "id": "t6-01-primer-mercado",
+      "fecha": "2026-12-04",
+      "hora": "11:00",
+      "tema": "Trading",
+      "partes": [
+        "Quiero saber de dónde venimos los que leemos esto.\n\n¿Cuál fue el primer mercado que operaste en tu vida? CRIPTO, ACCIONES, DIVISAS o FUTUROS."
+      ],
+      "por_que_trae_gente": "Tipo: pregunta corta. Respuesta de una palabra (la más fácil de dar) + identidad de tribu: cada uno se ubica. Sirve además para medir de dónde viene la gente que nos lee.",
+      "fuente": "Sin datos del fundador. No se dice cuál fue el primer mercado de él: no está escrito en la memoria ni en el diario.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-02-por-que-ganaste",
+      "fecha": "2026-12-04",
+      "hora": "16:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Si no sabés por qué ganaste, tampoco vas a saber por qué perdiste.\n\n¿De acuerdo? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: opinión filosa de una línea. Frase corta que se cita y se comparte; divide (hay quien cree que ganar alcanza) y pide una palabra.",
+      "fuente": "Opinión, Sin datos del fundador. Misma línea de medir el proceso y no la plata (carruseles/semana1.py, 5-viernes), dicha de otra forma.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-03-ruletero-o-cuaderno",
+      "fecha": "2026-12-04",
+      "hora": "22:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Hay dos formas de sentarse a operar.\n\nEl Ruletero abre la plataforma y recién ahí se pregunta qué hacer. Mira el gráfico hasta que algo se mueve y, cuando se mueve, entra. Su plan es lo que ve en ese momento.\n\nEl del Cuaderno llega con todo escrito antes de abrir: qué tiene que aparecer para entrar, dónde va el stop y cuánto puede perder hoy. Si no aparece, cierra la plataforma y sigue con su día.\n\nMismo gráfico, dos oficios distintos.\n\n¿Cuál te sale más seguido: RULETERO o CUADERNO?"
+      ],
+      "por_que_trae_gente": "Tipo: dos formas de operar (casino contra plan), formato de dos caminos con apodo y un párrafo cada uno, como @mentedeproductor. El lector se reconoce en uno de los dos apodos (identidad) y contesta con una palabra.",
+      "fuente": "Opinión, Sin datos del fundador. Escribir antes de abrir qué se busca: campo 'intención del día' de su diario (ya publicado en t4-13); acá no se cita.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-04-papel-o-pantalla",
+      "fecha": "2026-12-05",
+      "hora": "11:00",
+      "tema": "Trading",
+      "partes": [
+        "Encuesta de sábado: tu diario de trading, ¿es de PAPEL o de PANTALLA?\n\nEl mío es de pantalla. En mis trades anoto cómo estaba antes de entrar y cómo quedé después, y también anoto los días que no entro, con el motivo.\n\n¿PAPEL o PANTALLA? Si todavía no llevás, poné NINGUNO."
+      ],
+      "por_que_trae_gente": "Tipo: encuesta de dos opciones (en texto: el robot publica solo texto). Pregunta liviana de fin de semana + muestra cómo trabaja él sin dar cifras.",
+      "fuente": "Diario de Futuros (app propia, en pantalla): campos 'antes' y 'después' de cada trade y bloque 'día sin operar' con motivo (memoria project_diario_futuros, v15). Leído por la API el 03/12/2026: del 21/10 al 25/11, 16 de 16 trades con estado antes, 15 de 16 con estado después, 11 días sin operar anotados (publicador/threads/calculos-posteos-t6-2026-12-04-al-10.py). Por eso dice 'en mis trades' y no 'en cada trade'.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-05-comisiones",
+      "fecha": "2026-12-05",
+      "hora": "16:00",
+      "tema": "Futuros",
+      "partes": [
+        "Hice una cuenta que casi nadie hace: cuánto pagué de comisiones.\n\nMis 16 trades del 21 de octubre al 25 de noviembre: 73 dólares.\n\nDos de esos trades terminaron exactamente en el precio de entrada. En el gráfico, cero. En la cuenta, 7 dólares menos.\n\nUn trade en cero no es gratis.\n\n¿Sabés cuánto pagaste de comisiones el mes pasado? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: micro-historia del diario. Dato propio, chico y verificable que nadie muestra (sorpresa) + utilidad para el que arranca. Pregunta de sí o no.",
+      "fuente": "Diario de Futuros leído por la API el 03/12/2026, campo 'comm' (comisión en dólares de cada trade): suma de los 16 trades del 21/10 al 25/11 = 73. Trades con salida igual a la entrada: 12/11 (comisión 5) y 24/11 (comisión 2) = 7. Cuenta: publicador/threads/calculos-posteos-t6-2026-12-04-al-10.py. Mismo criterio de neto que la operativa diaria (op-2026-12-02: resultado bruto menos 'comm'). No se dan saldo ni datos de la cuenta.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-06-que-te-dijeron",
+      "fecha": "2026-12-05",
+      "hora": "22:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Una pregunta para los que se animaron a contarlo.\n\n¿Qué te dijeron en tu casa la primera vez que dijiste que querías dedicarte al trading? La frase textual, si te acordás."
+      ],
+      "por_que_trae_gente": "Tipo: pregunta corta. Toca algo que casi todos vivieron (emoción alta, identificación) y se contesta con una frase propia; esas respuestas suelen generar charla entre los que comentan.",
+      "fuente": "Sin datos del fundador. No se cuenta qué le dijeron a él: no está escrito en la memoria.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-07-como-llegaste",
+      "fecha": "2026-12-06",
+      "hora": "11:00",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta de domingo: ¿cómo llegaste al trading?\n\nAMIGO, VIDEO, CURSO o SOLO.\n\nUna palabra. Y si hay una historia atrás, contala."
+      ],
+      "por_que_trae_gente": "Tipo: pregunta corta. Respuesta de una palabra + invitación opcional a contar la historia. Pertenencia: el lector se compara con los demás.",
+      "fuente": "Sin datos del fundador. No se dice cómo llegó él.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-08-stop-largo-menos-plata",
+      "fecha": "2026-12-06",
+      "hora": "16:00",
+      "tema": "Futuros",
+      "partes": [
+        "Del 21 de octubre al 25 de noviembre, mis stops en el micro del S&P 500 fueron de 7,5 a 24,25 puntos. Y operé de 2 a 7 contratos.\n\nEl stop de 24,25 puntos fue con 2 contratos: 242,50 dólares.\nUno de 10 puntos fue con 7: 350 dólares.\n\nEl stop más largo arriesgó menos plata.\n\nPor eso 'mi stop es de 10 puntos' no alcanza para saber cuánto arriesgás: falta multiplicar por los contratos.\n\n¿Vos operás siempre la misma cantidad de contratos? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: micro-historia del diario. Dato contraintuitivo (el stop más largo arriesgó menos) con números reales + utilidad para el que arranca.",
+      "fuente": "Diario de Futuros leído por la API el 03/12/2026: 11 trades en MES del 21/10 al 25/11, stop (campo 'risk') de 7,5 a 24,25 puntos y de 2 a 7 contratos; 24/11: 24,25 puntos × 2 contratos; 21/10: 10 puntos × 7 contratos. Valor del punto del MES = 5 dólares (CME Group, ya publicado en t4-02). Cuentas: publicador/threads/calculos-posteos-t6-2026-12-04-al-10.py. No se nombran las fechas en el posteo (no girar sobre un trade) ni se dice por qué eligió esa cantidad de contratos: no está escrito.",
+      "retenido": "RECHAZADO 03/12 profe-control-calidad: el campo 'risk' del diario no coincide con el stop que ya se publicó. 25/11: diario 20,5 puntos; video y operativa publicados: stop 7.177,25 desde 7.183,50 = 6,25 puntos (menos que el mínimo de 7,5 que dice el posteo). 24/11: diario 24,25 puntos; video publicado: stop 7.160,50 desde 7.185 = 24,50 puntos. Hasta saber qué mide ese campo (stop puesto o riesgo planeado), el rango 7,5 a 24,25 y los 242,50 dólares no se pueden afirmar. Además, el 24/11 ya tiene video y carrusel (s5-24) y el 21/10 sale en t6-12 al día siguiente: si se rehace, usar trades sin pieza propia."
+    },
+    {
+      "id": "t6-09-sonador-o-peor-caso",
+      "fecha": "2026-12-06",
+      "hora": "22:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Dos formas de mirar un trade antes de apretar el botón.\n\nEl Soñador hace la cuenta de cuánto va a ganar si sale bien. Antes de entrar, esa plata ya la gastó en la cabeza. Si sale stop, siente que perdió plata que ya había gastado.\n\nEl del Peor Caso hace la otra cuenta: cuánta plata es su stop y si puede perderla hoy sin que le cambie el día. Si la respuesta es no, ese trade no es para él.\n\nLos dos miran la misma vela.\n\n¿Qué cuenta hacés primero: GANAR o PERDER?"
+      ],
+      "por_que_trae_gente": "Tipo: dos formas de operar (casino contra plan), dos apodos y un párrafo cada uno. Aversión a la pérdida contada en simple; el lector se reconoce y contesta con una palabra.",
+      "fuente": "Opinión, Sin datos del fundador. Saber cuánta plata es el stop antes de entrar: t3-05 (ya publicado), acá desde la emoción y no desde la cuenta.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-10-mejor-o-peor",
+      "fecha": "2026-12-07",
+      "hora": "11:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Encuesta rápida antes de la apertura: ¿de cuál aprendiste más?\n\nMEJOR: tu mejor trade.\nPEOR: tu peor trade.\n\nUna palabra. Y si querés, contá qué te enseñó."
+      ],
+      "por_que_trae_gente": "Tipo: encuesta de dos opciones (en texto). Divide de verdad y la segunda línea invita a contar la historia, que es la respuesta que más conversación trae.",
+      "fuente": "Sin datos del fundador. Apertura de Nueva York a las 11:30 de Argentina: carruseles/semana4.py (s4-12-sabado).",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-11-miro-o-no-miro",
+      "fecha": "2026-12-07",
+      "hora": "16:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Pregunta para mitad de la rueda: con el trade abierto, ¿mirás cuánta plata vas ganando o perdiendo?\n\nCada tick que pasa, ese número cambia. Y ese número no está en tu plan: tu plan ya dice dónde salís.\n\n¿MIRO o NO MIRO?"
+      ],
+      "por_que_trae_gente": "Tipo: encuesta de dos opciones (en texto), publicada en horario de mercado, cuando el lector tiene la plataforma abierta.",
+      "fuente": "Opinión, Sin datos del fundador. No se dice qué hace él con el resultado en pantalla: no está escrito.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-12-algo-claro",
+      "fecha": "2026-12-07",
+      "hora": "22:00",
+      "tema": "Trading",
+      "partes": [
+        "El 21 de octubre mi intención del día fue: 'solo operar algo claro'.\n\nApareció algo claro. Mi análisis dio venta y entré. Me sacó el stop.\n\nDespués del trade anoté cómo quedé: 'tranquilo'.\n\nClaro no quiere decir ganador. Quiere decir que sabías por qué entraste, aunque salga stop.\n\nTu último trade, ¿lo podías explicar en una frase? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: micro-historia del diario. Pérdida contada sin drama (pratfall) y con su palabra textual; deja una idea que se guarda: claro no es ganador.",
+      "fuente": "Diario de Futuros leído por la API el 03/12/2026: día 21/10, intención 'solo operar algo claro' (fragmento textual; el resto de la frase habla de la cuenta y no se cita); trade MES en venta, entrada 7.770,75, salida 7.781 (stop), 'después' = Tranquilo, frase del trade 'Entrada clara' (el resto nombra a otra persona y no se cita). Cuenta: publicador/threads/calculos-posteos-t6-2026-12-04-al-10.py. 'Mi análisis dio venta': forma aprobada por él el 01/12. La última frase es opinión.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-13-desde-donde",
+      "fecha": "2026-12-08",
+      "hora": "11:00",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta liviana para hoy: ¿desde dónde operás?\n\nESCRITORIO armado, NOTEBOOK en la mesa de la cocina o CELULAR.\n\nUna palabra. Si es la cocina, no sos el único."
+      ],
+      "por_que_trae_gente": "Tipo: pregunta corta y liviana, en día feriado en Argentina (más gente en casa y con tiempo). Respuesta de una palabra y humor de tribu.",
+      "fuente": "Sin datos del fundador. No se dice desde dónde opera él (la memoria habla de su oficina para grabar, no de dónde opera). Feriado del 8/12 ya citado en t4-16.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-14-album-de-fotos",
+      "fecha": "2026-12-08",
+      "hora": "16:00",
+      "tema": "Trading",
+      "partes": [
+        "Un diario que solo tiene los trades ganadores no es un diario: es un álbum de fotos.\n\n¿El tuyo tiene también los stops? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: opinión filosa de una línea. Imagen fácil de recordar y de compartir; pregunta de sí o no.",
+      "fuente": "Opinión, Sin datos del fundador. Coherente con lo que él muestra: stops y días sin entrar en su diario (operativa diaria y t3-08).",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-15-coleccionista-o-contador",
+      "fecha": "2026-12-08",
+      "hora": "22:00",
+      "tema": "Trading",
+      "partes": [
+        "Dos formas de aprender a operar.\n\nEl Coleccionista prueba una estrategia, le salen tres stops seguidos y la cambia. Al mes ya probó cinco y no sabe si alguna servía: ninguna llegó a tener trades suficientes.\n\nEl Contador elige una y junta trades. Anota cada uno: qué vio, cómo estaba, cómo salió. Recién con muchos trades anotados decide si funciona o no.\n\nTres stops seguidos no dicen nada de una estrategia. Le pasan a cualquiera.\n\n¿Cuántas estrategias cambiaste este año? Decime el número."
+      ],
+      "por_que_trae_gente": "Tipo: dos formas de operar (casino contra plan), dos apodos y un párrafo cada uno. Tema nuevo en la cuenta: saltar de estrategia en estrategia. Respuesta de un número.",
+      "fuente": "Opinión, Sin datos del fundador. 'Tres stops seguidos le pasan a cualquiera': con 40% de acierto, 3 stops seguidos en 3 trades = 21,6% (cálculo ya documentado para t5-21 en publicador/threads/calculos-posteos-2026-12-10-al-31.py); en una serie larga es casi seguro (t04: 97,6% de ver 5 seguidos en 100 trades).",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-16-saber-aburrirse",
+      "fecha": "2026-12-09",
+      "hora": "11:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "El trading le paga al que sabe aburrirse.\n\n¿De acuerdo? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: opinión filosa de una línea, el día del anuncio de la Reserva Federal (día de espera para muchos). Frase corta que se cita.",
+      "fuente": "Opinión, Sin datos del fundador. No se habla del anuncio: ya lo cubren t4-19 y t4-21 ese mismo día.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-17-musica-o-silencio",
+      "fecha": "2026-12-09",
+      "hora": "16:00",
+      "tema": "Trading",
+      "partes": [
+        "Pregunta liviana para la tarde: cuando operás, ¿MÚSICA o SILENCIO?\n\nY si es música, ¿qué estás escuchando?"
+      ],
+      "por_que_trae_gente": "Tipo: encuesta de dos opciones (en texto), liviana y de tribu, a la hora en que más gente tiene la plataforma abierta.",
+      "fuente": "Sin datos del fundador. No se dice qué hace él. A propósito no menciona el anuncio de las 16:00 (lo cubren t4-19 y t4-21).",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-18-ocho-y-ocho",
+      "fecha": "2026-12-09",
+      "hora": "22:00",
+      "tema": "Futuros",
+      "partes": [
+        "Conté mis 16 trades del 21 de octubre al 25 de noviembre: 8 compras y 8 ventas.\n\nPara el que arranca: en futuros vender primero es tan normal como comprar. No hace falta tener comprado nada antes: el contrato funciona igual para los dos lados. Si el análisis da venta, se vende; si después el precio baja, se gana.\n\n¿A vos qué te cuesta más: COMPRAR o VENDER?"
+      ],
+      "por_que_trae_gente": "Tipo: micro-historia del diario que termina en encuesta de dos opciones. Dato propio redondo (8 y 8) + explicación para principiantes de algo que confunde (vender sin tener).",
+      "fuente": "Diario de Futuros leído por la API el 03/12/2026: 16 trades del 21/10 al 25/11, 8 en largo y 8 en corto (publicador/threads/calculos-posteos-t6-2026-12-04-al-10.py). Funcionamiento general de un contrato de futuros (compra o venta de un contrato, sin tener el activo): glosario oficial de la CFTC (regulador de futuros de Estados Unidos), consultado el 03/12/2026: un contrato de futuros es un acuerdo para comprar o vender; Short = el lado vendedor de un contrato abierto, que se cierra comprando la misma cantidad de contratos (Offset). https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm. La página educativa de CME Group respondió 403 al consultarla y no se pudo leer. 'Si el análisis da venta': forma aprobada por él el 01/12. No es una recomendación.",
+      "control": "APROBADO 03/12 profe-control-calidad (con cambios aplicados: \"tener comprado nada\" en vez de \"tener nada\", para que no se lea como que no hace falta plata; fuente oficial CFTC cargada)"
+    },
+    {
+      "id": "t6-19-el-humor",
+      "fecha": "2026-12-10",
+      "hora": "11:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Si cada trade te cambia el humor del día, estás operando con más plata de la que podés perder tranquilo.\n\n¿Te pasa? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: opinión filosa de una línea. Le pone nombre a algo que el lector siente y no relaciona con el tamaño; respuesta de sí o no.",
+      "fuente": "Opinión, Sin datos del fundador. No recomienda un tamaño ni un monto.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-20-la-estrategia-de-otro",
+      "fecha": "2026-12-10",
+      "hora": "16:00",
+      "tema": "Trading",
+      "partes": [
+        "Si tu estrategia solo funciona en los videos de otro, todavía no es tuya. Se vuelve tuya cuando la anotaste en tus propios trades.\n\n¿Te pasó? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: opinión filosa. Toca a todos los que compraron o copiaron un método; conversación sin atacar a nadie.",
+      "fuente": "Opinión, Sin datos del fundador. Coherente con lo que él dijo de su método: lo aprendió y lo fue adaptando (memoria feedback_profe_trader_su_palabra_es_dato, 01/12); no se nombra la academia ni a nadie.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
+      "id": "t6-21-goloso-o-orden-puesta",
+      "fecha": "2026-12-10",
+      "hora": "22:00",
+      "tema": "Psicotrading",
+      "partes": [
+        "Dos formas de manejar un trade que va a favor.\n\nEl Goloso ve que va bien y corre el objetivo más lejos: 'si ya hizo 10, puede hacer 20'. Cuando el precio se da vuelta, no cobra ni lo que había ido a buscar.\n\nEl de la Orden Puesta deja el objetivo donde lo decidió antes de entrar. A veces el precio sigue de largo y lo mira irse. Lo acepta: el trade era ese.\n\n¿Alguna vez corriste el objetivo y el precio volvió? SÍ o NO."
+      ],
+      "por_que_trae_gente": "Tipo: dos formas de operar (casino contra plan), dos apodos y un párrafo cada uno. Tema nuevo en la cuenta: correr el objetivo por codicia.",
+      "fuente": "Opinión, Sin datos del fundador. 10 y 20 son números de ejemplo, no un trade suyo.",
+      "control": "APROBADO 03/12 profe-control-calidad"
+    },
+    {
       "id": "op-2026-11-27",
       "fecha": "2026-11-27",
       "hora": "19:00",

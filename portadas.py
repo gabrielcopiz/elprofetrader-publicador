@@ -20,6 +20,8 @@ TRONCAL = {
 # id, troncal, título (las *palabras* van en color de acento), bajada corta
 PIEZAS = [
     ("p1-mismo-trade-dos-traders", "cabeza", "Mismo trade.\n*Dos traders.*", "Uno perdió un trade. El otro, la cuenta."),
+    ("p5-copio-el-trade", "entreno", "Copió el trade.\n*No copió el tamaño.*", "Mismo stop: −1R contra −4R."),
+    ("p4-pov-ganaste-3-seguidas", "cabeza", "Ganaste 3 seguidas.\n*Ahí empieza el peligro.*", "La racha no es el plan."),
     ("p2-barras-de-contratos", "tactica", "Mi gráfico\n*no tiene reloj.*", "Barras de contratos, no de minutos."),
     ("p6-recuperar-una-perdida", "pasos", "Perdés la mitad.\n*Volver cuesta el doble.*", "La matemática de recuperar una pérdida."),
     ("s2-reserva-federal-16-y-1630", "tactica", "Habla la\n*Reserva Federal.*", "16:00 y 16:30, hora argentina."),

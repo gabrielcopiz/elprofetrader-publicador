@@ -1,453 +1,68 @@
 [
- {
-  "fecha": "2026-11-23",
-  "carpeta": "semana1",
-  "id": "1-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-24",
-  "carpeta": "semana1",
-  "id": "2-martes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-24",
-  "carpeta": "reels",
-  "id": "v10-revancha",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1003607848234447"
- },
- {
-  "fecha": "2026-11-25",
-  "carpeta": "semana1",
-  "id": "3-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-25",
-  "carpeta": "reels",
-  "id": "v05-acierto",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "552360985884236"
- },
- {
-  "fecha": "2026-11-25",
-  "carpeta": "reels",
-  "id": "t02-trade-25nov",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "552360985884236"
- },
- {
-  "fecha": "2026-11-26",
-  "carpeta": "semana1",
-  "id": "4-jueves",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-26",
-  "carpeta": "reels",
-  "id": "v06-rachas",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "2603949126473975"
- },
- {
-  "fecha": "2026-11-27",
-  "carpeta": "semana1",
-  "id": "5-viernes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-27",
-  "carpeta": "reels",
-  "id": "v07-muestra",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1108285910189784"
- },
- {
-  "fecha": "2026-11-28",
-  "carpeta": "semana4",
-  "id": "s4-28-sabado",
-  "laminas": 6
- },
- {
-  "fecha": "2026-11-28",
-  "carpeta": "reels",
-  "id": "v09-contratos",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1388161098514399"
- },
- {
-  "fecha": "2026-11-29",
-  "carpeta": "semana4",
-  "id": "s4-29-domingo",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-29",
-  "carpeta": "reels",
-  "id": "v08-stop",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "393903371411311"
- },
- {
-  "fecha": "2026-11-30",
-  "carpeta": "semana2",
-  "id": "s2-1-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-11-30",
-  "carpeta": "reels",
-  "id": "h02-16dias",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "552360985884236"
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "semana2",
-  "id": "s2-2-martes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "reels",
-  "id": "v01-primer-trade",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1579921342191993",
-  "voz": true
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "reels",
-  "id": "t03-trade-01dic",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "552360985884236"
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "reels",
-  "id": "t03b-trade-01dic",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "552360985884236"
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "reels",
-  "id": "r04-post-stop-01dic",
-  "tipo": "reel",
-  "portada": true
- },
- {
-  "fecha": "2026-12-01",
-  "carpeta": "reels",
-  "id": "r04b-post-stop-01dic",
-  "tipo": "reel",
-  "portada": true
- },
- {
-  "fecha": "2026-12-02",
-  "carpeta": "reels",
-  "id": "t04-trade-02dic",
-  "tipo": "reel",
-  "portada": true
- },
- {
-  "fecha": "2026-12-02",
-  "carpeta": "semana2",
-  "id": "s2-3-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-03",
-  "carpeta": "semana2",
-  "id": "s2-4-jueves",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-03",
-  "carpeta": "reels",
-  "id": "p2-barras-de-contratos",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "530091372702980"
- },
- {
-  "fecha": "2026-12-03",
-  "carpeta": "reels",
-  "id": "c01-caminata-0312",
-  "tipo": "reel",
-  "portada": true
- },
- {
-  "fecha": "2026-12-04",
-  "carpeta": "reels",
-  "id": "p6-recuperar-una-perdida",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1020626540894509"
- },
- {
-  "fecha": "2026-12-05",
-  "carpeta": "semana4",
-  "id": "s4-05-sabado",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-05",
-  "carpeta": "reels",
-  "id": "p1-mismo-trade-dos-traders",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "312678489378949"
- },
- {
-  "fecha": "2026-12-06",
-  "carpeta": "semana4",
-  "id": "s4-06-domingo",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-06",
-  "carpeta": "reels",
-  "id": "s5-tres-ordenes",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "10088004384635996"
- },
- {
-  "fecha": "2026-12-07",
-  "carpeta": "semana4",
-  "id": "s4-07-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-07",
-  "carpeta": "reels",
-  "id": "p4-pov-ganaste-3-seguidas",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1052392961586122"
- },
- {
-  "fecha": "2026-12-08",
-  "carpeta": "semana3",
-  "id": "s3-2-martes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-08",
-  "carpeta": "reels",
-  "id": "s6-fondeo-o-plata-propia",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1804932633795858"
- },
- {
-  "fecha": "2026-12-09",
-  "carpeta": "semana3",
-  "id": "s3-3-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-09",
-  "carpeta": "reels",
-  "id": "s2-reserva-federal-16-y-1630",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "833018958171774"
- },
- {
-  "fecha": "2026-12-10",
-  "carpeta": "semana3",
-  "id": "s3-4-jueves",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-10",
-  "carpeta": "reels",
-  "id": "v03-despues-de-un-stop",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1540755600953104",
-  "voz": true
- },
- {
-  "fecha": "2026-12-11",
-  "carpeta": "reels",
-  "id": "s3-perdida-maxima-que-te-sigue",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1154971944635968"
- },
- {
-  "fecha": "2026-12-12",
-  "carpeta": "semana4",
-  "id": "s4-12-sabado",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-13",
-  "carpeta": "semana4",
-  "id": "s4-13-domingo",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-13",
-  "carpeta": "reels",
-  "id": "s4-sumar-en-contra",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "826408910354463"
- },
- {
-  "fecha": "2026-12-14",
-  "carpeta": "semana4",
-  "id": "s4-14-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-15",
-  "carpeta": "semana4",
-  "id": "s4-15-martes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-16",
-  "carpeta": "semana4",
-  "id": "s4-16-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-16",
-  "carpeta": "reels",
-  "id": "v02-semana-real",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1197857668796525",
-  "voz": true
- },
- {
-  "fecha": "2026-12-17",
-  "carpeta": "semana4",
-  "id": "s4-17-jueves",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-19",
-  "carpeta": "semana4",
-  "id": "s4-19-sabado",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-20",
-  "carpeta": "semana4",
-  "id": "s4-20-domingo",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-21",
-  "carpeta": "semana5",
-  "id": "s5-21-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-21",
-  "carpeta": "reels",
-  "id": "s7-el-miedo-son-tres",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "2697378737086947"
- },
- {
-  "fecha": "2026-12-22",
-  "carpeta": "semana5",
-  "id": "s5-22-martes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-22",
-  "carpeta": "reels",
-  "id": "v04-dias-sin-operar",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "851994093765293",
-  "voz": true
- },
- {
-  "fecha": "2026-12-23",
-  "carpeta": "semana5",
-  "id": "s5-23-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-24",
-  "carpeta": "semana5",
-  "id": "s5-24-jueves",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-24",
-  "carpeta": "reels",
-  "id": "s9-sp500-son-500",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1130170101763535"
- },
- {
-  "fecha": "2026-12-26",
-  "carpeta": "semana5",
-  "id": "s5-26-sabado",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-27",
-  "carpeta": "semana5",
-  "id": "s5-27-domingo",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-28",
-  "carpeta": "semana5",
-  "id": "s5-28-lunes",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-28",
-  "carpeta": "reels",
-  "id": "v05-dos-trades-en-cero",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "757194759044283",
-  "voz": true
- },
- {
-  "fecha": "2026-12-29",
-  "carpeta": "semana5",
-  "id": "s5-29-martes",
-  "laminas": 4
- },
- {
-  "fecha": "2026-12-30",
-  "carpeta": "semana5",
-  "id": "s5-30-miercoles",
-  "laminas": 7
- },
- {
-  "fecha": "2026-12-31",
-  "carpeta": "semana5",
-  "id": "s5-31-jueves",
-  "laminas": 6
- }
+  {"fecha": "2026-11-23", "carpeta": "semana1", "id": "1-lunes", "laminas": 7},
+  {"fecha": "2026-11-24", "carpeta": "semana1", "id": "2-martes", "laminas": 7},
+  {"fecha": "2026-11-24", "carpeta": "reels", "id": "v10-revancha", "tipo": "reel", "portada": true, "audio_id": "1003607848234447"},
+  {"fecha": "2026-11-25", "carpeta": "semana1", "id": "3-miercoles", "laminas": 7},
+  {"fecha": "2026-11-25", "carpeta": "reels", "id": "v05-acierto", "tipo": "reel", "portada": true, "audio_id": "552360985884236"},
+  {"fecha": "2026-11-25", "carpeta": "reels", "id": "t02-trade-25nov", "tipo": "reel", "portada": true, "audio_id": "552360985884236"},
+  {"fecha": "2026-11-26", "carpeta": "semana1", "id": "4-jueves", "laminas": 7},
+  {"fecha": "2026-11-26", "carpeta": "reels", "id": "v06-rachas", "tipo": "reel", "portada": true, "audio_id": "2603949126473975"},
+  {"fecha": "2026-11-27", "carpeta": "semana1", "id": "5-viernes", "laminas": 7},
+  {"fecha": "2026-11-27", "carpeta": "reels", "id": "v07-muestra", "tipo": "reel", "portada": true, "audio_id": "1108285910189784"},
+  {"fecha": "2026-11-28", "carpeta": "semana4", "id": "s4-28-sabado", "laminas": 6},
+  {"fecha": "2026-11-28", "carpeta": "reels", "id": "v09-contratos", "tipo": "reel", "portada": true, "audio_id": "1388161098514399"},
+  {"fecha": "2026-11-29", "carpeta": "semana4", "id": "s4-29-domingo", "laminas": 7},
+  {"fecha": "2026-11-29", "carpeta": "reels", "id": "v08-stop", "tipo": "reel", "portada": true, "audio_id": "393903371411311"},
+  {"fecha": "2026-11-30", "carpeta": "semana2", "id": "s2-1-lunes", "laminas": 7},
+  {"fecha": "2026-11-30", "carpeta": "reels", "id": "h02-16dias", "tipo": "reel", "portada": true, "audio_id": "552360985884236"},
+  {"fecha": "2026-12-01", "carpeta": "semana2", "id": "s2-2-martes", "laminas": 7},
+  {"fecha": "2026-12-01", "carpeta": "reels", "id": "v01-primer-trade", "tipo": "reel", "portada": true, "audio_id": "1579921342191993", "voz": true},
+  {"fecha": "2026-12-01", "carpeta": "reels", "id": "t03-trade-01dic", "tipo": "reel", "portada": true, "audio_id": "552360985884236"},
+  {"fecha": "2026-12-01", "carpeta": "reels", "id": "t03b-trade-01dic", "tipo": "reel", "portada": true, "audio_id": "552360985884236"},
+  {"fecha": "2026-12-01", "carpeta": "reels", "id": "r04-post-stop-01dic", "tipo": "reel", "portada": true},
+  {"fecha": "2026-12-01", "carpeta": "reels", "id": "r04b-post-stop-01dic", "tipo": "reel", "portada": true},
+  {"fecha": "2026-12-02", "carpeta": "reels", "id": "t04-trade-02dic", "tipo": "reel", "portada": true},
+  {"fecha": "2026-12-02", "carpeta": "semana2", "id": "s2-3-miercoles", "laminas": 7},
+  {"fecha": "2026-12-03", "carpeta": "semana2", "id": "s2-4-jueves", "laminas": 7},
+  {"fecha": "2026-12-03", "carpeta": "reels", "id": "p2-barras-de-contratos", "tipo": "reel", "portada": true, "audio_id": "530091372702980"},
+  {"fecha": "2026-12-03", "carpeta": "reels", "id": "c01-caminata-0312", "tipo": "reel", "portada": true},
+  {"fecha": "2026-12-04", "carpeta": "reels", "id": "p6-recuperar-una-perdida", "tipo": "reel", "portada": true, "audio_id": "1020626540894509"},
+  {"fecha": "2026-12-04", "carpeta": "planillas", "id": "planilla-2026-12-04", "laminas": 5},
+  {"fecha": "2026-12-05", "carpeta": "semana4", "id": "s4-05-sabado", "laminas": 7},
+  {"fecha": "2026-12-05", "carpeta": "reels", "id": "p1-mismo-trade-dos-traders", "tipo": "reel", "portada": true, "audio_id": "312678489378949"},
+  {"fecha": "2026-12-06", "carpeta": "semana4", "id": "s4-06-domingo", "laminas": 7},
+  {"fecha": "2026-12-06", "carpeta": "reels", "id": "s5-tres-ordenes", "tipo": "reel", "portada": true, "audio_id": "10088004384635996"},
+  {"fecha": "2026-12-07", "carpeta": "semana4", "id": "s4-07-lunes", "laminas": 7},
+  {"fecha": "2026-12-07", "carpeta": "reels", "id": "p4-pov-ganaste-3-seguidas", "tipo": "reel", "portada": true, "audio_id": "1052392961586122"},
+  {"fecha": "2026-12-08", "carpeta": "semana3", "id": "s3-2-martes", "laminas": 7},
+  {"fecha": "2026-12-08", "carpeta": "reels", "id": "s6-fondeo-o-plata-propia", "tipo": "reel", "portada": true, "audio_id": "1804932633795858"},
+  {"fecha": "2026-12-09", "carpeta": "semana3", "id": "s3-3-miercoles", "laminas": 7},
+  {"fecha": "2026-12-09", "carpeta": "reels", "id": "s2-reserva-federal-16-y-1630", "tipo": "reel", "portada": true, "audio_id": "833018958171774"},
+  {"fecha": "2026-12-10", "carpeta": "semana3", "id": "s3-4-jueves", "laminas": 7},
+  {"fecha": "2026-12-10", "carpeta": "reels", "id": "v03-despues-de-un-stop", "tipo": "reel", "portada": true, "audio_id": "1540755600953104", "voz": true},
+  {"fecha": "2026-12-11", "carpeta": "reels", "id": "s3-perdida-maxima-que-te-sigue", "tipo": "reel", "portada": true, "audio_id": "1154971944635968"},
+  {"fecha": "2026-12-12", "carpeta": "semana4", "id": "s4-12-sabado", "laminas": 7},
+  {"fecha": "2026-12-13", "carpeta": "semana4", "id": "s4-13-domingo", "laminas": 7},
+  {"fecha": "2026-12-13", "carpeta": "reels", "id": "s4-sumar-en-contra", "tipo": "reel", "portada": true, "audio_id": "826408910354463"},
+  {"fecha": "2026-12-14", "carpeta": "semana4", "id": "s4-14-lunes", "laminas": 7},
+  {"fecha": "2026-12-15", "carpeta": "semana4", "id": "s4-15-martes", "laminas": 7},
+  {"fecha": "2026-12-16", "carpeta": "semana4", "id": "s4-16-miercoles", "laminas": 7},
+  {"fecha": "2026-12-16", "carpeta": "reels", "id": "v02-semana-real", "tipo": "reel", "portada": true, "audio_id": "1197857668796525", "voz": true},
+  {"fecha": "2026-12-17", "carpeta": "semana4", "id": "s4-17-jueves", "laminas": 7},
+  {"fecha": "2026-12-19", "carpeta": "semana4", "id": "s4-19-sabado", "laminas": 7},
+  {"fecha": "2026-12-20", "carpeta": "semana4", "id": "s4-20-domingo", "laminas": 7},
+  {"fecha": "2026-12-21", "carpeta": "semana5", "id": "s5-21-lunes", "laminas": 7},
+  {"fecha": "2026-12-21", "carpeta": "reels", "id": "s7-el-miedo-son-tres", "tipo": "reel", "portada": true, "audio_id": "2697378737086947"},
+  {"fecha": "2026-12-22", "carpeta": "semana5", "id": "s5-22-martes", "laminas": 7},
+  {"fecha": "2026-12-22", "carpeta": "reels", "id": "v04-dias-sin-operar", "tipo": "reel", "portada": true, "audio_id": "851994093765293", "voz": true},
+  {"fecha": "2026-12-23", "carpeta": "semana5", "id": "s5-23-miercoles", "laminas": 7},
+  {"fecha": "2026-12-24", "carpeta": "semana5", "id": "s5-24-jueves", "laminas": 7},
+  {"fecha": "2026-12-24", "carpeta": "reels", "id": "s9-sp500-son-500", "tipo": "reel", "portada": true, "audio_id": "1130170101763535"},
+  {"fecha": "2026-12-26", "carpeta": "semana5", "id": "s5-26-sabado", "laminas": 7},
+  {"fecha": "2026-12-27", "carpeta": "semana5", "id": "s5-27-domingo", "laminas": 7},
+  {"fecha": "2026-12-28", "carpeta": "semana5", "id": "s5-28-lunes", "laminas": 7},
+  {"fecha": "2026-12-28", "carpeta": "reels", "id": "v05-dos-trades-en-cero", "tipo": "reel", "portada": true, "audio_id": "757194759044283", "voz": true},
+  {"fecha": "2026-12-29", "carpeta": "semana5", "id": "s5-29-martes", "laminas": 4},
+  {"fecha": "2026-12-30", "carpeta": "semana5", "id": "s5-30-miercoles", "laminas": 7},
+  {"fecha": "2026-12-31", "carpeta": "semana5", "id": "s5-31-jueves", "laminas": 6}
 ]

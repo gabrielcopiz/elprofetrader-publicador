@@ -1,3 +1,7 @@
+### 2026-12-04 11:20 ART
+- Instagram revisado / OK (nada atrasado; el reel p6-recuperar-una-perdida sale desde las 12:30; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t6-01-primer-mercado ya publicado; el próximo, t6-02/t4-05, sale a las 13:00, a más de 65 min; no se disparó)
+
 ### 2026-12-04 10:20 ART
 - Instagram revisado / OK (nada atrasado; el reel p6-recuperar-una-perdida sale desde las 12:30; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-01-primer-mercado a las 11:00 (cae a 39 min; la corrida lo espera y lo publica a su hora; no se repitió el disparo)
@@ -113,8 +117,4 @@
 ### 2026-12-02 14:20 ART
 - Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-02 13:20 ART
-- Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t3-09-plata-o-r ya figura publicado; el próximo, t14-a-que-hora, sale a las 20:30, fuera de la ventana de 65 min; no se disparó)
 

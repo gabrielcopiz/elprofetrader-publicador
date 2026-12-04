@@ -1,3 +1,7 @@
+### 2026-12-04 13:20 ART
+- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t4-05-arreglar-la-semana ya publicado; el próximo, t6-02-por-que-ganaste, sale a las 16:00, a más de 65 min; no se disparó)
+
 ### 2026-12-04 12:20 ART
 - Instagram revisado / OK (nada atrasado; el reel p6-recuperar-una-perdida sale desde las 12:30, todavía no pasó la hora; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-05-arreglar-la-semana a las 13:00 (cae a 40 min; la corrida lo espera y lo publica a su hora; no se repitió el disparo)

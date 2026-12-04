@@ -1,3 +1,7 @@
+### 2026-12-03 21:20 ART
+- Instagram revisado / OK (nada atrasado; lo próximo es p6-recuperar-una-perdida del 04/12; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; t4-03-fondeo-o-propia ya publicado; el próximo sale mañana 04/12 a las 09:00, fuera de la ventana de 65 min; no se disparó)
+
 ### 2026-12-03 20:20 ART
 - Instagram revisado / OK (nada atrasado: lo próximo es p6-recuperar-una-perdida del 04/12; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-03-fondeo-o-propia a las 20:30 (cae a 10 min; la corrida lo espera y lo publica a su hora; a las 20:23 todavía figuraba sin publicar, es normal; no se repitió el disparo)
@@ -113,8 +117,4 @@
 ### 2026-12-02 08:20 ART
 - Instagram revisado / OK (nada vencido: s2-3-miercoles es carrusel y sale desde las 19:00; hoy no hay reels; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t13-semana-evaluacion-hilo a las 09:00 (faltaba a 40 min; disparo a las 08:2x; se verifica en la próxima corrida)
-
-### 2026-12-01 23:20 ART
-- Instagram revisado / OK (todo lo de hoy y ayer está en publicado.json; pausa vencida a las 20:02 ART; sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada vencido; el próximo, t13-semana-evaluacion-hilo, sale mañana a las 09:00; no se disparó)
 

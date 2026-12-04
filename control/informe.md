@@ -1,3 +1,7 @@
+### 2026-12-04 17:20 ART
+- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t6-02-por-que-ganaste ya publicado; el próximo, t4-06-dos-numeros, sale a las 20:30, a más de 65 min; no se disparó)
+
 ### 2026-12-04 16:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-02-por-que-ganaste ya publicado; el próximo, t4-06-dos-numeros, sale a las 20:30, a más de 65 min; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-02 20:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t14-a-que-hora a las 20:30 (salía en 10 min); confirmado: ya figura en threads/publicado.json (1 disparo)
-
-### 2026-12-02 19:21 ART
-- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json, incluido s2-3-miercoles; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo, t14-a-que-hora, sale a las 20:30, a 69 min, fuera de la ventana de 65; no se disparó)
 

@@ -219,6 +219,14 @@
   "laminas": 7
  },
  {
+  "fecha": "2026-12-06",
+  "carpeta": "reels",
+  "id": "s5-tres-ordenes",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "10088004384635996"
+ },
+ {
   "fecha": "2026-12-07",
   "carpeta": "semana4",
   "id": "s4-07-lunes",
@@ -237,6 +245,14 @@
   "carpeta": "semana3",
   "id": "s3-2-martes",
   "laminas": 7
+ },
+ {
+  "fecha": "2026-12-08",
+  "carpeta": "reels",
+  "id": "s6-fondeo-o-plata-propia",
+  "tipo": "reel",
+  "portada": true,
+  "audio_id": "1804932633795858"
  },
  {
   "fecha": "2026-12-09",
@@ -308,14 +324,6 @@
   "laminas": 7
  },
  {
-  "fecha": "2026-12-15",
-  "carpeta": "reels",
-  "id": "s5-tres-ordenes",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "10088004384635996"
- },
- {
   "fecha": "2026-12-16",
   "carpeta": "semana4",
   "id": "s4-16-miercoles",
@@ -335,14 +343,6 @@
   "carpeta": "semana4",
   "id": "s4-17-jueves",
   "laminas": 7
- },
- {
-  "fecha": "2026-12-18",
-  "carpeta": "reels",
-  "id": "s6-fondeo-o-plata-propia",
-  "tipo": "reel",
-  "portada": true,
-  "audio_id": "1804932633795858"
  },
  {
   "fecha": "2026-12-19",

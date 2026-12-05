@@ -95,7 +95,7 @@ jobs:
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
           pip install -q pillow
-          python publicar.py --prueba ${{ inputs.armar_prueba }}
+          if [ "${{ inputs.armar_prueba }}" = "audios" ]; then python publicar.py --audios; else python publicar.py --prueba ${{ inputs.armar_prueba }}; fi
       - name: Publicar lo que corresponda según la hora
         if: ${{ inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}
         env:

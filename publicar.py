@@ -253,6 +253,20 @@ def buscar_publicado(texto):
 def main():
     agenda = json.load(open(os.path.join(AQUI, "agenda.json"), encoding="utf-8"))
     estado = cargar_estado()
+    if "--audios" in sys.argv:  # 05/12: qué canciones acepta hoy la Audio API (tendencias + prueba de los ids de la agenda)
+        ids = sorted({a["audio_id"] for a in agenda if a.get("audio_id") and a["fecha"] >= "2026-12-05"})
+        for q in ({}, {"search_query": "motivational"}, {"search_query": "epic"}):
+            try:
+                r = llamar("GET", "ig_audio", dict(q, audio_type="music", user_id=IG_USER))
+                print("LISTA", q, json.dumps(r, ensure_ascii=False)[:3000])
+            except FallaIG as e:
+                print("LISTA FALLA", q, e)
+        for i in ids:
+            try:
+                print("ID", i, json.dumps(llamar("GET", i, {}), ensure_ascii=False)[:300])
+            except FallaIG as e:
+                print("ID", i, "FALLA", str(e)[:200])
+        return
     if "--estado" in sys.argv:
         p = pausa_activa(estado)
         print("Pausa por límite:", f"hasta las {art(p)} ({estado['pausa_motivo']})" if p else "no")

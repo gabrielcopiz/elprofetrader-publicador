@@ -1,3 +1,7 @@
+### 2026-12-05 14:20 ART
+- Instagram revisado / OK (reel p1-mismo-trade-dos-traders ya publicado; pausa vencida, sin piezas frenadas; s4-05-sabado es carrusel y corresponde desde las 19:00; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t6-05-comisiones, sale hoy 16:00, a 100 min, fuera de la ventana de 65; no se disparó)
+
 ### 2026-12-05 13:20 ART
 - Instagram faltaba y se disparó: reel p1-mismo-trade-dos-traders (desde 12:30) sin publicar; pausa vencida, sin piezas frenadas; un disparo (sleep bloqueado, no se pudo reverificar a los 4 min; se revisa en la próxima corrida). s4-05-sabado (carrusel) todavía no corresponde (desde 19:00)
 - Threads revisado / OK (t4-08 ya publicado; próximo t6-05-comisiones a las 16:00, a 160 min, fuera de la ventana de 65; no se disparó)
@@ -111,10 +115,6 @@
 - Threads disparado para op-2026-12-03 a las 19:00 (cae dentro de los 65 min; la corrida lo espera y lo publica a su hora; a las 18:25 todavía figuraba sin publicar, es normal; no se repitió el disparo)
 
 ### 2026-12-03 17:20 ART
-- Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-03 16:20 ART
 - Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
 

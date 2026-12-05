@@ -28,7 +28,7 @@
   {"fecha": "2026-12-03", "carpeta": "reels", "id": "c01-caminata-0312", "tipo": "reel", "portada": true},
   {"fecha": "2026-12-04", "carpeta": "reels", "id": "p6-recuperar-una-perdida", "tipo": "reel", "portada": true, "audio_id": "1020626540894509"},
   {"fecha": "2026-12-04", "carpeta": "planillas", "id": "planilla-2026-12-04", "laminas": 5},
-  {"fecha": "2026-12-05", "carpeta": "semana4", "id": "s4-05-sabado", "laminas": 7},
+  {"fecha": "2026-12-05", "carpeta": "semana4", "id": "s4-05-sabado", "laminas": 7, "audio_id": "2005438520105556"},
   {"fecha": "2026-12-05", "carpeta": "reels", "id": "p1-mismo-trade-dos-traders", "tipo": "reel", "portada": true, "audio_id": "312678489378949"},
   {"fecha": "2026-12-06", "carpeta": "semana4", "id": "s4-06-domingo", "laminas": 7},
   {"fecha": "2026-12-06", "carpeta": "reels", "id": "s5-tres-ordenes", "tipo": "reel", "portada": true, "audio_id": "10088004384635996"},

@@ -38,6 +38,9 @@ on:
       revisar_videos:
         description: "Solo prueba: revisa los reels agendados desde esta fecha (AAAA-MM-DD) sin tocar Instagram"
         required: false
+      armar_prueba:
+        description: "Solo prueba: arma en Instagram la pieza con este id SIN publicarla (ej. para probar la música)"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -63,7 +66,7 @@ jobs:
         if: ${{ inputs.planilla_prueba != '' }}
         with: { name: planilla-prueba, path: publicaciones/planillas }
       - name: Planilla del viernes (con los trades reales del diario)
-        if: ${{ github.event_name != 'workflow_dispatch' || (inputs.planilla_prueba == '' && inputs.revisar_videos == '') }}
+        if: ${{ github.event_name != 'workflow_dispatch' || (inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '') }}
         env:
           DIARIO_KEY: ${{ secrets.DIARIO_KEY }}
         run: |
@@ -84,8 +87,13 @@ jobs:
       - name: Control técnico de los reels agendados (no toca Instagram)
         if: ${{ inputs.revisar_videos != '' }}
         run: python control_video.py agenda --desde ${{ inputs.revisar_videos }}
+      - name: Armar sin publicar (prueba)
+        if: ${{ inputs.armar_prueba != '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python publicar.py --prueba ${{ inputs.armar_prueba }}
       - name: Publicar lo que corresponda según la hora
-        if: ${{ inputs.planilla_prueba == '' && inputs.revisar_videos == '' }}
+        if: ${{ inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
@@ -93,7 +101,7 @@ jobs:
           git config user.email "publicador@users.noreply.github.com"
           python publicar.py --auto
       - name: Registrar lo publicado (y la pausa / piezas frenadas)
-        if: ${{ always() && inputs.planilla_prueba == '' && inputs.revisar_videos == '' }}
+        if: ${{ always() && inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}
         run: |
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"

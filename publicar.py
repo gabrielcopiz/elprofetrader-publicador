@@ -212,7 +212,10 @@ def armar(item):
         hijos.append(r["id"])
     for h in hijos: esperar(h)
     texto = open(os.path.join(AQUI, "publicaciones", item["carpeta"], f"{item['id']}-caption.txt"), encoding="utf-8").read()
-    car = llamar("POST", f"{IG_USER}/media", {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto})["id"]
+    datos = {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto}
+    if item.get("audio_id"):  # 05/12 (fundador): los carruseles también salen con música de la biblioteca de Instagram
+        datos["audio_configuration"] = json.dumps({"audio_id": item["audio_id"], "audio_volume": 100})
+    car = llamar("POST", f"{IG_USER}/media", datos)["id"]
     esperar(car)
     return car
 

@@ -1,3 +1,7 @@
+### 2026-12-04 22:20 ART
+- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t6-03-ruletero-o-cuaderno ya publicado; nada atrasado ni en los próximos 65 min; no se disparó)
+
 ### 2026-12-04 21:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-03-ruletero-o-cuaderno a las 22:00 (entraba en la ventana de 65 min; un disparo a las 21:2x; la corrida debería esperar y publicarlo a su hora; no se repitió el disparo)
@@ -113,8 +117,4 @@
 ### 2026-12-03 09:20 ART
 - Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 12:30 y 19:00; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-01-tres-miedos ya publicado; el próximo, t4-02-diez-puntos, sale hoy 13:00, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-03 08:20 ART
-- Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, recién sale desde las 12:30 y 19:00; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t4-01-tres-miedos a las 09:00 (el robot espera y publica a su hora exacta; no se reintenta porque todavía no es la hora)
 

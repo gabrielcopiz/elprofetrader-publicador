@@ -72,7 +72,8 @@ def armar(carpeta, ident, laminas):
         imgs, lectura = estados(r, tmp, n)
         if n == 1:
             portada = imgs[-1]
-            imgs = imgs[1:] if len(imgs) > 1 else imgs   # el gancho arranca con el título ya puesto
+        # contralor 05/12: cada lámina llega con su título ya puesto (nunca una pantalla vacía en el empuje)
+        imgs = imgs[1:] if len(imgs) > 1 else imgs
         lista = os.path.join(tmp, f"seg{n:02d}.txt")
         dur = 0.0
         with open(lista, "w") as f:

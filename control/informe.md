@@ -1,3 +1,7 @@
+### 2026-12-05 12:20 ART
+- Instagram revisado / OK (nada atrasado de hoy ni de ayer; reel desde 12:30 y carruseles desde 19:00 todavía no corresponden; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t4-08-fin-de-semana a las 13:00 (a 40 min, dentro de los 65); un disparo, la corrida debería esperar y publicar a la hora exacta; sleep bloqueado, se verifica en la próxima corrida
+
 ### 2026-12-05 11:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; reel desde 12:30 y carrusel desde 19:00 todavía no corresponden; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-07 y t6-04 ya publicados; el próximo, t4-08-fin-de-semana, sale hoy 13:00, a 100 min, fuera de la ventana de 65; no se disparó)
@@ -112,9 +116,5 @@
 
 ### 2026-12-03 15:20 ART
 - Instagram revisado / OK (nada atrasado: s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-03 14:20 ART
-- Instagram revisado / OK (nada atrasado: p2-barras-de-contratos publicado; s2-4-jueves sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-03-fondeo-o-propia, sale hoy 20:30, fuera de la ventana de 65 min; no se disparó)
 

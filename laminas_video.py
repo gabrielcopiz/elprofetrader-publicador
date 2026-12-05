@@ -3,65 +3,106 @@
 ("audio_id no es un parámetro válido para CAROUSEL_V2") y la web tampoco tiene la opción, así que el carrusel sale
 como reel de láminas con su audio_id. El archivo lleva pista de sonido muda (Instagram la exige); la música la pone IG.
 
+Ronda 2 del contralor (05/12): cada lámina entra por partes (los bloques de texto aparecen de a uno), el tiempo de
+lectura depende de cuántas líneas tiene, y se tapan el "Deslizá →" y los contadores "0X / 07" (en un reel nadie desliza).
+
 Uso: python laminas_video.py CARPETA ID LAMINAS     -> crea publicaciones/CARPETA/ID.mp4 y ID-portada.jpg
 """
-import os, subprocess, sys
+import os, subprocess, sys, tempfile
+import numpy as np
 from PIL import Image
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-SEG = 3.6       # segundos por lámina (texto para leer)
-TRANS = 0.35    # empuje hacia la izquierda entre láminas
 ANCHO, ALTO = 1080, 1920
+TRANS = 0.35       # empuje hacia la izquierda entre láminas
+PASO = 0.55        # cada bloque de texto entra a este ritmo
+CABEZA, PIE = 200, 1220   # arriba (sección + logo) y abajo (usuario) quedan siempre a la vista
 
 
-def fondo(lamina):
-    """Color de fondo = el del borde de la lámina, para que el marco vertical no se note."""
-    im = Image.open(lamina).convert("RGB")
-    w, h = im.size
-    pts = [im.getpixel((x, y)) for x in (4, w // 2, w - 5) for y in (4, h - 5)]
-    r, g, b = (sorted(c[i] for c in pts)[len(pts) // 2] for i in range(3))
-    return f"0x{r:02X}{g:02X}{b:02X}", (r, g, b)
+def bloques(arr):
+    """Renglones con contenido entre CABEZA y PIE, agrupados en bloques (separación <= 40 px)."""
+    diff = (np.abs(arr - arr[:, 4:5]).sum(2) > 60)[:, 40:-40].sum(1) > 3
+    lineas, s = [], None
+    for y, v in enumerate(diff):
+        if v and s is None: s = y
+        if not v and s is not None:
+            if y - s > 4 and CABEZA <= s and y <= PIE: lineas.append((s, y))
+            s = None
+    grupos = []
+    for l in lineas:
+        if grupos and l[0] - grupos[-1][1] <= 40: grupos[-1] = (grupos[-1][0], l[1])
+        else: grupos.append(l)
+    return lineas, grupos
+
+
+def limpiar(im):
+    """Tapa el 'Deslizá →' y el contador 'NN / NN' (zona derecha del pie) con el color de fondo."""
+    c = im.getpixel((1070, 1246))
+    im.paste(c, (760, 1222, 1080, 1275))
+    return im
+
+
+def estados(ruta, carpeta_tmp, n):
+    im = limpiar(Image.open(ruta).convert("RGB"))
+    arr = np.asarray(im).astype(int)
+    lineas, grupos = bloques(arr)
+    fondo_fila = arr[:, 4]
+    salida = []
+    for k in range(len(grupos) + 1):
+        a = np.asarray(im).copy()
+        for (y0, y1) in grupos[k:]:
+            a[y0 - 6:y1 + 6, :] = fondo_fila[y0 - 6:y1 + 6][:, None, :]
+        lienzo = Image.new("RGB", (ANCHO, ALTO), tuple(int(v) for v in fondo_fila[8]))
+        lienzo.paste(Image.fromarray(a.astype("uint8")), (0, (ALTO - 1350) // 2))
+        p = os.path.join(carpeta_tmp, f"l{n:02d}-{k:02d}.png"); lienzo.save(p); salida.append(p)
+    lectura = min(5.0, max(2.0, 0.9 + 0.4 * len(lineas)))
+    if n == 1:
+        lectura = min(lectura, 2.6)
+    return salida, lectura
 
 
 def armar(carpeta, ident, laminas):
     base = os.path.join(AQUI, "publicaciones", carpeta, ident)
     rutas = [f"{base}-{i:02d}.jpg" for i in range(1, laminas + 1)]
     for r in rutas:
-        if not os.path.exists(r):
-            raise FileNotFoundError(r)
-    # En un reel no se "desliza": se tapa el "Deslizá →" de la primera lámina con el color de fondo de esa zona
-    import tempfile
-    im = Image.open(rutas[0]).convert("RGB")
-    if im.size == (1080, 1350):
-        c = im.getpixel((1070, 1250))
-        Image.Image.paste(im, c, (800, 1220, 1010, 1280))
-        tmp = os.path.join(tempfile.gettempdir(), f"{ident}-01-reel.jpg"); im.save(tmp, quality=95); rutas[0] = tmp
+        if not os.path.exists(r): raise FileNotFoundError(r)
+    tmp = tempfile.mkdtemp(prefix=f"{ident}-")
+    segmentos, duraciones, portada = [], [], None
+    for n, r in enumerate(rutas, 1):
+        imgs, lectura = estados(r, tmp, n)
+        if n == 1:
+            portada = imgs[-1]
+            imgs = imgs[1:] if len(imgs) > 1 else imgs   # el gancho arranca con el título ya puesto
+        lista = os.path.join(tmp, f"seg{n:02d}.txt")
+        dur = 0.0
+        with open(lista, "w") as f:
+            for i, p in enumerate(imgs):
+                d = lectura if i == len(imgs) - 1 else PASO
+                if i == len(imgs) - 1 and n < len(rutas): d += TRANS
+                dur += d
+                f.write(f"file '{p.replace(os.sep, '/')}'\nduration {d:.3f}\n")
+            f.write(f"file '{imgs[-1].replace(os.sep, '/')}'\n")
+        seg = os.path.join(tmp, f"seg{n:02d}.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista,
+                        "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "16", "-preset", "fast", seg], check=True)
+        segmentos.append(seg)
+        duraciones.append(dur - (TRANS if n < len(rutas) else 0))
     entradas, filtros = [], []
-    for i, r in enumerate(rutas):
-        color, _ = fondo(r)
-        dur = SEG + (TRANS if i < len(rutas) - 1 else 0)
-        entradas += ["-loop", "1", "-t", f"{dur:.2f}", "-i", r]
-        filtros.append(f"[{i}:v]scale={ANCHO}:-2,pad={ANCHO}:{ALTO}:0:(oh-ih)/2:color={color},fps=30,format=yuv420p,setsar=1[v{i}]")
-    previo, t = "v0", SEG
-    for i in range(1, len(rutas)):
-        filtros.append(f"[{previo}][v{i}]xfade=transition=slideleft:duration={TRANS}:offset={t:.2f}[x{i}]")
-        previo, t = f"x{i}", t + SEG
+    for s in segmentos:
+        entradas += ["-i", s]
+    previo, t = "0:v", duraciones[0]
+    for i in range(1, len(segmentos)):
+        filtros.append(f"[{previo}][{i}:v]xfade=transition=slideleft:duration={TRANS}:offset={t:.3f}[x{i}]")
+        previo, t = f"x{i}", t + duraciones[i]
     filtros.append(f"[{previo}]scale=in_range=pc:out_range=tv,format=yuv420p[final]")
-    previo = "final"
-    total = SEG * len(rutas)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", *entradas,
-           "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=48000:cl=stereo",
-           "-filter_complex", ";".join(filtros), "-map", f"[{previo}]", "-map", f"{len(rutas)}:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
-           "-c:a", "aac", "-b:a", "128k", "-t", f"{total:.2f}", "-movflags", "+faststart", f"{base}.mp4"]
-    subprocess.run(cmd, check=True)
-    # Portada: la primera lámina en el mismo marco vertical
-    _, rgb = fondo(rutas[0])
-    tapa = Image.new("RGB", (ANCHO, ALTO), rgb)
-    im = Image.open(rutas[0]).convert("RGB").resize((ANCHO, round(ANCHO * Image.open(rutas[0]).height / Image.open(rutas[0]).width)))
-    tapa.paste(im, (0, (ALTO - im.height) // 2))
-    tapa.save(f"{base}-portada.jpg", quality=92)
-    return f"{base}.mp4"
+    total = sum(duraciones)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas,
+                    "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=48000:cl=stereo",
+                    "-filter_complex", ";".join(filtros), "-map", "[final]", "-map", f"{len(segmentos)}:a",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+                    "-c:a", "aac", "-b:a", "128k", "-t", f"{total:.2f}", "-movflags", "+faststart", f"{base}.mp4"], check=True)
+    Image.open(portada).convert("RGB").save(f"{base}-portada.jpg", quality=92)
+    return f"{base}.mp4", round(total, 1)
 
 
 if __name__ == "__main__":

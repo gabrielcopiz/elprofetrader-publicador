@@ -1,3 +1,7 @@
+### 2026-12-05 09:20 ART
+- Instagram revisado / OK (nada atrasado; s4-05-sabado desde 19:00 y p1-mismo-trade-dos-traders desde 12:30 todavía no corresponden; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; el próximo, t4-07-barras-de-contratos, sale hoy 10:30, a 70 min, fuera de la ventana de 65; no se disparó)
+
 ### 2026-12-05 08:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; reel desde 12:30 y carruseles desde 19:00 todavía no corresponden; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-07-barras-de-contratos, sale hoy 10:30, fuera de la ventana de 65 min; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-03 12:20 ART
 - Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 19:00 y 12:30; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-02-diez-puntos a las 13:00 (el robot espera y publica a su hora exacta; no se reintenta porque todavía no es la hora)
-
-### 2026-12-03 11:21 ART
-- Instagram revisado / OK (nada atrasado: lo de hoy, s2-4-jueves y p2-barras-de-contratos, sale desde las 19:00 y 12:30; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo, t4-02-diez-puntos, sale hoy 13:00, fuera de la ventana de 65 min; no se disparó)
 

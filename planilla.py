@@ -138,7 +138,10 @@ def main():
     sl = laminas(c)
     asyncio.run(render(sl, os.path.join(carpeta, pid), os.environ.get("CHROME")))
     open(os.path.join(carpeta, f"{pid}-caption.txt"), "w", encoding="utf-8").write(caption(c))
-    agenda.append({"fecha": viernes.isoformat(), "carpeta": "planillas", "id": pid, "laminas": len(sl)})
+    # 05/12 (fundador): carruseles con música -> sale como reel de láminas con un sonido de control/sonidos.md que rota por semana
+    sonidos = ["2612311569188223", "1943004009681913", "948410245353374", "1556687999802383", "4456687674560046", "2005438520105556"]
+    agenda.append({"fecha": viernes.isoformat(), "carpeta": "planillas", "id": pid, "laminas": len(sl),
+                   "audio_id": sonidos[viernes.isocalendar()[1] % len(sonidos)]})
     agenda.sort(key=lambda a: a["fecha"])
     open(agenda_p, "w", encoding="utf-8").write("[\n" + ",\n".join("  " + json.dumps(a, ensure_ascii=False) for a in agenda) + "\n]\n")
     print("Planilla armada:", pid, "nota", c["nota"], "de 4")

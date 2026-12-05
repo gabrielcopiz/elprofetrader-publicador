@@ -91,7 +91,11 @@ jobs:
         if: ${{ inputs.armar_prueba != '' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python publicar.py --prueba ${{ inputs.armar_prueba }}
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          pip install -q pillow
+          python publicar.py --prueba ${{ inputs.armar_prueba }}
       - name: Publicar lo que corresponda según la hora
         if: ${{ inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}
         env:
@@ -99,6 +103,7 @@ jobs:
         run: |
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
+          pip install -q pillow
           python publicar.py --auto
       - name: Registrar lo publicado (y la pausa / piezas frenadas)
         if: ${{ always() && inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}

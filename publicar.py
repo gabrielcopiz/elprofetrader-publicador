@@ -203,9 +203,27 @@ def armar_reel(item):
     return cid
 
 
+def reel_de_laminas(item):
+    """05/12: carrusel con música = reel de láminas (Instagram no acepta música en carruseles)."""
+    import laminas_video
+    ruta = control_video.ruta_reel(item)
+    if not os.path.exists(ruta) or not os.path.exists(ruta[:-4] + "-portada.jpg"):
+        laminas_video.armar(item["carpeta"], item["id"], item["laminas"])
+        if os.environ.get("GITHUB_ACTIONS"):
+            rel = os.path.relpath(os.path.join(AQUI, "publicaciones", item["carpeta"]), AQUI)
+            for cmd in (["git", "add", rel], ["git", "commit", "-q", "-m", f"Reel de láminas {item['id']}"],
+                        ["git", "pull", "--rebase", "-q"], ["git", "push", "-q"]):
+                if subprocess.run(cmd, cwd=AQUI).returncode:
+                    raise FallaIG(f"No se pudo guardar el reel de láminas de {item['id']} en el repositorio", "LAMINAS")
+            time.sleep(20)
+    return armar_reel(dict(item, portada=True))
+
+
 def armar(item):
     if item.get("tipo") == "reel":
         return armar_reel(item)
+    if item.get("audio_id"):
+        return reel_de_laminas(item)
     hijos = []
     for i in range(1, item["laminas"] + 1):
         r = llamar("POST", f"{IG_USER}/media", {"image_url": raw(item, f"-{i:02d}.jpg"), "is_carousel_item": "true"})
@@ -213,8 +231,6 @@ def armar(item):
     for h in hijos: esperar(h)
     texto = open(os.path.join(AQUI, "publicaciones", item["carpeta"], f"{item['id']}-caption.txt"), encoding="utf-8").read()
     datos = {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto}
-    if item.get("audio_id"):  # 05/12 (fundador): los carruseles también salen con música de la biblioteca de Instagram
-        datos["audio_configuration"] = json.dumps({"audio_id": item["audio_id"], "audio_volume": 100})
     car = llamar("POST", f"{IG_USER}/media", datos)["id"]
     esperar(car)
     return car

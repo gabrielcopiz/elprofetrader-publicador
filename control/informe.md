@@ -1,3 +1,7 @@
+### 2026-12-06 12:21 ART
+- Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t4-11-meses-en-rojo a las 13:00 (sale en 39 min, dentro de la ventana de 65); la corrida lo espera y lo publica a su hora. Nada atrasado
+
 ### 2026-12-06 11:20 ART
 - Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads faltaba y se disparó: t6-07-como-llegaste (11:00) estaba atrasado; un disparo, verificado: ya figura publicado. Próximo: t4-11-meses-en-rojo 13:00 (fuera de la ventana de 65 min)
@@ -113,8 +117,4 @@
 ### 2026-12-04 15:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-02-por-que-ganaste a las 16:00 (cae a 40 min; la corrida lo espera y lo publica a su hora; no se repitió el disparo)
-
-### 2026-12-04 14:20 ART
-- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (todo lo vencido ya publicado; el próximo, t6-02-por-que-ganaste, sale a las 16:00, a más de 65 min; no se disparó)
 

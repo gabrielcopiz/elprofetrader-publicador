@@ -1,3 +1,7 @@
+### 2026-12-06 11:20 ART
+- Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads faltaba y se disparó: t6-07-como-llegaste (11:00) estaba atrasado; un disparo, verificado: ya figura publicado. Próximo: t4-11-meses-en-rojo 13:00 (fuera de la ventana de 65 min)
+
 ### 2026-12-06 10:20 ART
 - Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / disparado para t4-10-maximo-por-dia a las 10:30 (sale en 10 min); t6-07-como-llegaste (11:00) queda en la ventana de 65 min, lo cubre este disparo o el control de las 11:20
@@ -113,8 +117,4 @@
 ### 2026-12-04 14:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (todo lo vencido ya publicado; el próximo, t6-02-por-que-ganaste, sale a las 16:00, a más de 65 min; no se disparó)
-
-### 2026-12-04 13:20 ART
-- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t4-05-arreglar-la-semana ya publicado; el próximo, t6-02-por-que-ganaste, sale a las 16:00, a más de 65 min; no se disparó)
 

@@ -1,3 +1,7 @@
+### 2026-12-06 14:20 ART
+- Instagram revisado / OK (el reel s5-tres-ordenes está publicado; el carrusel s4-06-domingo sale desde las 19:00, todavía no corresponde). Pausa vencida, sin piezas frenadas
+- Threads revisado / OK (nada atrasado ni en los próximos 65 min; próximo t4-12 a las 20:00; t6-08 sigue retenido)
+
 ### 2026-12-06 13:20 ART
 - Instagram faltaba (reel s5-tres-ordenes, desde 12:30) y se disparó 1 vez; quedó publicado (registro e874d3d). Pausa vencida, sin piezas frenadas
 - Threads revisado / OK (nada atrasado ni en los próximos 65 min; el próximo es t6-09 a las 22:00, el de 16:00 está retenido)
@@ -111,10 +115,6 @@
 - Threads revisado / OK (nada atrasado; el próximo, t4-06-dos-numeros, sale a las 20:30, a más de 65 min; no se disparó)
 
 ### 2026-12-04 17:20 ART
-- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-02-por-que-ganaste ya publicado; el próximo, t4-06-dos-numeros, sale a las 20:30, a más de 65 min; no se disparó)
-
-### 2026-12-04 16:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-02-por-que-ganaste ya publicado; el próximo, t4-06-dos-numeros, sale a las 20:30, a más de 65 min; no se disparó)
 

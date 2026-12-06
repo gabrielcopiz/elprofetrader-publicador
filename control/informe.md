@@ -1,3 +1,7 @@
+### 2026-12-06 20:20 ART
+- Instagram revisado / OK (nada vencido pendiente; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado ni en los próximos 65 min; t4-12 de las 20:00 ya figura publicado; t6-08 sigue retenido)
+
 ### 2026-12-06 19:20 ART
 - Instagram faltaba y se disparó (s4-06-domingo, pasadas las 19:00); a las 19:26 ya figura publicado. Pausa vencida, sin piezas frenadas
 - Threads disparado para t4-12-abre-el-domingo a las 20:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
@@ -113,8 +117,4 @@
 ### 2026-12-04 23:20 ART
 - Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-07-barras-de-contratos, sale mañana 10:30, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-04 22:20 ART
-- Instagram revisado / OK (nada atrasado de hoy ni de ayer; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-03-ruletero-o-cuaderno ya publicado; nada atrasado ni en los próximos 65 min; no se disparó)
 

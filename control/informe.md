@@ -1,3 +1,7 @@
+### 2026-12-05 21:20 ART
+- Instagram revisado / OK (nada de hoy ni de ayer sin publicar; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t6-06-que-te-dijeron a las 22:00 (a 40 min, dentro de los 65); un disparo, la corrida espera y publica a la hora exacta; sleep bloqueado, se verifica en la próxima corrida
+
 ### 2026-12-05 20:20 ART
 - Instagram revisado / OK (s4-05-sabado y p1 ya publicados; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-09-dejar-o-cansado publicado a las 20:00; nada atrasado; el próximo, t6-06-que-te-dijeron, sale 22:00, a 100 min, fuera de la ventana de 65; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-04 08:20 ART
 - Instagram revisado / OK (nada atrasado; el reel p6-recuperar-una-perdida del 04/12 sale desde las 12:30; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-04-dato-de-empleo a las 09:00 (cae a 40 min; la corrida lo espera y lo publica a su hora; no se repitió el disparo)
-
-### 2026-12-03 23:20 ART
-- Instagram revisado / OK (nada atrasado; lo próximo es p6-recuperar-una-perdida del 04/12; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo sale mañana 04/12 a las 09:00, fuera de la ventana de 65 min; no se disparó)
 

@@ -1,3 +1,7 @@
+### 2026-12-07 14:20 ART
+- Instagram revisado / OK (reel p4-pov-ganaste-3-seguidas ya publicado; carrusel s4-07-lunes aún no toca, desde 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo t6-11 a las 16:00, a más de 65 min, no dispara; t6-08 sigue retenido)
+
 ### 2026-12-07 13:20 ART
 - Instagram faltaba y se disparó (reel p4-pov-ganaste-3-seguidas, desde 12:30); tras 4 min ya figura en publicado.json, OK. s4-07-lunes (carrusel) aún no toca (19:00). Pausa vencida, sin piezas frenadas
 - Threads revisado / OK (t4-14 de las 13:00 ya publicado; próximo t6-11 a las 16:00, a más de 65 min, no dispara; t6-08 sigue retenido)
@@ -113,8 +117,4 @@
 ### 2026-12-05 17:20 ART
 - Instagram revisado / OK (reel p1 ya publicado; s4-05-sabado es carrusel y corresponde desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-05-comisiones ya publicado a las 16:00; nada atrasado; el próximo, t4-09-dejar-o-cansado, sale hoy 20:00, a 160 min, fuera de la ventana de 65; no se disparó)
-
-### 2026-12-05 16:20 ART
-- Instagram revisado / OK (reel p1 ya publicado; s4-05-sabado es carrusel y corresponde desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-05-comisiones ya publicado a las 16:00; nada atrasado; el próximo, t4-09-dejar-o-cansado, sale hoy 20:00, a 220 min, fuera de la ventana de 65; no se disparó)
 

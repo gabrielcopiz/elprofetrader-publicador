@@ -1,3 +1,7 @@
+### 2026-12-07 18:20 ART
+- Instagram revisado / OK (nada vencido pendiente; carrusel s4-07-lunes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo t4-15-estafa-o-negocio a las 20:30, a más de 65 min, no dispara; t6-08 sigue retenido)
+
 ### 2026-12-07 17:20 ART
 - Instagram revisado / OK (nada vencido pendiente; carrusel s4-07-lunes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo t4-15-estafa-o-negocio a las 20:30, a más de 65 min, no dispara; t6-08 sigue retenido)
@@ -113,8 +117,4 @@
 ### 2026-12-05 20:20 ART
 - Instagram revisado / OK (s4-05-sabado y p1 ya publicados; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-09-dejar-o-cansado publicado a las 20:00; nada atrasado; el próximo, t6-06-que-te-dijeron, sale 22:00, a 100 min, fuera de la ventana de 65; no se disparó)
-
-### 2026-12-05 19:20 ART
-- Instagram faltaba y se disparó: carrusel s4-05-sabado (desde 19:00) sin publicar; pausa vencida, sin piezas frenadas; un disparo (sleep bloqueado, no se pudo reverificar a los 4 min; se revisa en la próxima corrida)
-- Threads disparado para t4-09-dejar-o-cansado a las 20:00 (a 40 min, dentro de los 65); un disparo, la corrida espera y publica a la hora exacta; se verifica en la próxima corrida
 

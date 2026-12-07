@@ -35,6 +35,7 @@
   {"fecha": "2026-12-07", "carpeta": "semana4", "id": "s4-07-lunes", "laminas": 7, "audio_id": "158209132866603"},
   {"fecha": "2026-12-07", "carpeta": "reels", "id": "p4-pov-ganaste-3-seguidas", "tipo": "reel", "portada": true, "audio_id": "733302309674523"},
   {"fecha": "2026-12-07", "carpeta": "reels", "id": "t05-trade-07dic", "tipo": "reel", "portada": true, "audio_id": "1822151564904328"},
+  {"fecha": "2026-12-07", "carpeta": "reels", "id": "t05b-trade-07dic", "tipo": "reel", "portada": true, "audio_id": "1798333247865985"},
   {"fecha": "2026-12-08", "carpeta": "semana3", "id": "s3-2-martes", "laminas": 7, "audio_id": "1744948239772680"},
   {"fecha": "2026-12-08", "carpeta": "reels", "id": "s6-fondeo-o-plata-propia", "tipo": "reel", "portada": true, "audio_id": "1804932633795858"},
   {"fecha": "2026-12-09", "carpeta": "semana3", "id": "s3-3-miercoles", "laminas": 7, "audio_id": "4489870934582584"},

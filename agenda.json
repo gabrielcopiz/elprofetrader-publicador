@@ -38,7 +38,7 @@
   {"fecha": "2026-12-07", "carpeta": "reels", "id": "t05b-trade-07dic", "tipo": "reel", "portada": true, "audio_id": "1798333247865985"},
   {"fecha": "2026-12-07", "carpeta": "reels", "id": "t05c-trade-07dic", "tipo": "reel", "portada": true},
   {"fecha": "2026-12-08", "carpeta": "semana3", "id": "s3-2-martes", "laminas": 7, "audio_id": "1744948239772680"},
-  {"fecha": "2026-12-08", "carpeta": "reels", "id": "s6-fondeo-o-plata-propia", "tipo": "reel", "portada": true, "audio_id": "1804932633795858"},
+  {"fecha": "2026-12-08", "carpeta": "reels", "id": "s6m-fondeo-o-plata-propia", "tipo": "reel", "portada": true},
   {"fecha": "2026-12-09", "carpeta": "semana3", "id": "s3-3-miercoles", "laminas": 7, "audio_id": "4489870934582584"},
   {"fecha": "2026-12-09", "carpeta": "reels", "id": "s2-reserva-federal-16-y-1630", "tipo": "reel", "portada": true, "audio_id": "833018958171774"},
   {"fecha": "2026-12-10", "carpeta": "semana3", "id": "s3-4-jueves", "laminas": 7, "audio_id": "920231970522157"},

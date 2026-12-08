@@ -1,0 +1,20 @@
+Trade real con 3 salidas parciales. Y en el medio, el precio volvió hasta quedar a 1 punto de mi stop en break-even.
+
+Trade real de futuros, grabado en vivo: venta de 5 contratos micro del S&P 500 (MES) a 7.231, a las 15:17 (hora Argentina). Mi análisis dio venta.
+
+• Stop loss en 7.242,25: 11,25 puntos, 281,25 dólares de riesgo total
+• Plan de salida en parciales: 2 contratos en el objetivo de la estrategia (el de mayor probabilidad) y 3 en zona de bonus, buscando un poco más de ganancia
+• El precio fue en contra hasta 7,5 puntos (−187,50 dólares flotantes). No toqué el stop ni la posición
+• Parcial 1: 2 contratos en 7.220,75 (+102,50). Después, como dice mi plan, bajé el stop a break-even (7.230,75)
+• Parcial 2: 1 contrato en 7.216 (+75), en zona de bonus
+• Con 2 contratos abiertos, el precio se dio vuelta y volvió hasta quedar a 1 punto del stop en break-even. No me sacó
+• El precio volvió a caer y, cuando entró otra vez en zona, pasé a trailing stop: 7.221,50 y después 7.218
+• Parcial 3: el trailing stop me sacó de los 2 últimos en 7.218 (+130)
+
+Resultado: +307,50 dólares. Casi 70 minutos dentro del trade. La cifra es lo de menos: lo que se ve en el video es la gestión de la posición, parcial por parcial.
+
+Si querés ver trading real, grabado en vivo y sin humo, seguí a @elprofetrader. Subo cada operativa que grabo.
+
+Mi diario, no una recomendación.
+
+#trading #futuros #tradingenvivo #gestionderiesgo #diariodetrading

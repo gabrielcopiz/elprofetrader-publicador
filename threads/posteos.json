@@ -1617,6 +1617,17 @@
       ],
       "fuente": "El fundador en el chat, 03/12: 'hoy día sin operar'. Mismo texto que arma el robot para un día sin operar (diario_threads.py), sin motivo porque no lo dio.",
       "por_que_trae_gente": "Prueba diaria y transparente, también los días sin trade + pregunta de cierre."
+    },
+    {
+      "id": "op-2026-12-07",
+      "fecha": "2026-12-07",
+      "hora": "19:00",
+      "tema": "Trading",
+      "partes": [
+        "Mi operativa de hoy, 7/12. Con el resultado que sea.\n\nmicro S&P 500 (MES) en corto.\nResultado: +1,1R · +USD 303 netos de comisión.\nAntes de entrar: calmo.\nSeguí el plan: sí.\n\nMi diario, no una recomendación.\n\n¿Vos cómo cerraste el día?"
+      ],
+      "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
+      "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
     }
   ]
 }

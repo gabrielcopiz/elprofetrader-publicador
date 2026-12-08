@@ -1,3 +1,7 @@
+### 2026-12-08 18:20 ART
+- Instagram revisado / falta t07c-vacas-08dic (reel de hoy, ya agregado a la agenda), pero ya hay una corrida de Instagram EN CURSO desde las 18:11 (disparo de la sesión principal, más de 15 min); no se disparó otra para no duplicar. Pausa vencida, sin piezas frenadas. ATENCIÓN: si la corrida no termina o t07c no aparece en publicado.json, revisarla; la próxima revisión (19:20) lo vuelve a controlar.
+- Threads revisado / OK (nada atrasado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
+
 ### 2026-12-08 17:20 ART
 - Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
@@ -111,10 +115,6 @@
 - Threads disparado para t4-12-abre-el-domingo a las 20:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
 
 ### 2026-12-06 18:20 ART
-- Instagram revisado / OK (nada vencido: el carrusel s4-06-domingo sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado ni en los próximos 65 min; próximo t4-12 a las 20:00; t6-08 sigue retenido)
-
-### 2026-12-06 17:20 ART
 - Instagram revisado / OK (nada vencido: el carrusel s4-06-domingo sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado ni en los próximos 65 min; próximo t4-12 a las 20:00; t6-08 sigue retenido)
 

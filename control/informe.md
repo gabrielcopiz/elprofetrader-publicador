@@ -1,3 +1,7 @@
+### 2026-12-07 23:20 ART
+- Instagram revisado / OK (nada vencido pendiente; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo t4-16-feriado-aca 08/12 09:00, a más de 65 min, no dispara; t6-08 sigue retenido)
+
 ### 2026-12-07 22:20 ART
 - Instagram revisado / OK (nada vencido pendiente; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads faltaban t4-15-estafa-o-negocio (20:30) y t6-12-algo-claro (22:00); se disparó 2 veces (una por pieza); ambos ya figuran publicados (22:21 y 22:25). Próximo t4-16-feriado-aca 09:00; t6-08 sigue retenido
@@ -113,8 +117,4 @@
 ### 2026-12-05 23:20 ART
 - Instagram revisado / OK (nada de hoy ni de ayer sin publicar; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; el próximo, t4-10-maximo-por-dia, sale 06/12 10:30, fuera de la ventana de 65 min; no se disparó)
-
-### 2026-12-05 22:20 ART
-- Instagram revisado / OK (nada de hoy ni de ayer sin publicar; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-06-que-te-dijeron publicado; nada atrasado; el próximo, t4-10-maximo-por-dia, sale 06/12 10:30, fuera de la ventana de 65 min; no se disparó)
 

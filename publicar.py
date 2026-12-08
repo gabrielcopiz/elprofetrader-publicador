@@ -222,7 +222,7 @@ def reel_de_laminas(item):
 def armar(item):
     if item.get("tipo") == "reel":
         return armar_reel(item)
-    if item.get("audio_id"):
+    if item.get("audio_id") or item.get("musica_propia"):  # 08/12: música mezclada y medida adentro del archivo (sin audio de la API)
         return reel_de_laminas(item)
     hijos = []
     for i in range(1, item["laminas"] + 1):

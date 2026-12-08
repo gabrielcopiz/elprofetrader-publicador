@@ -1,3 +1,7 @@
+### 2026-12-08 10:20 ART
+- Instagram revisado / OK (nada vencido pendiente; hoy s6m-fondeo-o-plata-propia desde 12:30 y s3-2-martes desde 19:00 aún no tocan; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t6-13-desde-donde a las 11:00 (la corrida espera y lo publica a su hora exacta); nada atrasado; siguientes t4-17 13:00 y t6-14 16:00; t6-08 sigue retenido
+
 ### 2026-12-08 09:20 ART
 - Instagram revisado / OK (nada vencido pendiente; hoy s6m-fondeo-o-plata-propia desde 12:30 y s3-2-martes desde 19:00 aún no tocan; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t4-16-feriado-aca de las 09:00 ya publicado; próximo t6-13-desde-donde 11:00, a más de 65 min, no dispara; t6-08 sigue retenido)
@@ -113,8 +117,4 @@
 ### 2026-12-06 10:20 ART
 - Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / disparado para t4-10-maximo-por-dia a las 10:30 (sale en 10 min); t6-07-como-llegaste (11:00) queda en la ventana de 65 min, lo cubre este disparo o el control de las 11:20
-
-### 2026-12-06 09:20 ART
-- Instagram revisado / OK (nada vencido: reel desde 12:30 y carrusel desde 19:00 de hoy; ayer todo publicado; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; el próximo, t4-10-maximo-por-dia, sale 06/12 10:30, a 70 min, fuera de la ventana de 65; no se disparó)
 

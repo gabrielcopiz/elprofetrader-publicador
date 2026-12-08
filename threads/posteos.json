@@ -1628,6 +1628,17 @@
       ],
       "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
       "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
+    },
+    {
+      "id": "op-2026-12-08",
+      "fecha": "2026-12-08",
+      "hora": "19:00",
+      "tema": "Trading",
+      "partes": [
+        "Mi operativa de hoy, 8/12. Con el resultado que sea.\n\nS&P 500 (ES) en corto.\nResultado: +1,3R · +USD 321 netos de comisión.\nAntes de entrar: neutral.\nSeguí el plan: sí.\n\nMi diario, no una recomendación.\n\n¿Vos cómo cerraste el día?"
+      ],
+      "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
+      "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
     }
   ]
 }

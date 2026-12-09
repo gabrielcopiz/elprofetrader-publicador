@@ -344,6 +344,20 @@
   "musica_propia": true
  },
  {
+  "fecha": "2026-12-09",
+  "carpeta": "reels",
+  "id": "t09-trade-09dic",
+  "tipo": "reel",
+  "portada": true
+ },
+ {
+  "fecha": "2026-12-09",
+  "carpeta": "reels",
+  "id": "t10-lucid-reglas",
+  "tipo": "reel",
+  "portada": true
+ },
+ {
   "fecha": "2026-12-10",
   "carpeta": "semana3",
   "id": "s3-4-jueves",

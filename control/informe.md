@@ -1,3 +1,7 @@
+### 2026-12-08 21:20 ART
+- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t6-15-coleccionista-o-contador a las 22:00 (faltan 40 min, dentro de los 65); un solo disparo. t4-18-simulador ya publicado
+
 ### 2026-12-08 20:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-18-simulador a las 20:30 (1 disparo; a las 20:25 todavía no figuraba publicado porque la corrida espera la hora exacta; t6-15-coleccionista-o-contador sale a las 22:00, lo cubre el control de las 21:20)
@@ -113,8 +117,4 @@
 ### 2026-12-06 21:20 ART
 - Instagram revisado / OK (nada vencido pendiente; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-09-sonador-o-peor-caso a las 22:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
-
-### 2026-12-06 20:20 ART
-- Instagram revisado / OK (nada vencido pendiente; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado ni en los próximos 65 min; t4-12 de las 20:00 ya figura publicado; t6-08 sigue retenido)
 

@@ -1,3 +1,7 @@
+### 2026-12-08 23:20 ART
+- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo posteo t4-19-dos-horarios mañana 09:00, fuera de los 65 min; no se disparó)
+
 ### 2026-12-08 22:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-15-coleccionista-o-contador publicado a las 22:00; nada atrasado; próximo posteo t4-19-dos-horarios mañana 09:00, fuera de los 65 min; no se disparó)

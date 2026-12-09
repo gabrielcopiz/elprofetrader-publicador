@@ -1,3 +1,7 @@
+### 2026-12-09 15:21 ART
+- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads disparado para t6-17-musica-o-silencio a las 16:00 (faltan 39 min, dentro de los 65); un solo disparo. Nada atrasado
+
 ### 2026-12-09 14:21 ART
 - Instagram revisado / OK (nada vencido sin publicar; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (todo lo vencido está publicado; próximo posteo t6-17-musica-o-silencio a las 16:00, faltan más de 65 min; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-07 15:20 ART
 - Instagram revisado / OK (nada vencido pendiente; reel p4-pov-ganaste-3-seguidas ya publicado; carrusel s4-07-lunes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-11-miro-o-no-miro a las 16:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
-
-### 2026-12-07 14:20 ART
-- Instagram revisado / OK (reel p4-pov-ganaste-3-seguidas ya publicado; carrusel s4-07-lunes aún no toca, desde 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo t6-11 a las 16:00, a más de 65 min, no dispara; t6-08 sigue retenido)
 

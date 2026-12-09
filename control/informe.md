@@ -1,3 +1,7 @@
+### 2026-12-09 17:21 ART
+- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, fuera de los 65 min; no se disparó)
+
 ### 2026-12-09 16:21 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, fuera de los 65 min; no se disparó)
@@ -111,10 +115,6 @@
 - Threads revisado / OK (nada atrasado; próximo t4-15-estafa-o-negocio a las 20:30, a más de 65 min, no dispara; t6-08 sigue retenido)
 
 ### 2026-12-07 18:20 ART
-- Instagram revisado / OK (nada vencido pendiente; carrusel s4-07-lunes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo t4-15-estafa-o-negocio a las 20:30, a más de 65 min, no dispara; t6-08 sigue retenido)
-
-### 2026-12-07 17:20 ART
 - Instagram revisado / OK (nada vencido pendiente; carrusel s4-07-lunes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo t4-15-estafa-o-negocio a las 20:30, a más de 65 min, no dispara; t6-08 sigue retenido)
 

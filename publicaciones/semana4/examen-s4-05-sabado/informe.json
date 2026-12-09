@@ -1,0 +1,111 @@
+{
+ "video": "C:\\Users\\gabri\\OneDrive\\Escritorio\\Claudito\\el-profe-trader\\publicador\\publicaciones\\semana4\\s4-05-sabado.mp4",
+ "duracion": 37.1,
+ "tam": [
+  1080,
+  1920
+ ],
+ "fps": 30.0,
+ "cortes": [
+  3.73,
+  15.83,
+  31.8
+ ],
+ "silencios": [
+  [
+   0.0,
+   37.1
+  ]
+ ],
+ "congelados": [
+  [
+   0.0,
+   0.566667
+  ],
+  [
+   0.566667,
+   1.133333
+  ],
+  [
+   1.133333,
+   3.733333
+  ],
+  [
+   4.266667,
+   4.833333
+  ],
+  [
+   4.833333,
+   8.266667
+  ],
+  [
+   8.833333,
+   12.1
+  ],
+  [
+   12.1,
+   15.833333
+  ],
+  [
+   16.366667,
+   16.933333
+  ],
+  [
+   16.933333,
+   19.566667
+  ],
+  [
+   20.133333,
+   20.7
+  ],
+  [
+   20.7,
+   21.766667
+  ],
+  [
+   21.766667,
+   25.466667
+  ],
+  [
+   26.033333,
+   26.6
+  ],
+  [
+   26.6,
+   27.1
+  ],
+  [
+   27.1,
+   27.666667
+  ],
+  [
+   27.666667,
+   31.766667
+  ]
+ ],
+ "volumen": {
+  "lufs": null,
+  "pico": null
+ },
+ "palabras": [],
+ "avisos": [
+  "Silencio de 37.10 s entre 0.00 y 37.10",
+  "Imagen congelada 0.57 s entre 0.00 y 0.57",
+  "Imagen congelada 0.57 s entre 0.57 y 1.13",
+  "Imagen congelada 2.60 s entre 1.13 y 3.73",
+  "Imagen congelada 0.57 s entre 4.27 y 4.83",
+  "Imagen congelada 3.43 s entre 4.83 y 8.27",
+  "Imagen congelada 3.27 s entre 8.83 y 12.10",
+  "Imagen congelada 3.73 s entre 12.10 y 15.83",
+  "Imagen congelada 0.57 s entre 16.37 y 16.93",
+  "Imagen congelada 2.63 s entre 16.93 y 19.57",
+  "Imagen congelada 0.57 s entre 20.13 y 20.70",
+  "Imagen congelada 1.07 s entre 20.70 y 21.77",
+  "Imagen congelada 3.70 s entre 21.77 y 25.47",
+  "Imagen congelada 0.57 s entre 26.03 y 26.60",
+  "Imagen congelada 0.50 s entre 26.60 y 27.10",
+  "Imagen congelada 0.57 s entre 27.10 y 27.67",
+  "Imagen congelada 4.10 s entre 27.67 y 31.77",
+  "Video mudo (sin sonido propio): el volumen no se mide"
+ ]
+}

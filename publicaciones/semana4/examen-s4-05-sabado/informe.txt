@@ -1,0 +1,23 @@
+VIDEO s4-05-sabado.mp4: 37.10 s, 1080x1920, 30 cuadros/s, volumen None LUFS pico None dBTP
+CORTES (s): 3.73, 15.83, 31.80
+LO QUE SE OYE: 
+AVISOS AUTOMÁTICOS:
+  - Silencio de 37.10 s entre 0.00 y 37.10
+  - Imagen congelada 0.57 s entre 0.00 y 0.57
+  - Imagen congelada 0.57 s entre 0.57 y 1.13
+  - Imagen congelada 2.60 s entre 1.13 y 3.73
+  - Imagen congelada 0.57 s entre 4.27 y 4.83
+  - Imagen congelada 3.43 s entre 4.83 y 8.27
+  - Imagen congelada 3.27 s entre 8.83 y 12.10
+  - Imagen congelada 3.73 s entre 12.10 y 15.83
+  - Imagen congelada 0.57 s entre 16.37 y 16.93
+  - Imagen congelada 2.63 s entre 16.93 y 19.57
+  - Imagen congelada 0.57 s entre 20.13 y 20.70
+  - Imagen congelada 1.07 s entre 20.70 y 21.77
+  - Imagen congelada 3.70 s entre 21.77 y 25.47
+  - Imagen congelada 0.57 s entre 26.03 y 26.60
+  - Imagen congelada 0.50 s entre 26.60 y 27.10
+  - Imagen congelada 0.57 s entre 27.10 y 27.67
+  - Imagen congelada 4.10 s entre 27.67 y 31.77
+  - Video mudo (sin sonido propio): el volumen no se mide
+Láminas en C:\Users\gabri\OneDrive\Escritorio\Claudito\el-profe-trader\publicador\publicaciones\semana4\examen-s4-05-sabado

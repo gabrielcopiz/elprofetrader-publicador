@@ -1,0 +1,16 @@
+Cierre de semana. No me digas cuánta plata hiciste.
+
+Decime dos números:
+trades que hiciste / trades en los que el stop quedó donde lo habías puesto antes de entrar.
+
+Ejemplo: 6/5.
+
+Si los dos números son iguales, hiciste bien tu trabajo, haya terminado en verde o en rojo.
+
+Y si no entraste en toda la semana porque no apareció tu setup, poné 0/0. También cuenta.
+
+¿Cuál es el tuyo? Comentalo.
+
+Educativo, no es una recomendación.
+
+#trading #futuros #gestionderiesgo #diariodetrading #tradingargentina

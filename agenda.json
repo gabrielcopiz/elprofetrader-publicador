@@ -348,7 +348,7 @@
   "carpeta": "semana3",
   "id": "s3-4-jueves",
   "laminas": 7,
-  "audio_id": "920231970522157"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-10",
@@ -356,8 +356,8 @@
   "id": "v03-despues-de-un-stop",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "1540755600953104",
-  "voz": true
+  "voz": true,
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-11",
@@ -365,21 +365,21 @@
   "id": "s3-perdida-maxima-que-te-sigue",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "1154971944635968"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-12",
   "carpeta": "semana4",
   "id": "s4-12-sabado",
   "laminas": 7,
-  "audio_id": "1398708005534148"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-13",
   "carpeta": "semana4",
   "id": "s4-13-domingo",
   "laminas": 7,
-  "audio_id": "1077097074495038"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-13",
@@ -387,28 +387,28 @@
   "id": "s4-sumar-en-contra",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "826408910354463"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-14",
   "carpeta": "semana4",
   "id": "s4-14-lunes",
   "laminas": 7,
-  "audio_id": "1211414204067053"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-15",
   "carpeta": "semana4",
   "id": "s4-15-martes",
   "laminas": 7,
-  "audio_id": "1224866571907397"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-16",
   "carpeta": "semana4",
   "id": "s4-16-miercoles",
   "laminas": 7,
-  "audio_id": "976299230340697"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-16",
@@ -416,36 +416,36 @@
   "id": "v02-semana-real",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "1197857668796525",
-  "voz": true
+  "voz": true,
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-17",
   "carpeta": "semana4",
   "id": "s4-17-jueves",
   "laminas": 7,
-  "audio_id": "1379743266787702"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-19",
   "carpeta": "semana4",
   "id": "s4-19-sabado",
   "laminas": 7,
-  "audio_id": "629119735557080"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-20",
   "carpeta": "semana4",
   "id": "s4-20-domingo",
   "laminas": 7,
-  "audio_id": "1410773440090812"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-21",
   "carpeta": "semana5",
   "id": "s5-21-lunes",
   "laminas": 7,
-  "audio_id": "9513789255356881"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-21",
@@ -453,14 +453,14 @@
   "id": "s7-el-miedo-son-tres",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "2697378737086947"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-22",
   "carpeta": "semana5",
   "id": "s5-22-martes",
   "laminas": 7,
-  "audio_id": "1140588937751449"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-22",
@@ -468,22 +468,22 @@
   "id": "v04-dias-sin-operar",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "851994093765293",
-  "voz": true
+  "voz": true,
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-23",
   "carpeta": "semana5",
   "id": "s5-23-miercoles",
   "laminas": 7,
-  "audio_id": "544713431841568"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-24",
   "carpeta": "semana5",
   "id": "s5-24-jueves",
   "laminas": 7,
-  "audio_id": "423124700418880"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-24",
@@ -491,28 +491,28 @@
   "id": "s9-sp500-son-500",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "1130170101763535"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-26",
   "carpeta": "semana5",
   "id": "s5-26-sabado",
   "laminas": 7,
-  "audio_id": "2263439694405407"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-27",
   "carpeta": "semana5",
   "id": "s5-27-domingo",
   "laminas": 7,
-  "audio_id": "912937830269606"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-28",
   "carpeta": "semana5",
   "id": "s5-28-lunes",
   "laminas": 7,
-  "audio_id": "722014056738966"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-28",
@@ -520,28 +520,28 @@
   "id": "v05-dos-trades-en-cero",
   "tipo": "reel",
   "portada": true,
-  "audio_id": "757194759044283",
-  "voz": true
+  "voz": true,
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-29",
   "carpeta": "semana5",
   "id": "s5-29-martes",
   "laminas": 4,
-  "audio_id": "1066045312481746"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-30",
   "carpeta": "semana5",
   "id": "s5-30-miercoles",
   "laminas": 7,
-  "audio_id": "322514430236001"
+  "musica_propia": true
  },
  {
   "fecha": "2026-12-31",
   "carpeta": "semana5",
   "id": "s5-31-jueves",
   "laminas": 6,
-  "audio_id": "2080098105706052"
+  "musica_propia": true
  }
 ]

@@ -1,3 +1,7 @@
+### 2026-12-09 11:20 ART
+- Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (t6-16-saber-aburrirse publicado a las 11:00; nada atrasado; próximo t4-20-volver-al-mismo-lugar a las 13:00, a 100 min, fuera de los 65; no se disparó)
+
 ### 2026-12-09 10:20 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-16-saber-aburrirse a las 11:00 (faltan 40 min, dentro de los 65); un solo disparo. Nada atrasado
@@ -113,8 +117,4 @@
 ### 2026-12-07 11:20 ART
 - Instagram revisado / OK (nada vencido pendiente; reel p4-pov-ganaste-3-seguidas desde 12:30 y carrusel s4-07-lunes desde 19:00 aún no tocan; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-10 de las 11:00 ya figura publicado; próximo t4-14 a las 13:00, a más de 65 min, no dispara; t6-08 sigue retenido)
-
-### 2026-12-07 10:20 ART
-- Instagram revisado / OK (s4-07-lunes y el reel p4-pov-ganaste-3-seguidas aún no tocan: reel desde 12:30, carrusel desde 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t6-10-mejor-o-peor a las 11:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
 

@@ -1,3 +1,7 @@
+### 2026-12-09 13:21 ART
+- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy desde las 19:00, todavía no corresponde; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (todo lo vencido está publicado; próximo posteo t6-17-musica-o-silencio a las 16:00, faltan más de 65 min; no se disparó)
+
 ### 2026-12-09 12:20 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-20-volver-al-mismo-lugar a las 13:00 (faltan 39 min, dentro de los 65); un solo disparo. Nada atrasado
@@ -113,8 +117,4 @@
 ### 2026-12-07 13:20 ART
 - Instagram faltaba y se disparó (reel p4-pov-ganaste-3-seguidas, desde 12:30); tras 4 min ya figura en publicado.json, OK. s4-07-lunes (carrusel) aún no toca (19:00). Pausa vencida, sin piezas frenadas
 - Threads revisado / OK (t4-14 de las 13:00 ya publicado; próximo t6-11 a las 16:00, a más de 65 min, no dispara; t6-08 sigue retenido)
-
-### 2026-12-07 12:20 ART
-- Instagram revisado / OK (nada vencido pendiente; reel p4-pov-ganaste-3-seguidas desde 12:30 y carrusel s4-07-lunes desde 19:00 aún no tocan; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t4-14-el-piso-sube a las 13:00 (la corrida espera y lo publica a su hora exacta); t6-08 sigue retenido
 

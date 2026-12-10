@@ -1,3 +1,7 @@
+### 2026-12-10 13:21 ART
+- Instagram revisado / OK (reel v03-despues-de-un-stop ya publicado; s3-4-jueves es carrusel y recién toca a las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo posteo t6-20-la-estrategia-de-otro a las 16:00, faltan ~159 min, fuera de los 65; no se disparó)
+
 ### 2026-12-10 10:22 ART
 - Instagram revisado / OK (todo lo vencido de hoy y ayer figura en publicado.json; s3-4-jueves y v03-despues-de-un-stop aún no tocan: reel desde 12:30, carrusel desde 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-19-el-humor a las 11:00 (faltaban 38 min; nada atrasado; un solo disparo)
@@ -113,8 +117,4 @@
 ### 2026-12-08 14:20 ART
 - Instagram revisado / OK (nada vencido pendiente; hoy s3-2-martes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; siguiente t6-14-album-de-fotos a las 16:00, fuera de los 65 min; no se disparó)
-
-### 2026-12-08 13:20 ART
-- Instagram revisado / OK (nada vencido pendiente; hoy s3-2-martes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t4-17 ya publicado a las 13:00; nada atrasado; siguiente t6-14 a las 16:00, fuera de los 65 min; no se disparó)
 

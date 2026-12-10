@@ -1650,6 +1650,17 @@
       ],
       "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
       "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
+    },
+    {
+      "id": "op-2026-12-10",
+      "fecha": "2026-12-10",
+      "hora": "19:00",
+      "tema": "Trading",
+      "partes": [
+        "Mi operativa de hoy, 10/12. Con el resultado que sea.\n\nmicro S&P 500 (MES) en largo.\nResultado: +1,4R · +USD 264 netos de comisión.\nAntes de entrar: calmo.\nSeguí el plan: sí.\n\nMi diario, no una recomendación.\n\n¿Vos cómo cerraste el día?"
+      ],
+      "fuente": "Diario de Futuros (trades reales del día, leídos por el robot)",
+      "por_que_trae_gente": "Prueba diaria y transparente (resultado real, también los días malos o sin trade) + pregunta de cierre."
     }
   ]
 }

@@ -1,3 +1,7 @@
+### 2026-12-11 00:16 ART
+- Instagram revisado / OK (nada vencido pendiente; s3-perdida-maxima-que-te-sigue es reel de hoy y recién toca desde las 12:30; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads revisado / OK (nada atrasado; próximo posteo t5-04-que-es-esh7 a las 09:00, faltan ~524 min, fuera de los 65; no se disparó)
+
 ### 2026-12-10 13:21 ART
 - Instagram revisado / OK (reel v03-despues-de-un-stop ya publicado; s3-4-jueves es carrusel y recién toca a las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t6-20-la-estrategia-de-otro a las 16:00, faltan ~159 min, fuera de los 65; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-08 15:20 ART
 - Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / disparado para t6-14-album-de-fotos a las 16:00 (faltan 40 min, dentro de los 65); un solo disparo
-
-### 2026-12-08 14:20 ART
-- Instagram revisado / OK (nada vencido pendiente; hoy s3-2-martes desde 19:00 aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; siguiente t6-14-album-de-fotos a las 16:00, fuera de los 65 min; no se disparó)
 

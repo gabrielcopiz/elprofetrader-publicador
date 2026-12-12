@@ -41,6 +41,9 @@ on:
       armar_prueba:
         description: "Solo prueba: arma en Instagram la pieza con este id SIN publicarla (ej. para probar la música)"
         required: false
+      publicar_ya:
+        description: "Publica YA lo pendiente de hoy de este tipo (reel o carrusel), sin esperar el horario (pedido del fundador 12/12)"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -104,7 +107,7 @@ jobs:
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
           pip install -q pillow numpy
-          python publicar.py --auto
+          if [ -n "${{ inputs.publicar_ya }}" ]; then python publicar.py --tipo "${{ inputs.publicar_ya }}"; else python publicar.py --auto; fi
       - name: Registrar lo publicado (y la pausa / piezas frenadas)
         if: ${{ always() && inputs.planilla_prueba == '' && inputs.revisar_videos == '' && inputs.armar_prueba == '' }}
         run: |

@@ -1,3 +1,6 @@
+### 12/12 05:11 ART (robot de Instagram)
+- FRENADA la pieza planilla-2026-12-11: falló 2 veces con el mismo error (código 100). Error exacto: Error de Instagram en media: {"error":{"message":"Invalid parameter","code":100,"type":"OAuthException","error_subcode":2207065,"is_transient":false,"error_user_msg":"\"audio_id\" no es un parámetro válido para el tipo de contenido multimedia REELS.","error_user_title":"Parámetro no válido para el t. No se reintenta hasta que cambie el video, el texto, la portada o el sonido.
+
 ### 2026-12-12 00:16 ART
 - Instagram revisado / OK (nada vencido pendiente; s4-12-sabado es carrusel de hoy y recién toca desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads faltaba y se disparó para t5-06-grande-o-micro (11/12 20:30, no figuraba publicado); un solo disparo, ya figura en threads/publicado.json. Próximo posteo t5-07-cuantos-contratos a las 10:30, fuera de los 65 min

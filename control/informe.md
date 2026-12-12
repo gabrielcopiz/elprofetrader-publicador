@@ -1,3 +1,7 @@
+### 2026-12-12 00:16 ART
+- Instagram revisado / OK (nada vencido pendiente; s4-12-sabado es carrusel de hoy y recién toca desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
+- Threads faltaba y se disparó para t5-06-grande-o-micro (11/12 20:30, no figuraba publicado); un solo disparo, ya figura en threads/publicado.json. Próximo posteo t5-07-cuantos-contratos a las 10:30, fuera de los 65 min
+
 ### 2026-12-11 00:16 ART
 - Instagram revisado / OK (nada vencido pendiente; s3-perdida-maxima-que-te-sigue es reel de hoy y recién toca desde las 12:30; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t5-04-que-es-esh7 a las 09:00, faltan ~524 min, fuera de los 65; no se disparó)
@@ -113,8 +117,4 @@
 ### 2026-12-08 16:20 ART
 - Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; t6-14 ya publicado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
-
-### 2026-12-08 15:20 ART
-- Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / disparado para t6-14-album-de-fotos a las 16:00 (faltan 40 min, dentro de los 65); un solo disparo
 

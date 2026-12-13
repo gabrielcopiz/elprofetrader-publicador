@@ -1,3 +1,7 @@
+### 13/12 00:21 ART
+- Instagram: faltaba s4-12-sabado, se disparó y quedó publicado (OK). Pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS): ATENCIÓN, la sesión principal debe arreglarla (no se disparó).
+- Threads: OK, nada pendiente; próximo posteo t5-10-horas-de-pantalla 13/12 10:30 (fuera de los 65 min).
+
 ### 12/12 05:11 ART (robot de Instagram)
 - FRENADA la pieza planilla-2026-12-11: falló 2 veces con el mismo error (código 100). Error exacto: Error de Instagram en media: {"error":{"message":"Invalid parameter","code":100,"type":"OAuthException","error_subcode":2207065,"is_transient":false,"error_user_msg":"\"audio_id\" no es un parámetro válido para el tipo de contenido multimedia REELS.","error_user_title":"Parámetro no válido para el t. No se reintenta hasta que cambie el video, el texto, la portada o el sonido.
 
@@ -112,12 +116,4 @@
 ### 2026-12-08 18:20 ART
 - Instagram revisado / falta t07c-vacas-08dic (reel de hoy, ya agregado a la agenda), pero ya hay una corrida de Instagram EN CURSO desde las 18:11 (disparo de la sesión principal, más de 15 min); no se disparó otra para no duplicar. Pausa vencida, sin piezas frenadas. ATENCIÓN: si la corrida no termina o t07c no aparece en publicado.json, revisarla; la próxima revisión (19:20) lo vuelve a controlar.
 - Threads revisado / OK (nada atrasado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
-
-### 2026-12-08 17:20 ART
-- Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
-
-### 2026-12-08 16:20 ART
-- Instagram revisado / OK (nada vencido pendiente; s3-2-martes sale desde las 19:00, aún no toca; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; t6-14 ya publicado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
 

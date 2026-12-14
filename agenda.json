@@ -448,6 +448,14 @@
   "musica_propia": true
  },
  {
+  "fecha": "2026-12-14",
+  "carpeta": "reels",
+  "id": "t14-trade-14dic-stop-musica",
+  "tipo": "reel",
+  "portada": true,
+  "musica_propia": true
+ },
+ {
   "fecha": "2026-12-15",
   "carpeta": "semana4",
   "id": "s4-15-martes",

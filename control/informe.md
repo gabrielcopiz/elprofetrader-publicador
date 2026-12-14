@@ -1,3 +1,7 @@
+### 14/12 00:20 ART
+- Instagram: faltaba s4-13-domingo, se disparó (1 vez) y quedó publicado (OK). Sin pausa vigente. ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
+- Threads: OK, nada pendiente; próximo posteo t5-13-z-o-h 14/12 09:00 (fuera de los 65 min).
+
 ### 13/12 00:21 ART
 - Instagram: faltaba s4-12-sabado, se disparó y quedó publicado (OK). Pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS): ATENCIÓN, la sesión principal debe arreglarla (no se disparó).
 - Threads: OK, nada pendiente; próximo posteo t5-10-horas-de-pantalla 13/12 10:30 (fuera de los 65 min).
@@ -112,8 +116,4 @@
 ### 2026-12-08 19:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json, incluido t07c y s3-2-martes; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; op-2026-12-08 ya publicado; siguiente t4-18-simulador a las 20:30, a 70 min, fuera de los 65; no se disparó)
-
-### 2026-12-08 18:20 ART
-- Instagram revisado / falta t07c-vacas-08dic (reel de hoy, ya agregado a la agenda), pero ya hay una corrida de Instagram EN CURSO desde las 18:11 (disparo de la sesión principal, más de 15 min); no se disparó otra para no duplicar. Pausa vencida, sin piezas frenadas. ATENCIÓN: si la corrida no termina o t07c no aparece en publicado.json, revisarla; la próxima revisión (19:20) lo vuelve a controlar.
-- Threads revisado / OK (nada atrasado; siguiente t4-18-simulador a las 20:30, fuera de los 65 min; no se disparó)
 

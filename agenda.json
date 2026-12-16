@@ -503,16 +503,6 @@
     "musica_propia": true
   },
   {
-    "fecha": "2026-12-17",
-    "carpeta": "reels",
-    "id": "v02b-semana-real-sutil",
-    "tipo": "reel",
-    "portada": true,
-    "voz": true,
-    "musica_propia": true,
-    "desde": "19:00"
-  },
-  {
     "fecha": "2026-12-18",
     "carpeta": "carruseles-dic",
     "id": "c12-espejo-09dic",

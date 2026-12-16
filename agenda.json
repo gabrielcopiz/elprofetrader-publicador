@@ -496,6 +496,16 @@
     "desde": "19:00"
   },
   {
+    "fecha": "2026-12-16",
+    "carpeta": "reels",
+    "id": "n17d-nadie-te-cuenta-voz",
+    "tipo": "reel",
+    "portada": true,
+    "voz": true,
+    "musica_propia": true,
+    "desde": "20:30"
+  },
+  {
     "fecha": "2026-12-17",
     "carpeta": "semana4",
     "id": "s4-17-jueves",

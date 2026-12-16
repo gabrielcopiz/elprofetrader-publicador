@@ -285,7 +285,9 @@ def main():
         if ahora.hour < 6:  # corrida atrasada que cayó de madrugada: cuenta como el final del día anterior
             ahora = ahora.replace(hour=23, minute=59) - datetime.timedelta(days=1)
         hm = ahora.hour * 60 + ahora.minute
-        tipos = (["reel"] if hm >= 750 else []) + (["carrusel"] if hm >= 1140 else [])
+        # 16/12: las 19 quedan para el material real del fundador (reels con "desde": "19:00");
+        # las láminas (carrusel) pasan al mediodía porque no traen gente (medido 16/12: ~45 vistas).
+        tipos = (["reel"] if hm >= 750 else []) + (["carrusel"] if hm >= 750 else [])
     else:
         tipos = [sys.argv[sys.argv.index("--tipo") + 1] if "--tipo" in sys.argv else "carrusel"]
     fallo = False
@@ -302,7 +304,9 @@ def publicar_tipo(agenda, tipo, ahora, estado):
     hoy = ahora.date().isoformat()
     hecho_p = os.path.join(AQUI, "publicado.json")
     hecho = json.load(open(hecho_p, encoding="utf-8"))
-    pend = [a for a in agenda if a["fecha"] <= hoy and a["id"] not in hecho and a.get("tipo", "carrusel") == tipo]
+    hhmm = ahora.strftime("%H:%M")
+    pend = [a for a in agenda if a["fecha"] <= hoy and a["id"] not in hecho and a.get("tipo", "carrusel") == tipo
+            and (a["fecha"] < hoy or a.get("desde", "00:00") <= hhmm)]
     libres = []
     for a in pend:
         f = frenada(estado, a)

@@ -1,3 +1,7 @@
+### 16/12 00:15 ART
+- Instagram: OK, nada vencido pendiente (s4-16-miercoles y v02-semana-real son de hoy y recién tocan desde las 19:00/12:30). Sin pausa vigente. ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
+- Threads: faltaba t5-18-por-que-no-doy-senales (15/12 20:30), se disparó (1 vez) y quedó publicado (OK). Próximo posteo t5-19-477-y-610 16/12 09:00 (fuera de los 65 min).
+
 ### 15/12 00:18 ART
 - Instagram: faltaba s4-14-lunes (carrusel 14/12), se disparó (1 vez) y quedó publicado (OK). Sin pausa vigente. ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
 - Threads: faltaba t5-15-ego-controlado (14/12 20:30), se disparó (1 vez) y quedó publicado (OK). Próximo posteo t5-16-tres-ordenes 15/12 09:00 (fuera de los 65 min).
@@ -112,8 +116,4 @@
 ### 2026-12-08 21:20 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t6-15-coleccionista-o-contador a las 22:00 (faltan 40 min, dentro de los 65); un solo disparo. t4-18-simulador ya publicado
-
-### 2026-12-08 20:20 ART
-- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t4-18-simulador a las 20:30 (1 disparo; a las 20:25 todavía no figuraba publicado porque la corrida espera la hora exacta; t6-15-coleccionista-o-contador sale a las 22:00, lo cubre el control de las 21:20)
 

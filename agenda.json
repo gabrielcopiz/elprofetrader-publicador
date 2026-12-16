@@ -502,8 +502,7 @@
     "tipo": "reel",
     "portada": true,
     "voz": true,
-    "musica_propia": true,
-    "desde": "20:30"
+    "musica_propia": true
   },
   {
     "fecha": "2026-12-17",

@@ -22,8 +22,11 @@ def mezclar(video, pista, ss, voz):
     if not voz:
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", video, "-ss", str(ss), "-i", M, "-map", "0:v", "-map", "1:a", "-af", f]
     else:
-        mus = f.split(",lowpass")[0] + ",volume=-18dB"
-        fc = (f"[1:a]{mus}[m];[0:a]volume=0dB[v];[v][m]amix=inputs=2:normalize=0,"
+        # 16/12 fundador: "el problema es el volumen, tapa lo que digo, debe ser bien sutil".
+        # Música 26 dB debajo de la voz y además se agacha sola cuando él habla (sidechain).
+        mus = f.split(",lowpass")[0] + ",volume=-26dB"
+        fc = (f"[1:a]{mus}[m];[0:a]asplit=2[v][k];[m][k]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
+              "[v][md]amix=inputs=2:normalize=0,"
               "aresample=192000,alimiter=limit=0.56:attack=1:release=50:level=disabled,aresample=48000[a]")
         cmd = ["ffmpeg", "-v", "error", "-y", "-i", video, "-ss", str(ss), "-i", M, "-filter_complex", fc, "-map", "0:v", "-map", "[a]"]
     subprocess.run(cmd + ["-t", f"{D:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", TMP], check=True)

@@ -512,10 +512,28 @@
     "musica_propia": true
   },
   {
+    "fecha": "2026-12-17",
+    "carpeta": "reels",
+    "id": "x17-expediente-vence-18dic",
+    "tipo": "reel",
+    "portada": true,
+    "musica_propia": true,
+    "desde": "19:00"
+  },
+  {
     "fecha": "2026-12-18",
     "carpeta": "carruseles-dic",
     "id": "c12-espejo-09dic",
     "laminas": 14
+  },
+  {
+    "fecha": "2026-12-18",
+    "carpeta": "reels",
+    "id": "x18-anotar-hoy-vs-domingo",
+    "tipo": "reel",
+    "portada": true,
+    "musica_propia": true,
+    "desde": "20:00"
   },
   {
     "fecha": "2026-12-19",
@@ -523,6 +541,15 @@
     "id": "s4-19-sabado",
     "laminas": 7,
     "musica_propia": true
+  },
+  {
+    "fecha": "2026-12-19",
+    "carpeta": "reels",
+    "id": "x19-regla-del-vestuario",
+    "tipo": "reel",
+    "portada": true,
+    "musica_propia": true,
+    "desde": "20:00"
   },
   {
     "fecha": "2026-12-20",

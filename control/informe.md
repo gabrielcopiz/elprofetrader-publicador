@@ -1,3 +1,7 @@
+### 19/12 00:16 ART
+- Instagram: OK, nada vencido pendiente (s4-19-sabado y x19-regla-del-vestuario son de hoy y tocan desde las 19:00/20:00). Pausa vencida, sin pausa vigente. ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
+- Threads: OK, nada vencido pendiente. Próximo posteo t5-28-que-explico 19/12 10:30 (fuera de los 65 min).
+
 ### 18/12 00:16 ART
 - Instagram: OK, nada vencido pendiente (c12-espejo-09dic y x18-anotar-hoy-vs-domingo son de hoy y tocan desde las 19:00/20:00). Sin pausa vigente. ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
 - Threads: OK, nada vencido pendiente. Próximo posteo t5-25-vence-hoy 18/12 09:00 (fuera de los 65 min).
@@ -112,8 +116,4 @@
 ### 2026-12-09 08:20 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-19-dos-horarios a las 09:00 (faltan 40 min, dentro de los 65); un solo disparo. Nada atrasado
-
-### 2026-12-08 23:20 ART
-- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo posteo t4-19-dos-horarios mañana 09:00, fuera de los 65 min; no se disparó)
 

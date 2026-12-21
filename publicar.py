@@ -190,8 +190,9 @@ def preparar_video(item):
 def armar_reel(item):
     preparar_video(item)
     texto = open(os.path.join(AQUI, "publicaciones", item["carpeta"], f"{item['id']}-caption.txt"), encoding="utf-8").read()
-    datos = {"media_type": "REELS", "video_url": raw(item, ".mp4"), "caption": texto, "share_to_feed": "true",
-             "is_ai_generated": "true"}  # 21/12 pedido del fundador: etiqueta "Información de IA" de Instagram
+    datos = {"media_type": "REELS", "video_url": raw(item, ".mp4"), "caption": texto, "share_to_feed": "true"}
+    if item.get("ia_realista"):  # 21/12: etiqueta de IA SOLO si hay imagen o voz realista creada con IA (regla de Meta)
+        datos["is_ai_generated"] = "true"
     if item.get("portada"):
         datos["cover_url"] = raw(item, "-portada.jpg")
     if item.get("audio_id"):  # música licenciada de Instagram (Audio API): no la silencian
@@ -231,7 +232,9 @@ def armar(item):
         hijos.append(r["id"])
     for h in hijos: esperar(h)
     texto = open(os.path.join(AQUI, "publicaciones", item["carpeta"], f"{item['id']}-caption.txt"), encoding="utf-8").read()
-    datos = {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto, "is_ai_generated": "true"}  # 21/12: etiqueta de IA
+    datos = {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto}
+    if item.get("ia_realista"):  # 21/12: etiqueta de IA solo para imagen realista creada con IA (regla de Meta)
+        datos["is_ai_generated"] = "true"
     car = llamar("POST", f"{IG_USER}/media", datos)["id"]
     esperar(car)
     return car

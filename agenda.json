@@ -584,46 +584,11 @@
     "desde": "19:00"
   },
   {
-    "fecha": "2026-12-22",
-    "carpeta": "semana5",
-    "id": "s5-22-martes",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-23",
-    "carpeta": "semana5",
-    "id": "s5-23-miercoles",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-24",
-    "carpeta": "semana5",
-    "id": "s5-24-jueves",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
     "fecha": "2026-12-24",
     "carpeta": "reels",
     "id": "s9-sp500-son-500",
     "tipo": "reel",
     "portada": true,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-26",
-    "carpeta": "semana5",
-    "id": "s5-26-sabado",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-27",
-    "carpeta": "semana5",
-    "id": "s5-27-domingo",
-    "laminas": 7,
     "musica_propia": true
   },
   {
@@ -635,33 +600,5 @@
     "voz": true,
     "musica_propia": true,
     "desde": "19:00"
-  },
-  {
-    "fecha": "2026-12-28",
-    "carpeta": "semana5",
-    "id": "s5-28-lunes",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-29",
-    "carpeta": "semana5",
-    "id": "s5-29-martes",
-    "laminas": 4,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-30",
-    "carpeta": "semana5",
-    "id": "s5-30-miercoles",
-    "laminas": 7,
-    "musica_propia": true
-  },
-  {
-    "fecha": "2026-12-31",
-    "carpeta": "semana5",
-    "id": "s5-31-jueves",
-    "laminas": 6,
-    "musica_propia": true
   }
 ]

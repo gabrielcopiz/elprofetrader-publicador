@@ -1,3 +1,7 @@
+### 22/12 00:16 ART
+- Instagram: OK, nada vencido pendiente (v04b-dias-sin-operar-sutil es de hoy y toca desde las 19:00). Sin pausa vigente (pausa_hasta vencida). ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
+- Threads: faltaba t5-36-se-puede-vivir-del-fondeo (21/12 20:30); se disparó 2 veces y NO salió. ATENCIÓN: el último commit del repo (54d5f9a) dice "Threads: publicación pausada por decisión del fundador (21/12); solo se renueva la llave", así que probablemente es una pausa intencional. Confirmar; si sigue la pausa, los posteos t5-37, t5-38 y t5-39 del 22/12 tampoco saldrán.
+
 ### 21/12 00:16 ART
 - Instagram: OK, nada vencido pendiente (s5-21-lunes y s7-el-miedo-son-tres son de hoy; tocan desde las 19:00 y 12:30). Sin pausa vigente (pausa_hasta vencida). ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
 - Threads: OK, nada vencido pendiente. Próximo posteo t5-34-que-es-el-volumen 21/12 09:00 (fuera de los 65 min).
@@ -112,8 +116,4 @@
 ### 2026-12-09 11:20 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-16-saber-aburrirse publicado a las 11:00; nada atrasado; próximo t4-20-volver-al-mismo-lugar a las 13:00, a 100 min, fuera de los 65; no se disparó)
-
-### 2026-12-09 10:20 ART
-- Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t6-16-saber-aburrirse a las 11:00 (faltan 40 min, dentro de los 65); un solo disparo. Nada atrasado
 

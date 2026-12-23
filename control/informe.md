@@ -1,3 +1,7 @@
+### ### 23/12 00:16 ART
+- Instagram: OK, nada vencido pendiente (s9-sp500-son-500 es del 24/12 y v05b-dos-trades-en-cero-sutil del 28/12). Sin pausa vigente (pausa_hasta vencida). ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
+- Threads: ATENCIÓN: faltan t5-36, t5-37, t5-38 y t5-39 (21/12 20:30 a 22/12 20:30). No se disparó: el commit 54d5f9a (21/12) dice "publicación pausada por decisión del fundador; solo se renueva la llave", y los 2 disparos de la corrida anterior no publicaron nada. Hoy también vencen t5-40 (09:00) y t5-41 (13:00). Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.
+
 ### 22/12 00:16 ART
 - Instagram: OK, nada vencido pendiente (v04b-dias-sin-operar-sutil es de hoy y toca desde las 19:00). Sin pausa vigente (pausa_hasta vencida). ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
 - Threads: faltaba t5-36-se-puede-vivir-del-fondeo (21/12 20:30); se disparó 2 veces y NO salió. ATENCIÓN: el último commit del repo (54d5f9a) dice "Threads: publicación pausada por decisión del fundador (21/12); solo se renueva la llave", así que probablemente es una pausa intencional. Confirmar; si sigue la pausa, los posteos t5-37, t5-38 y t5-39 del 22/12 tampoco saldrán.
@@ -112,8 +116,4 @@
 ### 2026-12-09 12:20 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t4-20-volver-al-mismo-lugar a las 13:00 (faltan 39 min, dentro de los 65); un solo disparo. Nada atrasado
-
-### 2026-12-09 11:20 ART
-- Instagram revisado / OK (nada vencido: s3-3-miercoles y s2-reserva-federal-16-y-1630 son de hoy y su horario todavía no pasó; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-16-saber-aburrirse publicado a las 11:00; nada atrasado; próximo t4-20-volver-al-mismo-lugar a las 13:00, a 100 min, fuera de los 65; no se disparó)
 

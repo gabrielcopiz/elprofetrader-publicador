@@ -1,3 +1,6 @@
+### 25/12 19:05 ART (robot de Instagram)
+- FRENADA la pieza planilla-2026-12-25: falló 2 veces con el mismo error (código 100). Error exacto: Error de Instagram en media: {"error":{"message":"Invalid parameter","code":100,"type":"OAuthException","error_subcode":2207065,"is_transient":false,"error_user_msg":"\"audio_id\" no es un parámetro válido para el tipo de contenido multimedia REELS.","error_user_title":"Parámetro no válido para el t. No se reintenta hasta que cambie el video, el texto, la portada o el sonido.
+
 ### 25/12 00:16 ART
 - Instagram: OK, nada vencido pendiente (hoy no hay piezas; la próxima es v05b-dos-trades-en-cero-sutil del 28/12). Sin pausa vigente (pausa_hasta vencida). ATENCIÓN: pieza planilla-2026-12-11 sigue FRENADA (audio_id inválido en REELS), no se disparó; la sesión principal debe arreglarla.
 - Threads: ATENCIÓN: siguen sin publicarse t5-36 a t5-45 (21/12 a 24/12). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Hoy vencen t5-46 (10:30), t5-47 (13:00) y t5-48 (20:00). Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.

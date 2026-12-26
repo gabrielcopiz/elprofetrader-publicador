@@ -1,3 +1,7 @@
+### 26/12 00:15 ART
+- Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065, 2 fallas el 25/12) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. La pausa por cupo (pausa_hasta 01/12) ya venció. v05b-dos-trades-en-cero-sutil es del 28/12.
+- Threads: ATENCIÓN: siguen sin publicarse t5-43 a t5-48 (24/12 09:00 a 25/12 20:00). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Hoy vencen t5-49 (10:30), t5-50 (13:00) y t5-51 (20:00). Ninguno sale en los próximos 65 minutos. Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.
+
 ### 25/12 19:05 ART (robot de Instagram)
 - FRENADA la pieza planilla-2026-12-25: falló 2 veces con el mismo error (código 100). Error exacto: Error de Instagram en media: {"error":{"message":"Invalid parameter","code":100,"type":"OAuthException","error_subcode":2207065,"is_transient":false,"error_user_msg":"\"audio_id\" no es un parámetro válido para el tipo de contenido multimedia REELS.","error_user_title":"Parámetro no válido para el t. No se reintenta hasta que cambie el video, el texto, la portada o el sonido.
 
@@ -111,12 +115,4 @@
 ### 2026-12-09 16:21 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, fuera de los 65 min; no se disparó)
-
-### 2026-12-09 15:21 ART
-- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t6-17-musica-o-silencio a las 16:00 (faltan 39 min, dentro de los 65); un solo disparo. Nada atrasado
-
-### 2026-12-09 14:21 ART
-- Instagram revisado / OK (nada vencido sin publicar; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (todo lo vencido está publicado; próximo posteo t6-17-musica-o-silencio a las 16:00, faltan más de 65 min; no se disparó)
 

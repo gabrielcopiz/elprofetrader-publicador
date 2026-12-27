@@ -1,3 +1,7 @@
+### 27/12 00:15 ART
+- Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. Sin pausa vigente (pausa_hasta vencida). Lo próximo es v05b-dos-trades-en-cero-sutil del 28/12.
+- Threads: ATENCIÓN: siguen sin publicarse t5-43 a t5-51 (24/12 09:00 a 26/12 20:00). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Hoy vencen t5-52 (10:30), t5-53 (13:00) y t5-54 (20:00). Ninguno sale en los próximos 65 minutos. Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.
+
 ### 26/12 00:15 ART
 - Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065, 2 fallas el 25/12) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. La pausa por cupo (pausa_hasta 01/12) ya venció. v05b-dos-trades-en-cero-sutil es del 28/12.
 - Threads: ATENCIÓN: siguen sin publicarse t5-43 a t5-48 (24/12 09:00 a 25/12 20:00). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Hoy vencen t5-49 (10:30), t5-50 (13:00) y t5-51 (20:00). Ninguno sale en los próximos 65 minutos. Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.
@@ -109,10 +113,6 @@
 - Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, faltan 128 min, fuera de los 65; no se disparó)
 
 ### 2026-12-09 17:21 ART
-- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, fuera de los 65 min; no se disparó)
-
-### 2026-12-09 16:21 ART
 - Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, fuera de los 65 min; no se disparó)
 

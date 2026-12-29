@@ -1,3 +1,7 @@
+### 29/12 00:16 ART
+- Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. Sin pausa vigente. v05b-dos-trades-en-cero-sutil (28/12) ya está publicada; no falta nada más.
+- Threads: ATENCIÓN: siguen sin publicarse t5-43 a t5-57 (hasta 28/12 20:30). No se disparó: el workflow sigue con los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Ninguno sale en los próximos 65 minutos (el próximo es t5-58, hoy 09:00).
+
 ### 28/12 00:15 ART
 - Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. Sin pausa vigente (pausa_hasta vencida). Lo próximo es v05b-dos-trades-en-cero-sutil, hoy 28/12 desde las 19:00.
 - Threads: ATENCIÓN: siguen sin publicarse t5-43 a t5-54 (24/12 09:00 a 27/12 20:00). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Ninguno sale en los próximos 65 minutos (el próximo es t5-55 hoy 09:00). Si la pausa ya no corresponde, hay que reactivarla desde la sesión principal.
@@ -111,8 +115,3 @@
 ### 2026-12-09 19:21 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json, incluido s3-3-miercoles; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, faltan 69 min, fuera de los 65; no se disparó)
-
-### 2026-12-09 18:22 ART
-- Instagram revisado / OK (nada vencido: s3-3-miercoles es carrusel de hoy, sale desde las 19:00; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo posteo t4-21-lo-que-habias-decidido a las 20:30, faltan 128 min, fuera de los 65; no se disparó)
-

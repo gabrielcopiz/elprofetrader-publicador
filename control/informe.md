@@ -1,3 +1,7 @@
+### 01/01/2027 00:16 ART
+- Instagram: revisado, no se disparó. No falta ninguna pieza de agenda.json de hoy ni de ayer. ATENCIÓN: piezas planilla-2026-12-11 y planilla-2026-12-25 siguen FRENADAS (audio_id inválido en REELS, código 100/2207065); la sesión principal debe arreglarlas. Pausa vencida.
+- Threads: ATENCIÓN: siguen sin publicarse posteos t5-36 a t5-66 (hasta 31/12 17:30). No se disparó: el workflow tiene los pasos de publicación desactivados (PAUSADO 21/12 por decisión del fundador). Ninguno sale en los próximos 65 minutos.
+
 ### 31/12 00:15 ART
 - Instagram: revisado, no se disparó. ATENCIÓN: pieza planilla-2026-12-25 FRENADA (audio_id inválido en REELS, código 100/2207065) y planilla-2026-12-11 también FRENADA con el mismo error; la sesión principal debe arreglarlas. Sin pausa vigente (pausa_hasta vencida). No falta ninguna pieza de agenda.json de hoy ni de ayer.
 - Threads: ATENCIÓN: siguen sin publicarse t5-36 a t5-63 (28 posteos, hasta 30/12 20:30). No se disparó: el workflow tiene los pasos de publicación desactivados ("PAUSADO 21/12 por decisión del fundador"). Ninguno sale en los próximos 65 minutos (el próximo es t5-64, hoy 09:00).
@@ -111,8 +115,4 @@
 ### 2026-12-09 22:21 ART
 - Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; s3-4-jueves y v03-despues-de-un-stop son de mañana 10/12; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads revisado / OK (t6-18-ocho-y-ocho ya publicado a las 22:00; nada atrasado; próximo posteo t5-01-inflacion-antes-de-abrir mañana 09:00, fuera de los 65 min; no se disparó)
-
-### 2026-12-09 21:21 ART
-- Instagram revisado / OK (nada vencido: s3-4-jueves y v03-despues-de-un-stop son de mañana 10/12; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads disparado para t6-18-ocho-y-ocho a las 22:00 (faltaban 39 min; no estaba atrasado, un solo disparo)
 

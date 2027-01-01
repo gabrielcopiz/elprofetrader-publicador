@@ -80,5 +80,6 @@
   {"fecha": "2026-12-22", "carpeta": "reels", "id": "v04b-dias-sin-operar-sutil", "tipo": "reel", "portada": true, "voz": true, "musica_propia": true, "desde": "19:00"},
   {"fecha": "2026-12-24", "carpeta": "reels", "id": "s9-sp500-son-500", "tipo": "reel", "portada": true, "musica_propia": true},
   {"fecha": "2026-12-25", "carpeta": "planillas", "id": "planilla-2026-12-25", "laminas": 5, "audio_id": "4456687674560046"},
-  {"fecha": "2026-12-28", "carpeta": "reels", "id": "v05b-dos-trades-en-cero-sutil", "tipo": "reel", "portada": true, "voz": true, "musica_propia": true, "desde": "19:00"}
+  {"fecha": "2026-12-28", "carpeta": "reels", "id": "v05b-dos-trades-en-cero-sutil", "tipo": "reel", "portada": true, "voz": true, "musica_propia": true, "desde": "19:00"},
+  {"fecha": "2027-01-01", "carpeta": "planillas", "id": "planilla-2027-01-01", "laminas": 5, "audio_id": "2005438520105556"}
 ]

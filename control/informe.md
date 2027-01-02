@@ -1,3 +1,7 @@
+### 02/01/2027 00:15 ART
+- Instagram: revisado, NO se disparó. ATENCIÓN: pieza planilla-2027-01-01 FRENADA (audio_id inválido en REELS, código 100/2207065), además de planilla-2026-12-11 y planilla-2026-12-25 también FRENADAS. La sesión principal debe arreglarlas. Pausa vencida.
+- Threads: revisado, OK. No hay posteos pendientes ni en los próximos 65 minutos.
+
 ### 01/01 19:28 ART (robot de Instagram)
 - FRENADA la pieza planilla-2027-01-01: falló 2 veces con el mismo error (código 100). Error exacto: Error de Instagram en media: {"error":{"message":"Invalid parameter","code":100,"type":"OAuthException","error_subcode":2207065,"is_transient":false,"error_user_msg":"\"audio_id\" no es un parámetro válido para el tipo de contenido multimedia REELS.","error_user_title":"Parámetro no válido para el t. No se reintenta hasta que cambie el video, el texto, la portada o el sonido.
 
@@ -110,12 +114,4 @@
 ### 2026-12-10 08:22 ART
 - Instagram revisado / OK (s3-4-jueves y v03-despues-de-un-stop son de hoy pero aún no es su horario: reel desde 12:30, carrusel desde 19:00; pausa vencida, sin piezas frenadas; no se disparó)
 - Threads disparado para t5-01-inflacion-antes-de-abrir a las 09:00 (faltaban 39 min; nada atrasado; un solo disparo)
-
-### 2026-12-09 23:21 ART
-- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (nada atrasado; próximo posteo t5-01 mañana 10/12 a las 09:00, fuera de los 65 min; no se disparó)
-
-### 2026-12-09 22:21 ART
-- Instagram revisado / OK (todo lo de hoy y ayer figura en publicado.json; s3-4-jueves y v03-despues-de-un-stop son de mañana 10/12; pausa vencida, sin piezas frenadas; no se disparó)
-- Threads revisado / OK (t6-18-ocho-y-ocho ya publicado a las 22:00; nada atrasado; próximo posteo t5-01-inflacion-antes-de-abrir mañana 09:00, fuera de los 65 min; no se disparó)
 
